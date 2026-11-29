@@ -8300,6 +8300,502 @@
     "zh-Hans": "我的主页",
     "comment": "Phone Feed tab: accessibility label of the key at the top right that opens the reader's own profile page."
   },
+  "FeedIntro_WelcomeTitle": {
+    "en": "Welcome to the groove!",
+    "fr": "Bienvenue dans le groove !",
+    "es": "¡Bienvenido al groove!",
+    "de": "Willkommen im Groove!",
+    "zh-Hans": "欢迎来到律动！",
+    "comment": "Feed tab, first page of the introduction shown the first time the feed opens."
+  },
+  "FeedIntro_WelcomeBody": {
+    "en": "The groove is where rpm's collectors meet. See what everyone is spinning, share your own finds, and talk records with people who love music as much as you do. Come and have a look around!",
+    "fr": "Le groove, c'est là où se retrouvent les collectionneurs de rpm. Découvrez ce que tout le monde écoute, partagez vos trouvailles et parlez disques avec des gens qui aiment la musique autant que vous. Venez faire un tour !",
+    "es": "El groove es donde se reúnen los coleccionistas de rpm. Mira lo que todos están escuchando, comparte tus hallazgos y habla de discos con gente que ama la música tanto como tú. ¡Ven a echar un vistazo!",
+    "de": "Im Groove treffen sich die Sammler von rpm. Sieh, was alle gerade hören, teile deine Fundstücke und sprich über Platten mit Leuten, die Musik genauso lieben wie du. Schau dich einfach um!",
+    "zh-Hans": "律动是 rpm 收藏者们相聚的地方。看看大家在听什么，分享你的发现，和同样热爱音乐的人聊聊唱片。快来逛逛吧！",
+    "comment": "Feed introduction, first page: what the groove (the social side of rpm) is."
+  },
+  "FeedIntro_Discover": {
+    "en": "Show me around",
+    "fr": "Faites-moi visiter",
+    "es": "Enséñamelo",
+    "de": "Zeig mir alles",
+    "zh-Hans": "带我看看",
+    "comment": "Key on the first page of the feed introduction that goes on to the next page."
+  },
+  "FeedIntro_FeedTitle": {
+    "en": "Everyone's finds, in one place",
+    "fr": "Les trouvailles de tous, au même endroit",
+    "es": "Los hallazgos de todos, en un solo sitio",
+    "de": "Alle Fundstücke an einem Ort",
+    "zh-Hans": "大家的发现，尽在一处",
+    "comment": "Feed introduction, page about the feed itself."
+  },
+  "FeedIntro_FeedBody": {
+    "en": "The feed brings together posts and album reviews from every collector, newest first. Give the ones you love a thumbs up, and tap a post to jump into the conversation.",
+    "fr": "Le fil rassemble les messages et les avis d'albums de tous les collectionneurs, du plus récent au plus ancien. Mettez un pouce levé à ceux que vous aimez, et touchez un message pour rejoindre la conversation.",
+    "es": "Novedades reúne las publicaciones y reseñas de álbumes de todos los coleccionistas, de la más nueva a la más antigua. Dale un pulgar arriba a lo que te encante y toca una publicación para unirte a la conversación.",
+    "de": "Im Feed findest du die Beiträge und Albumrezensionen aller Sammler, die neuesten zuerst. Gib denen, die dir gefallen, einen Daumen hoch, und tippe auf einen Beitrag, um mitzureden.",
+    "zh-Hans": "动态汇集了所有收藏者的帖子和专辑评论，最新的排在最前。给喜欢的点个赞，点开帖子就能加入讨论。",
+    "comment": "Feed introduction, page about the feed itself."
+  },
+  "FeedIntro_ReviewsTitle": {
+    "en": "Reviews for every record",
+    "fr": "Des avis pour chaque disque",
+    "es": "Reseñas para cada disco",
+    "de": "Rezensionen zu jeder Platte",
+    "zh-Hans": "每张唱片都有评论",
+    "comment": "Feed introduction, page about album reviews."
+  },
+  "FeedIntro_ReviewsBody": {
+    "en": "Give a record its stars and tell everyone what makes it special. Your review lands on the record's page and in the feed, and others can let you know it helped them.",
+    "fr": "Donnez des étoiles à un disque et dites à tout le monde ce qui le rend unique. Votre avis apparaît sur la page du disque et dans le fil, et les autres peuvent vous dire qu'il les a aidés.",
+    "es": "Ponle estrellas a un disco y cuéntale a todos qué lo hace especial. Tu reseña aparece en la página del disco y en Novedades, y los demás pueden decirte que les ha sido útil.",
+    "de": "Gib einer Platte ihre Sterne und erzähl allen, was sie besonders macht. Deine Rezension erscheint auf der Seite der Platte und im Feed, und andere können dir sagen, dass sie ihnen geholfen hat.",
+    "zh-Hans": "给唱片打几颗星，告诉大家它特别在哪里。你的评论会出现在唱片页面和动态里，其他人也能告诉你它对他们有帮助。",
+    "comment": "Feed introduction, page about album reviews."
+  },
+  "FeedIntro_ProfileTitle": {
+    "en": "A page that's all yours",
+    "fr": "Une page rien qu'à vous",
+    "es": "Una página solo para ti",
+    "de": "Eine Seite ganz für dich",
+    "zh-Hans": "专属于你的主页",
+    "comment": "Feed introduction, page about the profile page."
+  },
+  "FeedIntro_ProfileBody": {
+    "en": "Your profile shows off your banner, your badges, the size of your collection and what you're playing right now. Add friends, and catch every reply in your notifications.",
+    "fr": "Votre profil met en avant votre bannière, vos badges, la taille de votre collection et ce que vous écoutez en ce moment. Ajoutez des amis et ne manquez aucune réponse grâce aux notifications.",
+    "es": "Tu perfil luce tu banner, tus insignias, el tamaño de tu colección y lo que estás escuchando ahora mismo. Añade amigos y no te pierdas ninguna respuesta en tus notificaciones.",
+    "de": "Dein Profil zeigt dein Banner, deine Abzeichen, die Größe deiner Sammlung und was du gerade hörst. Füge Freunde hinzu und verpasse dank der Benachrichtigungen keine Antwort.",
+    "zh-Hans": "你的主页会展示你的横幅、徽章、收藏规模，以及你正在听的歌。加好友，所有回复都会出现在通知里。",
+    "comment": "Feed introduction, page about the profile page."
+  },
+  "FeedIntro_SetupTitle": {
+    "en": "Ready to join in?",
+    "fr": "Prêt à participer ?",
+    "es": "¿Listo para unirte?",
+    "de": "Bereit mitzumachen?",
+    "zh-Hans": "准备好加入了吗？",
+    "comment": "Feed introduction, last page: the invitation to set up a profile."
+  },
+  "FeedIntro_SetupBody": {
+    "en": "Set up your profile in a few quick steps: pick a name, a photo and a banner, show off a badge, choose your background and write your very first post. No rush, you can always do it later!",
+    "fr": "Configurez votre profil en quelques étapes : choisissez un nom, une photo et une bannière, affichez un badge, choisissez votre fond et écrivez votre tout premier message. Rien ne presse, vous pourrez toujours le faire plus tard !",
+    "es": "Configura tu perfil en unos pocos pasos: elige un nombre, una foto y un banner, luce una insignia, escoge tu fondo y escribe tu primera publicación. Sin prisa, ¡siempre puedes hacerlo más tarde!",
+    "de": "Richte dein Profil in ein paar schnellen Schritten ein: wähle einen Namen, ein Foto und ein Banner, zeig ein Abzeichen, such dir deinen Hintergrund aus und schreib deinen allerersten Beitrag. Keine Eile, du kannst das auch später machen!",
+    "zh-Hans": "几步就能设置好你的主页：起个名字，选张头像和横幅，挑一枚徽章，选好背景，再发出你的第一条帖子。不着急，随时都可以再来！",
+    "comment": "Feed introduction, last page: the invitation to set up a profile."
+  },
+  "FeedIntro_SetupGo": {
+    "en": "Set up my profile",
+    "fr": "Configurer mon profil",
+    "es": "Configurar mi perfil",
+    "de": "Mein Profil einrichten",
+    "zh-Hans": "设置我的主页",
+    "comment": "Key on the last page of the feed introduction that opens the profile setup."
+  },
+  "FeedIntro_Later": {
+    "en": "Maybe later",
+    "fr": "Plus tard",
+    "es": "Quizás más tarde",
+    "de": "Vielleicht später",
+    "zh-Hans": "以后再说",
+    "comment": "Key under 'Set up my profile' on the last page of the feed introduction: goes to the feed."
+  },
+  "FeedIntro_Skip": {
+    "en": "Skip",
+    "fr": "Passer",
+    "es": "Saltar",
+    "de": "Überspringen",
+    "zh-Hans": "跳过",
+    "comment": "Key at the top of the feed introduction that goes straight to its last page."
+  },
+  "ProfileSetup_NameTitle": {
+    "en": "Who are you in the groove?",
+    "fr": "Qui êtes-vous dans le groove ?",
+    "es": "¿Quién eres en el groove?",
+    "de": "Wer bist du im Groove?",
+    "zh-Hans": "你在律动里是谁？",
+    "comment": "Profile setup, step 1: the username and the display name."
+  },
+  "ProfileSetup_NameBody": {
+    "en": "Your @username is how people find and tag you, and it's yours for good, so choose carefully! Your display name is what shows on your posts, and you can change it every two weeks.",
+    "fr": "Votre @nom d'utilisateur permet de vous trouver et de vous identifier, et il est à vous pour de bon : choisissez-le bien ! Votre nom affiché apparaît sur vos messages, et vous pouvez le changer toutes les deux semaines.",
+    "es": "Tu @nombre de usuario es cómo la gente te encuentra y te etiqueta, y es tuyo para siempre, ¡así que elígelo bien! Tu nombre visible aparece en tus publicaciones y puedes cambiarlo cada dos semanas.",
+    "de": "Über deinen @Benutzernamen finden und markieren dich andere, und er gehört dir für immer, also wähle gut! Dein Anzeigename steht über deinen Beiträgen, und du kannst ihn alle zwei Wochen ändern.",
+    "zh-Hans": "别人通过你的 @用户名 找到并提及你，它永久属于你，所以请慎重选择！显示名称会出现在你的帖子上，每两周可以修改一次。",
+    "comment": "Profile setup, step 1: the username and the display name."
+  },
+  "ProfileSetup_PicturesTitle": {
+    "en": "Show your face",
+    "fr": "Montrez-vous",
+    "es": "Muéstrate",
+    "de": "Zeig dich",
+    "zh-Hans": "露个脸吧",
+    "comment": "Profile setup, step 2: profile photo and banner."
+  },
+  "ProfileSetup_PicturesBody": {
+    "en": "Pick a profile photo and a banner for the top of your page. Your banner can even follow the artist you're playing!",
+    "fr": "Choisissez une photo de profil et une bannière pour le haut de votre page. Votre bannière peut même suivre l'artiste que vous écoutez !",
+    "es": "Elige una foto de perfil y un banner para la parte de arriba de tu página. ¡Tu banner puede incluso seguir al artista que estás escuchando!",
+    "de": "Wähle ein Profilfoto und ein Banner für den oberen Teil deiner Seite. Dein Banner kann sogar dem Künstler folgen, den du gerade hörst!",
+    "zh-Hans": "选一张头像，再为主页顶部选一张横幅。横幅甚至可以跟着你正在听的艺人变化！",
+    "comment": "Profile setup, step 2: profile photo and banner."
+  },
+  "ProfileSetup_BadgeTitle": {
+    "en": "Wear a badge",
+    "fr": "Portez un badge",
+    "es": "Luce una insignia",
+    "de": "Trag ein Abzeichen",
+    "zh-Hans": "戴上徽章",
+    "comment": "Profile setup, step 3: the badge under the name."
+  },
+  "ProfileSetup_BadgeBody": {
+    "en": "Your collection unlocks badges as it grows. Choose the one that sits under your name, and give it a colour you love.",
+    "fr": "Votre collection débloque des badges à mesure qu'elle grandit. Choisissez celui qui s'affiche sous votre nom, et donnez-lui une couleur que vous aimez.",
+    "es": "Tu colección desbloquea insignias a medida que crece. Elige la que aparece bajo tu nombre y dale un color que te encante.",
+    "de": "Deine Sammlung schaltet Abzeichen frei, während sie wächst. Wähle das, das unter deinem Namen steht, und gib ihm eine Farbe, die dir gefällt.",
+    "zh-Hans": "收藏越多，解锁的徽章就越多。选一枚显示在你名字下方，再给它挑个喜欢的颜色。",
+    "comment": "Profile setup, step 3: the badge under the name."
+  },
+  "ProfileSetup_BackgroundTitle": {
+    "en": "Set the scene",
+    "fr": "Plantez le décor",
+    "es": "Prepara el escenario",
+    "de": "Setz die Szene",
+    "zh-Hans": "布置场景",
+    "comment": "Profile setup, step 4: what the profile page is drawn on."
+  },
+  "ProfileSetup_BackgroundBody": {
+    "en": "Choose what your page is drawn on: one of rpm's backgrounds or a colour of your own. You'll see it behind this step straight away.",
+    "fr": "Choisissez le fond de votre page : l'un des fonds de rpm ou une couleur à vous. Vous le verrez tout de suite derrière cette étape.",
+    "es": "Elige el fondo de tu página: uno de los fondos de rpm o un color propio. Lo verás enseguida detrás de este paso.",
+    "de": "Wähle, worauf deine Seite gezeichnet wird: einen der Hintergründe von rpm oder eine eigene Farbe. Du siehst ihn sofort hinter diesem Schritt.",
+    "zh-Hans": "选择主页的背景：rpm 的背景之一，或者一种你自己的颜色。它会立刻显示在这一步的后面。",
+    "comment": "Profile setup, step 4: what the profile page is drawn on."
+  },
+  "ProfileSetup_PostTitle": {
+    "en": "Say hello!",
+    "fr": "Dites bonjour !",
+    "es": "¡Saluda!",
+    "de": "Sag hallo!",
+    "zh-Hans": "打个招呼吧！",
+    "comment": "Profile setup, last step: the first post."
+  },
+  "ProfileSetup_PostBody": {
+    "en": "The first post is always the hardest. Not sure what to write? Tap one of the ideas below to get going.",
+    "fr": "Le premier message est toujours le plus dur. Vous ne savez pas quoi écrire ? Touchez l'une des idées ci-dessous pour vous lancer.",
+    "es": "La primera publicación siempre es la más difícil. ¿No sabes qué escribir? Toca una de las ideas de abajo para empezar.",
+    "de": "Der erste Beitrag ist immer der schwerste. Du weißt nicht, was du schreiben sollst? Tippe auf eine der Ideen unten, um loszulegen.",
+    "zh-Hans": "第一条帖子总是最难写的。不知道写什么？点下面的一个点子开个头吧。",
+    "comment": "Profile setup, last step: the first post."
+  },
+  "ProfileSetup_IdeaHello": {
+    "en": "Hi everyone! I've just joined the groove. ",
+    "fr": "Salut tout le monde ! Je viens de rejoindre le groove. ",
+    "es": "¡Hola a todos! Acabo de unirme al groove. ",
+    "de": "Hallo zusammen! Ich bin gerade dem Groove beigetreten. ",
+    "zh-Hans": "大家好！我刚加入律动。",
+    "comment": "An idea on the first-post step: tapping it puts these words in the post box, for the person to finish. Ends with a space."
+  },
+  "ProfileSetup_IdeaSpinning": {
+    "en": "On my turntable today: ",
+    "fr": "Sur ma platine aujourd'hui : ",
+    "es": "Hoy en mi tocadiscos: ",
+    "de": "Heute auf meinem Plattenteller: ",
+    "zh-Hans": "今天唱机上放的是：",
+    "comment": "An idea on the first-post step: tapping it puts these words in the post box, for the person to finish. Ends with a space."
+  },
+  "ProfileSetup_IdeaAlways": {
+    "en": "The album I always come back to is ",
+    "fr": "L'album auquel je reviens toujours, c'est ",
+    "es": "El álbum al que siempre vuelvo es ",
+    "de": "Das Album, zu dem ich immer zurückkehre, ist ",
+    "zh-Hans": "我总会反复听的专辑是",
+    "comment": "An idea on the first-post step: tapping it puts these words in the post box, for the person to finish. Ends with a space."
+  },
+  "ProfileSetup_PostAndFinish": {
+    "en": "Post and finish",
+    "fr": "Publier et terminer",
+    "es": "Publicar y terminar",
+    "de": "Posten und fertig",
+    "zh-Hans": "发布并完成",
+    "comment": "Key on the last step of the profile setup: sends the first post and ends the setup."
+  },
+  "ProfileSetup_Finish": {
+    "en": "Finish",
+    "fr": "Terminer",
+    "es": "Terminar",
+    "de": "Fertig",
+    "zh-Hans": "完成",
+    "comment": "Key on the last step of the profile setup while the post box is empty: ends the setup without posting."
+  },
+  "ProfileSetup_Done": {
+    "en": "You're all set! Welcome to the groove.",
+    "fr": "Tout est prêt ! Bienvenue dans le groove.",
+    "es": "¡Todo listo! Bienvenido al groove.",
+    "de": "Alles bereit! Willkommen im Groove.",
+    "zh-Hans": "一切就绪！欢迎来到律动。",
+    "comment": "The bar at the foot of the feed after the profile setup ends."
+  },
+  "Feed_ReportUser": {
+    "en": "Report user",
+    "fr": "Signaler l'utilisateur",
+    "es": "Denunciar usuario",
+    "de": "Nutzer melden",
+    "zh-Hans": "举报用户",
+    "comment": "Item in the ... menu of a post on the feed."
+  },
+  "Feed_ReportPost": {
+    "en": "Report post",
+    "fr": "Signaler le message",
+    "es": "Denunciar publicación",
+    "de": "Beitrag melden",
+    "zh-Hans": "举报帖子",
+    "comment": "Item in the ... menu of a post on the feed."
+  },
+  "Feed_ShowLess": {
+    "en": "Show less from this user",
+    "fr": "Moins de messages de cet utilisateur",
+    "es": "Mostrar menos de este usuario",
+    "de": "Weniger von diesem Nutzer",
+    "zh-Hans": "减少此用户的内容",
+    "comment": "Item in the ... menu of a post on the feed: fewer of this person's posts and reviews on the feed, on this phone."
+  },
+  "Feed_Block": {
+    "en": "Block user",
+    "fr": "Bloquer l'utilisateur",
+    "es": "Bloquear usuario",
+    "de": "Nutzer blockieren",
+    "zh-Hans": "屏蔽用户",
+    "comment": "Item in the ... menu of a post on the feed."
+  },
+  "Feed_ReportedUser": {
+    "en": "Thanks! We'll take a look at {0}.",
+    "fr": "Merci ! Nous allons jeter un œil à {0}.",
+    "es": "¡Gracias! Echaremos un vistazo a {0}.",
+    "de": "Danke! Wir sehen uns {0} an.",
+    "zh-Hans": "谢谢！我们会查看 {0}。",
+    "comment": "Bar at the foot of the feed after reporting a person. {0} is their name."
+  },
+  "Feed_ReportedPost": {
+    "en": "Thanks for letting us know! We'll take a look at this post.",
+    "fr": "Merci de nous avoir prévenus ! Nous allons jeter un œil à ce message.",
+    "es": "¡Gracias por avisarnos! Echaremos un vistazo a esta publicación.",
+    "de": "Danke für den Hinweis! Wir sehen uns diesen Beitrag an.",
+    "zh-Hans": "谢谢告知！我们会查看这条帖子。",
+    "comment": "Bar at the foot of the feed after reporting a post."
+  },
+  "Feed_ShownLess": {
+    "en": "You'll see less from {0} from now on.",
+    "fr": "Vous verrez moins de messages de {0} désormais.",
+    "es": "A partir de ahora verás menos de {0}.",
+    "de": "Ab jetzt siehst du weniger von {0}.",
+    "zh-Hans": "今后你会少看到 {0} 的内容。",
+    "comment": "Bar at the foot of the feed after 'Show less from this user'. {0} is their name."
+  },
+  "Feed_Blocked": {
+    "en": "{0} is blocked. You won't see their posts any more.",
+    "fr": "{0} est bloqué. Vous ne verrez plus ses messages.",
+    "es": "{0} está bloqueado. Ya no verás sus publicaciones.",
+    "de": "{0} ist blockiert. Du siehst die Beiträge nicht mehr.",
+    "zh-Hans": "已屏蔽 {0}。你将不再看到其帖子。",
+    "comment": "Bar at the foot of the feed after blocking a person. {0} is their name."
+  },
+  "Feed_Undo": {
+    "en": "Undo",
+    "fr": "Annuler",
+    "es": "Deshacer",
+    "de": "Rückgängig",
+    "zh-Hans": "撤销",
+    "comment": "Key on the bar at the foot of the feed that takes back a block or a 'show less'."
+  },
+  "Feed_Posted": {
+    "en": "Posted! Everyone can see it now.",
+    "fr": "Publié ! Tout le monde peut le voir.",
+    "es": "¡Publicado! Ya lo puede ver todo el mundo.",
+    "de": "Gepostet! Jetzt sehen es alle.",
+    "zh-Hans": "已发布！大家现在都能看到了。",
+    "comment": "Bar at the foot of the feed after sending a post from the feed's post box."
+  },
+  "Feed_DeleteTitle": {
+    "en": "Delete this post?",
+    "fr": "Supprimer ce message ?",
+    "es": "¿Eliminar esta publicación?",
+    "de": "Diesen Beitrag löschen?",
+    "zh-Hans": "删除这条帖子？",
+    "comment": "Title of the question asked before one of your own posts is deleted, on the feed, your profile page and the post's replies."
+  },
+  "Feed_DeleteBody": {
+    "en": "It'll be gone for everyone, replies and all. This can't be undone.",
+    "fr": "Il disparaîtra pour tout le monde, avec ses réponses. Impossible de revenir en arrière.",
+    "es": "Desaparecerá para todos, con sus respuestas incluidas. No se puede deshacer.",
+    "de": "Er verschwindet für alle, samt Antworten. Das lässt sich nicht rückgängig machen.",
+    "zh-Hans": "它会连同所有回复一起对所有人消失，且无法撤销。",
+    "comment": "Under 'Delete this post?'."
+  },
+  "Feed_Delete": {
+    "en": "Delete",
+    "fr": "Supprimer",
+    "es": "Eliminar",
+    "de": "Löschen",
+    "zh-Hans": "删除",
+    "comment": "The key that deletes the post, on the 'Delete this post?' question."
+  },
+  "Feed_Deleted": {
+    "en": "Your post is deleted.",
+    "fr": "Votre message est supprimé.",
+    "es": "Tu publicación se ha eliminado.",
+    "de": "Dein Beitrag ist gelöscht.",
+    "zh-Hans": "你的帖子已删除。",
+    "comment": "Bar at the foot of the feed or your profile page after deleting one of your own posts."
+  },
+  "Profile_Username": {
+    "en": "Username",
+    "fr": "Nom d'utilisateur",
+    "es": "Nombre de usuario",
+    "de": "Benutzername",
+    "zh-Hans": "用户名",
+    "comment": "Heading of the username field, on the profile setup and the edit page."
+  },
+  "Profile_DisplayName": {
+    "en": "Display name",
+    "fr": "Nom affiché",
+    "es": "Nombre visible",
+    "de": "Anzeigename",
+    "zh-Hans": "显示名称",
+    "comment": "Heading of the display name field, on the profile setup and the edit page."
+  },
+  "Profile_UsernameForGood": {
+    "en": "Choose carefully: your username can't be changed later.",
+    "fr": "Choisissez bien : votre nom d'utilisateur ne pourra plus être modifié.",
+    "es": "Elige bien: tu nombre de usuario no se podrá cambiar después.",
+    "de": "Wähle gut: dein Benutzername lässt sich später nicht ändern.",
+    "zh-Hans": "请慎重选择：用户名设置后无法更改。",
+    "comment": "Under the username field while it is still being chosen."
+  },
+  "Profile_UsernameLocked": {
+    "en": "Your username is yours for good.",
+    "fr": "Votre nom d'utilisateur est à vous pour de bon.",
+    "es": "Tu nombre de usuario es tuyo para siempre.",
+    "de": "Dein Benutzername gehört dir für immer.",
+    "zh-Hans": "你的用户名永久属于你。",
+    "comment": "Under the username once it is set: it cannot be changed."
+  },
+  "Profile_UsernameRules": {
+    "en": "3 to 15 letters, numbers, _ or .",
+    "fr": "3 à 15 lettres, chiffres, _ ou .",
+    "es": "De 3 a 15 letras, números, _ o .",
+    "de": "3 bis 15 Buchstaben, Zahlen, _ oder .",
+    "zh-Hans": "3 到 15 个字母、数字、_ 或 .",
+    "comment": "Under the username field when what is typed is not a username."
+  },
+  "Profile_UsernameChecking": {
+    "en": "Checking…",
+    "fr": "Vérification…",
+    "es": "Comprobando…",
+    "de": "Wird geprüft…",
+    "zh-Hans": "正在检查…",
+    "comment": "Under the username field while the server is asked whether it is free."
+  },
+  "Profile_UsernameFree": {
+    "en": "@{0} is all yours!",
+    "fr": "@{0} est à vous !",
+    "es": "¡@{0} es todo tuyo!",
+    "de": "@{0} gehört dir!",
+    "zh-Hans": "@{0} 可以使用！",
+    "comment": "Under the username field when it is free. {0} is the username."
+  },
+  "Profile_UsernameTaken": {
+    "en": "Someone already has @{0}. Try another one!",
+    "fr": "Quelqu'un a déjà @{0}. Essayez-en un autre !",
+    "es": "Alguien ya tiene @{0}. ¡Prueba otro!",
+    "de": "@{0} ist schon vergeben. Probier einen anderen!",
+    "zh-Hans": "@{0} 已被使用，换一个试试吧！",
+    "comment": "Under the username field when somebody else has it. {0} is the username."
+  },
+  "Profile_NameNotAllowed": {
+    "en": "That name isn't allowed. Please pick something else.",
+    "fr": "Ce nom n'est pas autorisé. Choisissez-en un autre.",
+    "es": "Ese nombre no está permitido. Elige otro.",
+    "de": "Dieser Name ist nicht erlaubt. Bitte wähle einen anderen.",
+    "zh-Hans": "该名称不被允许，请换一个。",
+    "comment": "Under a username or display name field when it carries a word rpm does not allow."
+  },
+  "Profile_NameEvery": {
+    "en": "You can change your display name once every two weeks.",
+    "fr": "Vous pouvez changer votre nom affiché une fois toutes les deux semaines.",
+    "es": "Puedes cambiar tu nombre visible una vez cada dos semanas.",
+    "de": "Du kannst deinen Anzeigenamen alle zwei Wochen ändern.",
+    "zh-Hans": "显示名称每两周可以修改一次。",
+    "comment": "Under the display name field while it can be changed."
+  },
+  "Profile_NameNextChange": {
+    "en": "You can change your display name again on {0}.",
+    "fr": "Vous pourrez changer votre nom affiché à nouveau le {0}.",
+    "es": "Podrás cambiar tu nombre visible de nuevo el {0}.",
+    "de": "Du kannst deinen Anzeigenamen am {0} wieder ändern.",
+    "zh-Hans": "你可以在 {0} 再次修改显示名称。",
+    "comment": "Under the display name field while it cannot be changed yet. {0} is a date."
+  },
+  "Profile_NameTooSoon": {
+    "en": "Your display name was changed less than two weeks ago.",
+    "fr": "Votre nom affiché a été changé il y a moins de deux semaines.",
+    "es": "Tu nombre visible se cambió hace menos de dos semanas.",
+    "de": "Dein Anzeigename wurde vor weniger als zwei Wochen geändert.",
+    "zh-Hans": "你的显示名称在两周内已修改过。",
+    "comment": "Shown when saving a new display name is refused because the last change was less than two weeks ago."
+  },
+  "Profile_Developer": {
+    "en": "rpm developer",
+    "fr": "développeur rpm",
+    "es": "desarrollador de rpm",
+    "de": "rpm-Entwickler",
+    "zh-Hans": "rpm 开发者",
+    "comment": "Pill on a developer's profile page, beside their badge; also the accessibility label of the mark beside their name."
+  },
+  "Rpm_Notify_Mention": {
+    "en": "{0} mentioned you",
+    "fr": "{0} vous a mentionné",
+    "es": "{0} te ha mencionado",
+    "de": "{0} hat dich erwähnt",
+    "zh-Hans": "{0} 提到了你",
+    "comment": "A notification: somebody named the reader with @ in a post or a reply. {0} is their name."
+  },
+  "Feed_MayOffendTitle": {
+    "en": "This might come across as offensive",
+    "fr": "Ceci pourrait être perçu comme offensant",
+    "es": "Esto podría resultar ofensivo",
+    "de": "Das könnte beleidigend wirken",
+    "zh-Hans": "这可能会冒犯到别人",
+    "comment": "Title of the question before a post that may offend goes out."
+  },
+  "Feed_MayOffendBody": {
+    "en": "Some words in your post could upset people. Want to post it anyway?",
+    "fr": "Certains mots de votre message pourraient blesser. Voulez-vous le publier quand même ?",
+    "es": "Algunas palabras de tu publicación podrían molestar. ¿Quieres publicarla de todos modos?",
+    "de": "Einige Wörter in deinem Beitrag könnten andere verletzen. Trotzdem posten?",
+    "zh-Hans": "你的帖子中有些词可能会让人不快。仍要发布吗？",
+    "comment": "Under 'This might come across as offensive'."
+  },
+  "Feed_PostAnyway": {
+    "en": "Post anyway",
+    "fr": "Publier quand même",
+    "es": "Publicar de todos modos",
+    "de": "Trotzdem posten",
+    "zh-Hans": "仍然发布",
+    "comment": "Key on the 'might come across as offensive' question that posts as it is."
+  },
+  "Feed_EditPost": {
+    "en": "Edit my post",
+    "fr": "Modifier mon message",
+    "es": "Editar mi publicación",
+    "de": "Beitrag bearbeiten",
+    "zh-Hans": "修改帖子",
+    "comment": "Key on the 'might come across as offensive' question that goes back to the post box."
+  },
   "Rpm_Profile_Heading": {
     "en": "Profile",
     "fr": "Profil",
@@ -9970,13 +10466,6 @@
     "de": "Dein Anzeigename und dein Bild sind öffentlich.",
     "zh-Hans": "你的显示名称和头像是公开的。",
     "comment": "Settings, Profile page: line under the account, saying the display name and picture are public."
-  },
-  "Profile_DisplayName": {
-    "en": "Display name",
-    "fr": "Nom affiché",
-    "es": "Nombre visible",
-    "de": "Anzeigename",
-    "zh-Hans": "显示名称"
   },
   "Profile_NameTaken": {
     "en": "That name is taken.",
