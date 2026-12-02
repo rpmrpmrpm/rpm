@@ -16820,6 +16820,70 @@
     "zh-Hans": "显示全部",
     "comment": "Profile page tabs (All posts, Reviews, Favourites, Replies, Recommendations): the link that opens a whole Favourites section."
   },
+  "Rpm_Profile_PresenceOnline": {
+    "en": "Online",
+    "fr": "En ligne",
+    "es": "En línea",
+    "de": "Online",
+    "zh-Hans": "在线",
+    "comment": "Profile page: what the green dot left of the name says to a screen reader and on hover."
+  },
+  "Rpm_Profile_PresenceOffline": {
+    "en": "Offline",
+    "fr": "Hors ligne",
+    "es": "Desconectado",
+    "de": "Offline",
+    "zh-Hans": "离线",
+    "comment": "Profile page: what the grey dot left of the name says to a screen reader and on hover."
+  },
+  "Rpm_Settings_ShowOnline": {
+    "en": "Show when I'm online",
+    "fr": "Indiquer quand je suis en ligne",
+    "es": "Mostrar cuándo estoy en línea",
+    "de": "Zeigen, wann ich online bin",
+    "zh-Hans": "显示我是否在线",
+    "comment": "Settings, My account, and the profile setup: switch for the online dot on your profile."
+  },
+  "Rpm_Settings_ShowOnlineHint": {
+    "en": "A dot next to your name on your profile turns green while you're using rpm.",
+    "fr": "Un point à côté de votre nom sur votre profil devient vert quand vous utilisez rpm.",
+    "es": "Un punto junto a tu nombre en tu perfil se pone verde mientras usas rpm.",
+    "de": "Ein Punkt neben deinem Namen auf deinem Profil wird grün, solange du rpm benutzt.",
+    "zh-Hans": "当你正在使用 rpm 时，你主页上名字旁边的圆点会变成绿色。",
+    "comment": "Settings, My account: hint under the Show when I'm online switch."
+  },
+  "ProfileSetup_OnlineTitle": {
+    "en": "Show when you're online?",
+    "fr": "Montrer quand vous êtes en ligne ?",
+    "es": "¿Mostrar cuándo estás en línea?",
+    "de": "Zeigen, wann du online bist?",
+    "zh-Hans": "显示你是否在线？",
+    "comment": "Profile setup: title of the step that turns on the online dot."
+  },
+  "ProfileSetup_OnlineBody": {
+    "en": "A dot by your name turns green while you're using rpm, so your friends know you're around. It stays off unless you turn it on, and you can change it any time in Settings.",
+    "fr": "Un point à côté de votre nom devient vert quand vous utilisez rpm, pour que vos amis sachent que vous êtes là. Il reste désactivé tant que vous ne l'activez pas, et vous pouvez changer d'avis à tout moment dans les Réglages.",
+    "es": "Un punto junto a tu nombre se pone verde mientras usas rpm, para que tus amigos sepan que estás por aquí. Está desactivado hasta que lo actives y puedes cambiarlo cuando quieras en Ajustes.",
+    "de": "Ein Punkt neben deinem Namen wird grün, solange du rpm benutzt, damit deine Freunde wissen, dass du da bist. Er bleibt aus, bis du ihn einschaltest, und du kannst das jederzeit in den Einstellungen ändern.",
+    "zh-Hans": "当你使用 rpm 时，名字旁边的圆点会变成绿色，让朋友知道你在。除非你打开，否则它一直是关闭的，你随时可以在设置里更改。",
+    "comment": "Profile setup: words under the title of the online dot step."
+  },
+  "Rpm_Settings_ProfileGlow": {
+    "en": "Sparkle around my photo",
+    "fr": "Scintillement autour de ma photo",
+    "es": "Destellos alrededor de mi foto",
+    "de": "Funkeln um mein Foto",
+    "zh-Hans": "头像周围的闪光",
+    "comment": "Settings, My account: switch for the gold sparkles around a supporter's photo on their profile."
+  },
+  "Rpm_Settings_ProfileGlowHint": {
+    "en": "As a supporter, your photo glows with gold sparkles on your profile. Turn it off and everyone sees just the gold ring.",
+    "fr": "En tant que supporter, votre photo scintille de lumières dorées sur votre profil. Désactivez l'option et tout le monde ne verra que l'anneau doré.",
+    "es": "Como supporter, tu foto brilla con destellos dorados en tu perfil. Desactívalo y todos verán solo el anillo dorado.",
+    "de": "Als Supporter funkelt dein Foto auf deinem Profil mit goldenen Lichtern. Schalte es aus, und alle sehen nur den goldenen Ring.",
+    "zh-Hans": "作为支持者，你主页上的头像周围会闪烁金色光点。关闭后，所有人只会看到金色圆环。",
+    "comment": "Settings, My account: hint under the Sparkle around my photo switch."
+  },
   "Rpm_Queue_ToComeOne": {
     "en": "1 track to come",
     "fr": "1 morceau à venir",
