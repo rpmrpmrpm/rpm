@@ -16869,11 +16869,11 @@
     "comment": "Profile setup: words under the title of the online dot step."
   },
   "Rpm_Settings_ProfileGlow": {
-    "en": "Sparkle around my photo",
-    "fr": "Scintillement autour de ma photo",
-    "es": "Destellos alrededor de mi foto",
-    "de": "Funkeln um mein Foto",
-    "zh-Hans": "头像周围的闪光",
+    "en": "Supporter effect on profile picture",
+    "fr": "Effet supporter sur la photo de profil",
+    "es": "Efecto de supporter en la foto de perfil",
+    "de": "Supporter-Effekt auf dem Profilbild",
+    "zh-Hans": "头像上的支持者特效",
     "comment": "Settings, My account: switch for the gold sparkles around a supporter's photo on their profile."
   },
   "Rpm_Settings_ProfileGlowHint": {
