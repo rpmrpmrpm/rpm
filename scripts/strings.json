@@ -25033,6 +25033,14 @@
     "zh-Hans": "本地电台",
     "comment": "Heading over the row of the listener's country's most played stations on the phone's radio home."
   },
+  "Radio_HomeSavedStations": {
+    "en": "Your saved stations",
+    "fr": "Vos stations enregistrées",
+    "es": "Tus emisoras guardadas",
+    "de": "Deine gespeicherten Sender",
+    "zh-Hans": "你保存的电台",
+    "comment": "Heading over the row of all the listener's saved (hearted) stations on the phone's radio home, drawn like the Local stations row (Radio_HomeLocal)."
+  },
   "Radio_HomePopular": {
     "en": "Most popular",
     "fr": "Les plus populaires",
