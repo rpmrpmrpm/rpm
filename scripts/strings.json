@@ -8260,6 +8260,54 @@
     "zh-Hans": "你解锁了徽章「{0}」",
     "comment": "Phone notifications page: a badge was unlocked. {0} is the badge's name."
   },
+  "BadgeUnlocked_Title": {
+    "en": "New badge unlocked!",
+    "fr": "Nouveau badge débloqué !",
+    "es": "¡Nueva insignia desbloqueada!",
+    "de": "Neues Abzeichen freigeschaltet!",
+    "zh-Hans": "解锁了新徽章！",
+    "comment": "Phones: the celebration shown when the reader's collection unlocks a new profile badge: a gold medal spins in, then the badge's name on its pill. Its title, over the badge's name."
+  },
+  "BadgeUnlocked_Body": {
+    "en": "Your collection just earned it. Wear it under your name so everyone can see!",
+    "fr": "Votre collection vient de le gagner. Portez-le sous votre nom pour que tout le monde le voie !",
+    "es": "Tu colección acaba de ganarla. ¡Llévala bajo tu nombre para que todos la vean!",
+    "de": "Deine Sammlung hat es sich gerade verdient. Trag es unter deinem Namen, damit alle es sehen!",
+    "zh-Hans": "这是你的收藏刚刚赢得的。把它佩戴在你的名字下面，让大家都看到吧！",
+    "comment": "Phones: the celebration shown when the reader's collection unlocks a new profile badge: a gold medal spins in, then the badge's name on its pill. The line under the badge's name."
+  },
+  "BadgeUnlocked_MoreOne": {
+    "en": "And one more, too!",
+    "fr": "Et un autre en plus !",
+    "es": "¡Y una más!",
+    "de": "Und noch eins dazu!",
+    "zh-Hans": "还有一枚哦！",
+    "comment": "Phones: the celebration shown when the reader's collection unlocks a new profile badge: a gold medal spins in, then the badge's name on its pill. Shown when two badges were unlocked at once; the other one is not named."
+  },
+  "BadgeUnlocked_More": {
+    "en": "And {0} more, too!",
+    "fr": "Et {0} autres en plus !",
+    "es": "¡Y {0} más!",
+    "de": "Und noch {0} dazu!",
+    "zh-Hans": "还有另外 {0} 枚哦！",
+    "comment": "Phones: the celebration shown when the reader's collection unlocks a new profile badge: a gold medal spins in, then the badge's name on its pill. Shown when more than two badges were unlocked at once. {0} is how many more (2 or more)."
+  },
+  "BadgeUnlocked_Wear": {
+    "en": "Wear it",
+    "fr": "Le porter",
+    "es": "Llevarla",
+    "de": "Tragen",
+    "zh-Hans": "佩戴",
+    "comment": "Phones: the celebration shown when the reader's collection unlocks a new profile badge: a gold medal spins in, then the badge's name on its pill. Button: shows this badge under the reader's name on their profile."
+  },
+  "BadgeUnlocked_Close": {
+    "en": "Nice!",
+    "fr": "Super !",
+    "es": "¡Genial!",
+    "de": "Super!",
+    "zh-Hans": "太棒了！",
+    "comment": "Phones: the celebration shown when the reader's collection unlocks a new profile badge: a gold medal spins in, then the badge's name on its pill. Button: closes the celebration."
+  },
   "Rpm_Profile_BannerPhoto": {
     "en": "Choose a photo",
     "fr": "Choisir une photo",
