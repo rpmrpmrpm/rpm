@@ -261,7 +261,8 @@ def check_swift_keys(strings: dict) -> int:
 
 
 ANDROID_SOURCES = workspace.path("RPM.Android")
-ANDROID_USES = re.compile(r"(?:\bR\.string\.|@string/)([A-Za-z0-9_]+)")
+# A name followed by "*" is a pattern (a resource keep rule such as "@string/DecadeArticle_*"), not a key.
+ANDROID_USES = re.compile(r"(?:\bR\.string\.|@string/)([A-Za-z0-9_]+)(?![A-Za-z0-9_*])")
 
 
 def check_android_keys(strings: dict) -> int:
