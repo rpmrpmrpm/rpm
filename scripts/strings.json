@@ -7354,7 +7354,103 @@
     "es": "General",
     "de": "Allgemein",
     "zh-Hans": "通用",
-    "comment": "Phone settings page: tab with the app version, crash reports and the cover cache."
+    "comment": "Phone settings page (iPhone and Android phone): tab with the language, downloads, startup and About cards."
+  },
+  "Rpm_Settings_Language": {
+    "en": "Language",
+    "fr": "Langue",
+    "es": "Idioma",
+    "de": "Sprache",
+    "zh-Hans": "语言",
+    "comment": "Phone settings page (iPhone and Android phone): heading of the General card that holds the app language and the description language."
+  },
+  "Rpm_Settings_DescriptionLanguage": {
+    "en": "Description language",
+    "fr": "Langue des descriptions",
+    "es": "Idioma de las descripciones",
+    "de": "Sprache der Beschreibungen",
+    "zh-Hans": "简介语言",
+    "comment": "Phone settings page (iPhone and Android phone): label over the menu that picks the language of the Wikipedia texts on artist and album pages."
+  },
+  "Rpm_Settings_CachedArtwork": {
+    "en": "Cached artwork",
+    "fr": "Pochettes en cache",
+    "es": "Carátulas en caché",
+    "de": "Zwischengespeicherte Cover",
+    "zh-Hans": "已缓存的封面",
+    "comment": "Phone settings page (iPhone and Android phone): label over the size of the kept covers, with a Clear key beside it."
+  },
+  "Rpm_Settings_Startup": {
+    "en": "Startup",
+    "fr": "Démarrage",
+    "es": "Inicio",
+    "de": "Start",
+    "zh-Hans": "启动",
+    "comment": "Phone settings page (iPhone and Android phone): heading of the General card with the opening sound and the first-run hints."
+  },
+  "Rpm_Settings_Credits": {
+    "en": "Credits",
+    "fr": "Crédits",
+    "es": "Créditos",
+    "de": "Mitwirkende",
+    "zh-Hans": "致谢",
+    "comment": "Phone settings page (iPhone and Android phone): key in the About card that opens the acknowledgements."
+  },
+  "Rpm_Settings_AppInterface": {
+    "en": "App interface",
+    "fr": "Interface de l’app",
+    "es": "Interfaz de la app",
+    "de": "App-Oberfläche",
+    "zh-Hans": "应用界面",
+    "comment": "Phone settings page (iPhone and Android phone): heading of the Appearance card with the background, the button colours and night mode."
+  },
+  "Rpm_Settings_ButtonColours": {
+    "en": "Button colours",
+    "fr": "Couleur des boutons",
+    "es": "Color de los botones",
+    "de": "Farbe der Tasten",
+    "zh-Hans": "按钮颜色",
+    "comment": "Phone settings page (iPhone and Android phone): label over the colour bubbles that tint the app's buttons and cards."
+  },
+  "Rpm_Settings_PlayerAndLibrary": {
+    "en": "Player and library",
+    "fr": "Lecteur et bibliothèque",
+    "es": "Reproductor y biblioteca",
+    "de": "Player und Mediathek",
+    "zh-Hans": "播放器和资料库",
+    "comment": "Phone settings page (iPhone and Android phone): heading of the Appearance card with cover corners, the visualizer, karaoke, disc art and the landscape player."
+  },
+  "Rpm_Settings_Visualizer": {
+    "en": "Visualizer",
+    "fr": "Visualiseur",
+    "es": "Visualizador",
+    "de": "Visualizer",
+    "zh-Hans": "可视化效果",
+    "comment": "Phone settings page (iPhone and Android phone): switch for the bars beside the player's cover that move with the music."
+  },
+  "Rpm_Settings_DefaultDiscArt": {
+    "en": "Default disc art",
+    "fr": "Disque par défaut",
+    "es": "Disco por defecto",
+    "de": "Standard-Disc",
+    "zh-Hans": "默认唱片图案",
+    "comment": "Phone settings page (iPhone and Android phone): label over the menu that picks what spins for an album with no disc picture: a CD or a vinyl record."
+  },
+  "Rpm_Settings_LandscapeView": {
+    "en": "Landscape view",
+    "fr": "Vue paysage",
+    "es": "Vista horizontal",
+    "de": "Querformat",
+    "zh-Hans": "横屏视图",
+    "comment": "Phone settings page (iPhone and Android phone): label over the Classic/Modern choice for the player with the phone on its side."
+  },
+  "Rpm_Settings_HowToMatch": {
+    "en": "How to match",
+    "fr": "Comment égaliser",
+    "es": "Cómo igualar",
+    "de": "Angleichen nach",
+    "zh-Hans": "匹配方式",
+    "comment": "Phone settings page (iPhone and Android phone): label over the volume levelling menu: off, match albums, match tracks."
   },
   "Rpm_Settings_Appearance": {
     "en": "Appearance",
