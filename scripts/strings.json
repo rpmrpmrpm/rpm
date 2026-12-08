@@ -26389,6 +26389,30 @@
     "zh-Hans": "最受欢迎",
     "comment": "Heading over the row of the world's most played stations on the phone's radio home."
   },
+  "Radio_HomeStaffPicks": {
+    "en": "Suggested by staff",
+    "fr": "Suggestions de l'équipe",
+    "es": "Sugerencias del equipo",
+    "de": "Vom Team empfohlen",
+    "zh-Hans": "工作人员推荐",
+    "comment": "Heading on the phone's radio home, under the saved stations: groups of stations the rpm staff suggest, each shown as a banner card with its stations under it (for example every Pinguin Radio stream)."
+  },
+  "Radio_GroupAbout": {
+    "en": "About the station",
+    "fr": "À propos de la station",
+    "es": "Sobre la emisora",
+    "de": "Über den Sender",
+    "zh-Hans": "关于电台",
+    "comment": "Words before the bio on a station group's page (phone), in the style of TrackInfo_AboutAlbum on a record's page: 'About the station: Pinguin Radio is a Dutch online radio station...'. A group is the streams of one broadcaster."
+  },
+  "Radio_GroupOthers": {
+    "en": "Other suggested stations",
+    "fr": "Autres stations suggérées",
+    "es": "Otras emisoras sugeridas",
+    "de": "Weitere empfohlene Sender",
+    "zh-Hans": "其他推荐电台",
+    "comment": "Heading of the row at the foot of a station group's page (phone): the other groups of stations the staff suggest, each as a banner card. A group is the streams of one broadcaster, such as Pinguin Radio."
+  },
   "Radio_HomePinned": {
     "en": "Pinned",
     "fr": "Épinglée",
