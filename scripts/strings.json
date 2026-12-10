@@ -26661,6 +26661,14 @@
     "zh-Hans": "要取消关联 {0} 吗？",
     "comment": "Cloud settings, Linked storage card: confirm before unlinking. {0} is the provider name."
   },
+  "Linked_UnlinkFailed": {
+    "en": "{0} was not unlinked. Try again.",
+    "fr": "{0} n'a pas été dissocié. Réessayez.",
+    "es": "{0} no se ha desvinculado. Vuelve a intentarlo.",
+    "de": "Die Verknüpfung mit {0} wurde nicht aufgehoben. Versuche es erneut.",
+    "zh-Hans": "{0} 未取消关联。请重试。",
+    "comment": "Cloud settings, Linked storage card: unlinking failed. {0} is the provider name."
+  },
   "Linked_UnlinkBody": {
     "en": "Remove {0} tracks from your library? The files stay in {1}.",
     "fr": "Retirer {0} titres de votre bibliothèque ? Les fichiers restent dans {1}.",
@@ -26732,6 +26740,14 @@
     "de": "Speichern",
     "zh-Hans": "保存",
     "comment": "Folder picker of a linked storage account: saves the ticked folders."
+  },
+  "Linked_SaveFailed": {
+    "en": "The folders were not saved. Try again.",
+    "fr": "Les dossiers n'ont pas été enregistrés. Réessayez.",
+    "es": "No se han guardado las carpetas. Vuelve a intentarlo.",
+    "de": "Die Ordner wurden nicht gespeichert. Versuche es erneut.",
+    "zh-Hans": "文件夹未保存。请重试。",
+    "comment": "Folder picker of a linked storage account: saving the ticked folders failed."
   },
   "Linked_RemoveFolderBody": {
     "en": "Remove {0} tracks in {1} from your library?",
