@@ -26468,5 +26468,325 @@
     "de": "Aus gespeicherten Sendern entfernen",
     "zh-Hans": "从已保存的电台中移除",
     "comment": "Long-press menu on a saved radio station (phone): the opposite of Radio_Save."
+  },
+  "Linked_Heading": {
+    "en": "Linked storage",
+    "fr": "Stockage lié",
+    "es": "Almacenamiento vinculado",
+    "de": "Verknüpfter Speicher",
+    "zh-Hans": "关联的存储",
+    "comment": "Cloud settings, Linked storage card: heading."
+  },
+  "Linked_Intro": {
+    "en": "Play music you keep in other storage. rpm adds the files to your library. They stay where they are.",
+    "fr": "Écoutez la musique que vous gardez dans un autre stockage. rpm ajoute les fichiers à votre bibliothèque. Ils restent où ils sont.",
+    "es": "Reproduce la música que guardas en otro almacenamiento. rpm añade los archivos a tu biblioteca. Se quedan donde están.",
+    "de": "Spiele Musik, die du in einem anderen Speicher hast. rpm fügt die Dateien deiner Mediathek hinzu. Sie bleiben, wo sie sind.",
+    "zh-Hans": "播放你存放在其他存储中的音乐。rpm 会把这些文件添加到你的资料库。文件保留在原处。",
+    "comment": "Cloud settings, Linked storage card: text under the heading."
+  },
+  "Linked_NotLinked": {
+    "en": "Not linked",
+    "fr": "Non lié",
+    "es": "No vinculado",
+    "de": "Nicht verknüpft",
+    "zh-Hans": "未关联",
+    "comment": "Cloud settings, Linked storage card: status of a provider that is not linked."
+  },
+  "Linked_LinkedAs": {
+    "en": "Linked as {0}",
+    "fr": "Lié en tant que {0}",
+    "es": "Vinculado como {0}",
+    "de": "Verknüpft als {0}",
+    "zh-Hans": "已关联：{0}",
+    "comment": "Cloud settings, Linked storage card: status of a linked provider. {0} is the account name at the provider."
+  },
+  "Linked_TrackCount": {
+    "en": "{0} tracks",
+    "fr": "{0} titres",
+    "es": "{0} canciones",
+    "de": "{0} Titel",
+    "zh-Hans": "{0} 首曲目",
+    "comment": "Cloud settings, Linked storage card: how many tracks come from this provider. {0} is the number."
+  },
+  "Linked_TrackCountOne": {
+    "en": "1 track",
+    "fr": "1 titre",
+    "es": "1 canción",
+    "de": "1 Titel",
+    "zh-Hans": "1 首曲目",
+    "comment": "Cloud settings, Linked storage card: Linked_TrackCount for exactly one track."
+  },
+  "Linked_Scanning": {
+    "en": "{0} (scanning)",
+    "fr": "{0} (analyse en cours)",
+    "es": "{0} (analizando)",
+    "de": "{0} (wird durchsucht)",
+    "zh-Hans": "{0}（正在扫描）",
+    "comment": "Cloud settings, Linked storage card: {0} is Linked_TrackCount, while rpm reads the folders."
+  },
+  "Linked_ComingLater": {
+    "en": "Coming later",
+    "fr": "Bientôt disponible",
+    "es": "Disponible más adelante",
+    "de": "Folgt später",
+    "zh-Hans": "即将推出",
+    "comment": "Cloud settings, Linked storage card: status of a provider that cannot be linked yet (Google Drive)."
+  },
+  "Linked_Link": {
+    "en": "Link",
+    "fr": "Lier",
+    "es": "Vincular",
+    "de": "Verknüpfen",
+    "zh-Hans": "关联",
+    "comment": "Cloud settings, Linked storage card: button that links a provider account."
+  },
+  "Linked_Folders": {
+    "en": "Folders",
+    "fr": "Dossiers",
+    "es": "Carpetas",
+    "de": "Ordner",
+    "zh-Hans": "文件夹",
+    "comment": "Cloud settings, Linked storage card: button that opens the folder picker."
+  },
+  "Linked_Unlink": {
+    "en": "Unlink",
+    "fr": "Dissocier",
+    "es": "Desvincular",
+    "de": "Verknüpfung aufheben",
+    "zh-Hans": "取消关联",
+    "comment": "Cloud settings, Linked storage card: button that unlinks a provider account, and the confirm button of Linked_UnlinkTitle."
+  },
+  "Linked_SignInAgain": {
+    "en": "Sign in to {0} again. Your tracks stay in your library.",
+    "fr": "Reconnectez-vous à {0}. Vos titres restent dans votre bibliothèque.",
+    "es": "Vuelve a iniciar sesión en {0}. Tus canciones se quedan en tu biblioteca.",
+    "de": "Melde dich erneut bei {0} an. Deine Titel bleiben in deiner Mediathek.",
+    "zh-Hans": "请重新登录 {0}。你的曲目会保留在资料库中。",
+    "comment": "Cloud settings, Linked storage card: the provider refused rpm's sign-in. {0} is the provider name."
+  },
+  "Linked_SignIn": {
+    "en": "Sign in",
+    "fr": "Se connecter",
+    "es": "Iniciar sesión",
+    "de": "Anmelden",
+    "zh-Hans": "登录",
+    "comment": "Cloud settings, Linked storage card: button next to Linked_SignInAgain."
+  },
+  "Linked_FolderUnreadable": {
+    "en": "A chosen folder could not be read. Nothing was removed.",
+    "fr": "Un dossier choisi n'a pas pu être lu. Rien n'a été retiré.",
+    "es": "No se pudo leer una carpeta elegida. No se ha quitado nada.",
+    "de": "Ein ausgewählter Ordner konnte nicht gelesen werden. Es wurde nichts entfernt.",
+    "zh-Hans": "无法读取所选的一个文件夹。没有移除任何内容。",
+    "comment": "Cloud settings, Linked storage card: the last scan found a chosen folder gone or empty and stopped."
+  },
+  "Linked_SignedOut": {
+    "en": "Sign in to rpm to link storage.",
+    "fr": "Connectez-vous à rpm pour lier un stockage.",
+    "es": "Inicia sesión en rpm para vincular un almacenamiento.",
+    "de": "Melde dich bei rpm an, um Speicher zu verknüpfen.",
+    "zh-Hans": "登录 rpm 以关联存储。",
+    "comment": "Cloud settings, Linked storage card: shown when no one is signed in."
+  },
+  "Linked_LoadFailed": {
+    "en": "Linked storage could not be loaded.",
+    "fr": "Le stockage lié n'a pas pu être chargé.",
+    "es": "No se pudo cargar el almacenamiento vinculado.",
+    "de": "Der verknüpfte Speicher konnte nicht geladen werden.",
+    "zh-Hans": "无法加载关联的存储。",
+    "comment": "Cloud settings, Linked storage card: the list could not be read."
+  },
+  "Linked_Retry": {
+    "en": "Try again",
+    "fr": "Réessayer",
+    "es": "Reintentar",
+    "de": "Erneut versuchen",
+    "zh-Hans": "重试",
+    "comment": "Cloud settings, Linked storage card and folder picker: button after a failed load."
+  },
+  "Linked_LinkFailed": {
+    "en": "{0} was not linked.",
+    "fr": "{0} n'a pas été lié.",
+    "es": "{0} no se ha vinculado.",
+    "de": "{0} wurde nicht verknüpft.",
+    "zh-Hans": "{0} 未关联。",
+    "comment": "Cloud settings, Linked storage card: the provider refused or the link failed. {0} is the provider name."
+  },
+  "Linked_LinkTimedOut": {
+    "en": "{0} was not linked because the browser did not return within 3 minutes.",
+    "fr": "{0} n'a pas été lié, car le navigateur n'est pas revenu dans les 3 minutes.",
+    "es": "{0} no se ha vinculado porque el navegador no volvió en 3 minutos.",
+    "de": "{0} wurde nicht verknüpft, weil der Browser nicht innerhalb von 3 Minuten zurückkam.",
+    "zh-Hans": "{0} 未关联，因为浏览器未在 3 分钟内返回。",
+    "comment": "Cloud settings, Linked storage card: desktop on Windows and Linux. {0} is the provider name."
+  },
+  "Linked_LinkExpired": {
+    "en": "The link took too long to finish. Try again.",
+    "fr": "La liaison a pris trop de temps. Réessayez.",
+    "es": "La vinculación tardó demasiado. Vuelve a intentarlo.",
+    "de": "Das Verknüpfen hat zu lange gedauert. Versuche es erneut.",
+    "zh-Hans": "关联耗时过长。请重试。",
+    "comment": "Cloud settings, Linked storage card: the code from the provider expired before rpm used it."
+  },
+  "Linked_ReplaceTitle": {
+    "en": "Replace {0}?",
+    "fr": "Remplacer {0} ?",
+    "es": "¿Reemplazar {0}?",
+    "de": "{0} ersetzen?",
+    "zh-Hans": "要替换 {0} 吗？",
+    "comment": "Cloud settings, Linked storage card: another account of the same provider is linked. {0} is that account's name."
+  },
+  "Linked_ReplaceBody": {
+    "en": "Its tracks are removed from your library. The files stay in {0}.",
+    "fr": "Ses titres sont retirés de votre bibliothèque. Les fichiers restent dans {0}.",
+    "es": "Sus canciones se quitan de tu biblioteca. Los archivos se quedan en {0}.",
+    "de": "Seine Titel werden aus deiner Mediathek entfernt. Die Dateien bleiben in {0}.",
+    "zh-Hans": "其曲目会从你的资料库中移除。文件仍保留在 {0} 中。",
+    "comment": "Cloud settings, Linked storage card: body of Linked_ReplaceTitle. {0} is the provider name."
+  },
+  "Linked_Replace": {
+    "en": "Replace",
+    "fr": "Remplacer",
+    "es": "Reemplazar",
+    "de": "Ersetzen",
+    "zh-Hans": "替换",
+    "comment": "Cloud settings, Linked storage card: confirm button of Linked_ReplaceTitle."
+  },
+  "Linked_UnlinkTitle": {
+    "en": "Unlink {0}?",
+    "fr": "Dissocier {0} ?",
+    "es": "¿Desvincular {0}?",
+    "de": "Verknüpfung mit {0} aufheben?",
+    "zh-Hans": "要取消关联 {0} 吗？",
+    "comment": "Cloud settings, Linked storage card: confirm before unlinking. {0} is the provider name."
+  },
+  "Linked_UnlinkBody": {
+    "en": "Remove {0} tracks from your library? The files stay in {1}.",
+    "fr": "Retirer {0} titres de votre bibliothèque ? Les fichiers restent dans {1}.",
+    "es": "¿Quitar {0} canciones de tu biblioteca? Los archivos se quedan en {1}.",
+    "de": "{0} Titel aus deiner Mediathek entfernen? Die Dateien bleiben in {1}.",
+    "zh-Hans": "要从资料库中移除 {0} 首曲目吗？文件仍保留在 {1} 中。",
+    "comment": "Cloud settings, Linked storage card: body of Linked_UnlinkTitle. {0} is the number of tracks, {1} the provider name."
+  },
+  "Linked_FoldersTitle": {
+    "en": "Folders in {0}",
+    "fr": "Dossiers dans {0}",
+    "es": "Carpetas en {0}",
+    "de": "Ordner in {0}",
+    "zh-Hans": "{0} 中的文件夹",
+    "comment": "Folder picker of a linked storage account: title. {0} is the provider name."
+  },
+  "Linked_FoldersIntro": {
+    "en": "rpm adds the music in the folders you tick.",
+    "fr": "rpm ajoute la musique des dossiers que vous cochez.",
+    "es": "rpm añade la música de las carpetas que marques.",
+    "de": "rpm fügt die Musik aus den Ordnern hinzu, die du ankreuzt.",
+    "zh-Hans": "rpm 会添加你勾选的文件夹中的音乐。",
+    "comment": "Folder picker of a linked storage account: text under the title."
+  },
+  "Linked_Suggested": {
+    "en": "Suggested",
+    "fr": "Suggestions",
+    "es": "Sugerencias",
+    "de": "Vorschläge",
+    "zh-Hans": "推荐",
+    "comment": "Folder picker of a linked storage account: heading of the folders that hold music."
+  },
+  "Linked_AllFolders": {
+    "en": "All folders",
+    "fr": "Tous les dossiers",
+    "es": "Todas las carpetas",
+    "de": "Alle Ordner",
+    "zh-Hans": "所有文件夹",
+    "comment": "Folder picker of a linked storage account: heading of the folder tree."
+  },
+  "Linked_Looking": {
+    "en": "Looking for folders with music",
+    "fr": "Recherche des dossiers contenant de la musique",
+    "es": "Buscando carpetas con música",
+    "de": "Ordner mit Musik werden gesucht",
+    "zh-Hans": "正在查找包含音乐的文件夹",
+    "comment": "Folder picker of a linked storage account: shown while the suggestions load (up to 10 seconds)."
+  },
+  "Linked_NoSuggestions": {
+    "en": "No folders with music found. Choose them below.",
+    "fr": "Aucun dossier contenant de la musique trouvé. Choisissez-les ci-dessous.",
+    "es": "No se encontraron carpetas con música. Elígelas abajo.",
+    "de": "Keine Ordner mit Musik gefunden. Wähle sie unten aus.",
+    "zh-Hans": "未找到包含音乐的文件夹。请在下方选择。",
+    "comment": "Folder picker of a linked storage account: the suggestions came back empty."
+  },
+  "Linked_FoldersFailed": {
+    "en": "The folders could not be loaded.",
+    "fr": "Les dossiers n'ont pas pu être chargés.",
+    "es": "No se pudieron cargar las carpetas.",
+    "de": "Die Ordner konnten nicht geladen werden.",
+    "zh-Hans": "无法加载文件夹。",
+    "comment": "Folder picker of a linked storage account: a folder list could not be read."
+  },
+  "Linked_Save": {
+    "en": "Save",
+    "fr": "Enregistrer",
+    "es": "Guardar",
+    "de": "Speichern",
+    "zh-Hans": "保存",
+    "comment": "Folder picker of a linked storage account: saves the ticked folders."
+  },
+  "Linked_RemoveFolderBody": {
+    "en": "Remove {0} tracks in {1} from your library?",
+    "fr": "Retirer {0} titres de {1} de votre bibliothèque ?",
+    "es": "¿Quitar de tu biblioteca {0} canciones de {1}?",
+    "de": "{0} Titel in {1} aus deiner Mediathek entfernen?",
+    "zh-Hans": "要从资料库中移除 {1} 中的 {0} 首曲目吗？",
+    "comment": "Folder picker of a linked storage account: asked before unticked folders are saved. {0} is the number of tracks, {1} the folder name or names."
+  },
+  "Linked_RemoveAllBody": {
+    "en": "Remove all {0} tracks from {1} from your library?",
+    "fr": "Retirer de votre bibliothèque les {0} titres de {1} ?",
+    "es": "¿Quitar de tu biblioteca las {0} canciones de {1}?",
+    "de": "Alle {0} Titel aus {1} aus deiner Mediathek entfernen?",
+    "zh-Hans": "要从资料库中移除来自 {1} 的全部 {0} 首曲目吗？",
+    "comment": "Folder picker of a linked storage account: asked before saving with no folder ticked. {0} is the number of tracks, {1} the provider name."
+  },
+  "Linked_Remove": {
+    "en": "Remove",
+    "fr": "Retirer",
+    "es": "Quitar",
+    "de": "Entfernen",
+    "zh-Hans": "移除",
+    "comment": "Folder picker of a linked storage account: confirm button of Linked_RemoveFolderBody and Linked_RemoveAllBody."
+  },
+  "Linked_BrowserDoneTitle": {
+    "en": "Back to rpm",
+    "fr": "Retour à rpm",
+    "es": "Volver a rpm",
+    "de": "Zurück zu rpm",
+    "zh-Hans": "返回 rpm",
+    "comment": "Browser page after linking storage from the desktop on Windows and Linux: title."
+  },
+  "Linked_BrowserDoneBody": {
+    "en": "You can close this tab and return to rpm.",
+    "fr": "Vous pouvez fermer cet onglet et revenir à rpm.",
+    "es": "Puedes cerrar esta pestaña y volver a rpm.",
+    "de": "Du kannst diesen Tab schließen und zu rpm zurückkehren.",
+    "zh-Hans": "你可以关闭此标签页并返回 rpm。",
+    "comment": "Browser page after linking storage from the desktop on Windows and Linux: text."
+  },
+  "Linked_PlayNeedsSignin": {
+    "en": "Sign in to {0} again in Settings to play this track.",
+    "fr": "Reconnectez-vous à {0} dans les réglages pour écouter ce titre.",
+    "es": "Vuelve a iniciar sesión en {0} en Ajustes para reproducir esta canción.",
+    "de": "Melde dich in den Einstellungen erneut bei {0} an, um diesen Titel abzuspielen.",
+    "zh-Hans": "请在设置中重新登录 {0} 以播放此曲目。",
+    "comment": "Playback message for a linked track: the provider refused rpm's sign-in. {0} is the provider name."
+  },
+  "Linked_PlayMissing": {
+    "en": "This file is no longer in {0}.",
+    "fr": "Ce fichier n'est plus dans {0}.",
+    "es": "Este archivo ya no está en {0}.",
+    "de": "Diese Datei ist nicht mehr in {0}.",
+    "zh-Hans": "此文件已不在 {0} 中。",
+    "comment": "Playback message for a linked track: the file was deleted or moved out of the chosen folders. {0} is the provider name."
   }
 }
