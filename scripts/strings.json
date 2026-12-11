@@ -26702,11 +26702,11 @@
     "comment": "Folder picker of a linked storage account: text under the title."
   },
   "Linked_Suggested": {
-    "en": "Suggested",
-    "fr": "Suggestions",
-    "es": "Sugerencias",
-    "de": "Vorschläge",
-    "zh-Hans": "推荐",
+    "en": "Folders with music",
+    "fr": "Dossiers avec de la musique",
+    "es": "Carpetas con música",
+    "de": "Ordner mit Musik",
+    "zh-Hans": "包含音乐的文件夹",
     "comment": "Folder picker of a linked storage account: heading of the folders that hold music."
   },
   "Linked_AllFolders": {
@@ -26716,6 +26716,70 @@
     "de": "Alle Ordner",
     "zh-Hans": "所有文件夹",
     "comment": "Folder picker of a linked storage account: heading of the folder tree."
+  },
+  "Linked_FolderCount": {
+    "en": "{0} folders",
+    "fr": "{0} dossiers",
+    "es": "{0} carpetas",
+    "de": "{0} Ordner",
+    "zh-Hans": "{0} 个文件夹",
+    "comment": "Folder picker of a linked storage account: how many folders are ticked, in the total at the bottom, or how many folders a folder holds. {0} is the number."
+  },
+  "Linked_FolderCountOne": {
+    "en": "1 folder",
+    "fr": "1 dossier",
+    "es": "1 carpeta",
+    "de": "1 Ordner",
+    "zh-Hans": "1 个文件夹",
+    "comment": "Folder picker of a linked storage account: Linked_FolderCount for exactly one folder."
+  },
+  "Linked_TrackCountAtLeast": {
+    "en": "At least {0} tracks",
+    "fr": "Au moins {0} titres",
+    "es": "Al menos {0} canciones",
+    "de": "Mindestens {0} Titel",
+    "zh-Hans": "至少 {0} 首曲目",
+    "comment": "Folder picker of a linked storage account: the total at the bottom when the count of a large folder stopped early. {0} is the number counted so far."
+  },
+  "Linked_Counting": {
+    "en": "Counting tracks",
+    "fr": "Comptage des titres",
+    "es": "Contando canciones",
+    "de": "Titel werden gezählt",
+    "zh-Hans": "正在统计曲目",
+    "comment": "Folder picker of a linked storage account: the total at the bottom while the tracks of the ticked folders are counted."
+  },
+  "Linked_CountFailed": {
+    "en": "The tracks could not be counted.",
+    "fr": "Les titres n'ont pas pu être comptés.",
+    "es": "No se pudieron contar las canciones.",
+    "de": "Die Titel konnten nicht gezählt werden.",
+    "zh-Hans": "无法统计曲目。",
+    "comment": "Folder picker of a linked storage account: the total at the bottom when a ticked folder could not be counted."
+  },
+  "Linked_ReadsAll": {
+    "en": "No folder ticked. rpm reads all folders.",
+    "fr": "Aucun dossier coché. rpm lit tous les dossiers.",
+    "es": "Ninguna carpeta marcada. rpm lee todas las carpetas.",
+    "de": "Kein Ordner angekreuzt. rpm liest alle Ordner.",
+    "zh-Hans": "未勾选文件夹。rpm 会读取所有文件夹。",
+    "comment": "Folder picker of a linked storage account: the total at the bottom when no folder is ticked."
+  },
+  "Linked_FolderEmpty": {
+    "en": "No music in this folder.",
+    "fr": "Aucune musique dans ce dossier.",
+    "es": "No hay música en esta carpeta.",
+    "de": "Keine Musik in diesem Ordner.",
+    "zh-Hans": "此文件夹中没有音乐。",
+    "comment": "Folder picker of a linked storage account: the right pane when the chosen folder holds no audio files and no folders."
+  },
+  "Linked_FolderFailed": {
+    "en": "This folder could not be read.",
+    "fr": "Ce dossier n'a pas pu être lu.",
+    "es": "No se pudo leer esta carpeta.",
+    "de": "Dieser Ordner konnte nicht gelesen werden.",
+    "zh-Hans": "无法读取此文件夹。",
+    "comment": "Folder picker of a linked storage account: the right pane when the chosen folder could not be read. Shown with Linked_Retry."
   },
   "Linked_Looking": {
     "en": "Looking for folders with music",
