@@ -13484,6 +13484,174 @@
     "zh-Hans": "每月 €15 / $15。",
     "comment": "Storage-full window: what supporting rpm costs."
   },
+  "Supporter_StopsTitle": {
+    "en": "Choose how much you support rpm",
+    "fr": "Choisissez votre soutien à rpm",
+    "es": "Elige cuánto apoyas a rpm",
+    "de": "Wähle, wie viel du rpm unterstützt",
+    "zh-Hans": "选择你对 rpm 的支持方式",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): the heading above the slider."
+  },
+  "Supporter_StopFree": {
+    "en": "Free",
+    "fr": "Gratuit",
+    "es": "Gratis",
+    "de": "Kostenlos",
+    "zh-Hans": "免费",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): the name under the first position (€0)."
+  },
+  "Supporter_StopGb100": {
+    "en": "100 GB",
+    "fr": "100 Go",
+    "es": "100 GB",
+    "de": "100 GB",
+    "zh-Hans": "100 GB",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): the name under the €5 position."
+  },
+  "Supporter_StopGb250": {
+    "en": "250 GB",
+    "fr": "250 Go",
+    "es": "250 GB",
+    "de": "250 GB",
+    "zh-Hans": "250 GB",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): the name under the €10 position."
+  },
+  "Supporter_StopUnlimited": {
+    "en": "Unlimited",
+    "fr": "Illimité",
+    "es": "Ilimitado",
+    "de": "Unbegrenzt",
+    "zh-Hans": "不限量",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): the name under the €15 position."
+  },
+  "Supporter_StopFreeDetail": {
+    "en": "25 GB of cloud storage, free for every account.",
+    "fr": "25 Go de stockage cloud, gratuits pour chaque compte.",
+    "es": "25 GB de almacenamiento en la nube, gratis para cada cuenta.",
+    "de": "25 GB Cloud-Speicher, kostenlos für jedes Konto.",
+    "zh-Hans": "25 GB 云端空间，每个账户免费。",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): what the €0 position gives."
+  },
+  "Supporter_StopGb100Detail": {
+    "en": "100 GB of cloud storage and every supporter extra. €5 / $5 a month (€0.05 per GB).",
+    "fr": "100 Go de stockage cloud et tous les avantages des soutiens. 5 € / 5 $ par mois (0,05 € par Go).",
+    "es": "100 GB de almacenamiento en la nube y todas las ventajas de colaborador. 5 € / 5 $ al mes (0,05 € por GB).",
+    "de": "100 GB Cloud-Speicher und alle Extras für Unterstützer. 5 € / 5 $ pro Monat (0,05 € pro GB).",
+    "zh-Hans": "100 GB 云端空间及全部支持者福利。每月 €5 / $5（每 GB €0.05）。",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): what the €5 position gives and costs. Prices include VAT."
+  },
+  "Supporter_StopGb250Detail": {
+    "en": "250 GB of cloud storage and every supporter extra. €10 / $10 a month (€0.04 per GB).",
+    "fr": "250 Go de stockage cloud et tous les avantages des soutiens. 10 € / 10 $ par mois (0,04 € par Go).",
+    "es": "250 GB de almacenamiento en la nube y todas las ventajas de colaborador. 10 € / 10 $ al mes (0,04 € por GB).",
+    "de": "250 GB Cloud-Speicher und alle Extras für Unterstützer. 10 € / 10 $ pro Monat (0,04 € pro GB).",
+    "zh-Hans": "250 GB 云端空间及全部支持者福利。每月 €10 / $10（每 GB €0.04）。",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): what the €10 position gives and costs. Prices include VAT."
+  },
+  "Supporter_StopUnlimitedDetail": {
+    "en": "Unlimited cloud storage and every supporter extra. €15 / $15 a month.",
+    "fr": "Stockage cloud illimité et tous les avantages des soutiens. 15 € / 15 $ par mois.",
+    "es": "Almacenamiento en la nube ilimitado y todas las ventajas de colaborador. 15 € / 15 $ al mes.",
+    "de": "Unbegrenzter Cloud-Speicher und alle Extras für Unterstützer. 15 € / 15 $ pro Monat.",
+    "zh-Hans": "不限量云端空间及全部支持者福利。每月 €15 / $15。",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): what the €15 position gives and costs. No price per GB here, on purpose."
+  },
+  "Supporter_ChangeTo": {
+    "en": "Change to {0}",
+    "fr": "Passer à {0}",
+    "es": "Cambiar a {0}",
+    "de": "Zu {0} wechseln",
+    "zh-Hans": "改为 {0}",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): button for a supporter on another stop. {0} is the stop's name, for example 250 GB."
+  },
+  "Supporter_ChangeUpNote": {
+    "en": "The change applies now, and your card is charged for it today.",
+    "fr": "Le changement s'applique tout de suite, et votre carte est débitée aujourd'hui.",
+    "es": "El cambio se aplica ahora y se cobra hoy en tu tarjeta.",
+    "de": "Die Änderung gilt sofort, und deine Karte wird heute belastet.",
+    "zh-Hans": "更改立即生效，今天会从你的卡中扣款。",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): note under the button when the chosen stop is higher than the one paid for."
+  },
+  "Supporter_ChangeDownNote": {
+    "en": "You keep your current storage until the end of the month you paid for.",
+    "fr": "Vous gardez votre stockage actuel jusqu'à la fin du mois payé.",
+    "es": "Conservas tu almacenamiento actual hasta el final del mes que pagaste.",
+    "de": "Du behältst deinen aktuellen Speicher bis zum Ende des bezahlten Monats.",
+    "zh-Hans": "在已付费的月份结束前，你的当前空间保持不变。",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): note under the button when the chosen stop is lower than the one paid for."
+  },
+  "Supporter_ChangedUp": {
+    "en": "You now have {0} of cloud storage. Thank you!",
+    "fr": "Vous avez maintenant {0} de stockage cloud. Merci !",
+    "es": "Ahora tienes {0} de almacenamiento en la nube. ¡Gracias!",
+    "de": "Du hast jetzt {0} Cloud-Speicher. Danke!",
+    "zh-Hans": "你现在拥有 {0} 云端空间。谢谢你！",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): after a move up. {0} is the stop's name (100 GB, 250 GB or Unlimited)."
+  },
+  "Supporter_ChangedDown": {
+    "en": "You keep your current storage until {0}. After that you have {1}.",
+    "fr": "Vous gardez votre stockage actuel jusqu'au {0}. Ensuite, vous aurez {1}.",
+    "es": "Conservas tu almacenamiento actual hasta el {0}. Después tendrás {1}.",
+    "de": "Du behältst deinen aktuellen Speicher bis zum {0}. Danach hast du {1}.",
+    "zh-Hans": "{0} 之前你的当前空间保持不变，之后为 {1}。",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): after a move down. {0} is a date, {1} the new stop's name."
+  },
+  "Supporter_ChangeDeclined": {
+    "en": "The payment did not go through, so nothing changed.",
+    "fr": "Le paiement n'a pas abouti, rien n'a donc changé.",
+    "es": "El pago no se completó, así que nada ha cambiado.",
+    "de": "Die Zahlung ist nicht durchgegangen, daher hat sich nichts geändert.",
+    "zh-Hans": "付款未成功，因此没有任何更改。",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): a move up whose payment was declined."
+  },
+  "Supporter_ChangeFailed": {
+    "en": "The change could not be made just now. Nothing changed.",
+    "fr": "Le changement n'a pas pu être effectué pour le moment. Rien n'a changé.",
+    "es": "No se ha podido hacer el cambio ahora mismo. Nada ha cambiado.",
+    "de": "Die Änderung konnte gerade nicht vorgenommen werden. Es hat sich nichts geändert.",
+    "zh-Hans": "暂时无法完成更改。没有任何更改。",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): a change that failed for another reason."
+  },
+  "Supporter_YourStop": {
+    "en": "Your plan",
+    "fr": "Votre formule",
+    "es": "Tu plan",
+    "de": "Dein Tarif",
+    "zh-Hans": "你的方案",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): label at the position the account pays for now."
+  },
+  "Cloud_SupporterYesStop": {
+    "en": "You’re a supporter with {0} of cloud storage. Thank you!",
+    "fr": "Vous êtes un soutien de rpm, avec {0} de stockage cloud. Merci !",
+    "es": "Eres colaborador, con {0} de almacenamiento en la nube. ¡Gracias!",
+    "de": "Du bist Unterstützer, mit {0} Cloud-Speicher. Danke!",
+    "zh-Hans": "你是支持者，拥有 {0} 云端空间。谢谢你！",
+    "comment": "Cloud settings: the standing of a supporter on the 100 GB or 250 GB stop. {0} is 100 GB or 250 GB."
+  },
+  "Cloud_SupporterYesStopUntil": {
+    "en": "You’re a supporter until {0}, with {1} of cloud storage. Thank you!",
+    "fr": "Vous êtes un soutien de rpm jusqu’au {0}, avec {1} de stockage cloud. Merci !",
+    "es": "Eres colaborador hasta el {0}, con {1} de almacenamiento en la nube. ¡Gracias!",
+    "de": "Du bist Unterstützer bis zum {0}, mit {1} Cloud-Speicher. Danke!",
+    "zh-Hans": "你的支持者身份有效至 {0}，拥有 {1} 云端空间。谢谢你！",
+    "comment": "Cloud settings: the standing of a supporter on the 100 GB or 250 GB stop whose support ends. {0} is a date, {1} is 100 GB or 250 GB."
+  },
+  "CloudFull_BodySupporter": {
+    "en": "rpm will stop uploading additional music. You can choose a higher amount for more cloud storage.",
+    "fr": "rpm va cesser d'envoyer de la musique supplémentaire. Vous pouvez choisir un montant plus élevé pour plus de stockage cloud.",
+    "es": "rpm dejará de subir más música. Puedes elegir un importe mayor para tener más almacenamiento en la nube.",
+    "de": "rpm lädt keine weitere Musik mehr hoch. Du kannst einen höheren Betrag wählen, um mehr Cloud-Speicher zu bekommen.",
+    "zh-Hans": "rpm 将停止上传新的音乐。你可以选择更高的金额来获得更多云端空间。",
+    "comment": "Storage-full window, for a supporter on the 100 GB or 250 GB stop."
+  },
+  "Rpm_Profile_PlanSupporterDetailStop": {
+    "en": "{0} of cloud storage, higher bitrates, advanced recognition, DJ mode and more.",
+    "fr": "{0} de stockage cloud, débits plus élevés, reconnaissance avancée, mode DJ et plus encore.",
+    "es": "{0} de almacenamiento en la nube, mayor tasa de bits, reconocimiento avanzado, modo DJ y mucho más.",
+    "de": "{0} Cloud-Speicher, höhere Bitraten, erweiterte Erkennung, DJ-Modus und mehr.",
+    "zh-Hans": "{0} 云端空间、更高码率、高级识别、DJ 模式等更多功能。",
+    "comment": "Web Settings, supporter card: what a supporter on the 100 GB or 250 GB stop has. {0} is 100 GB or 250 GB."
+  },
   "Supporter_PerkStorage": {
     "en": "Unlimited cloud storage",
     "fr": "Stockage cloud illimité",
