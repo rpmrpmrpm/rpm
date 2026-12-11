@@ -26581,14 +26581,6 @@
     "zh-Hans": "无法读取所选的一个文件夹。没有移除任何内容。",
     "comment": "Cloud settings, Linked storage card: the last scan found a chosen folder gone or empty and stopped."
   },
-  "Linked_SignedOut": {
-    "en": "Sign in to rpm to link storage.",
-    "fr": "Connectez-vous à rpm pour lier un stockage.",
-    "es": "Inicia sesión en rpm para vincular un almacenamiento.",
-    "de": "Melde dich bei rpm an, um Speicher zu verknüpfen.",
-    "zh-Hans": "登录 rpm 以关联存储。",
-    "comment": "Cloud settings, Linked storage card: shown when no one is signed in."
-  },
   "Linked_LoadFailed": {
     "en": "Linked storage could not be loaded.",
     "fr": "Le stockage lié n'a pas pu être chargé.",
