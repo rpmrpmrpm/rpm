@@ -13482,7 +13482,15 @@
     "es": "15 € / 15 $ al mes.",
     "de": "15 € / 15 $ pro Monat.",
     "zh-Hans": "每月 €15 / $15。",
-    "comment": "Storage-full window: what supporting rpm costs."
+    "comment": "Android TV first setup: what supporting rpm costs. The App Store and Google Play sell the Unlimited amount only."
+  },
+  "Supporter_PriceFrom": {
+    "en": "From €5 / $5 a month.",
+    "fr": "À partir de 5 € / 5 $ par mois.",
+    "es": "Desde 5 € / 5 $ al mes.",
+    "de": "Ab 5 € / 5 $ pro Monat.",
+    "zh-Hans": "每月 €5 / $5 起。",
+    "comment": "Desktop setup, last step: the lowest supporter amount, beside the supporter heading. Prices include VAT."
   },
   "Supporter_StopsTitle": {
     "en": "Choose how much you support rpm",
