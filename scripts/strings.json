@@ -13613,12 +13613,20 @@
     "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): a move up whose payment was declined."
   },
   "Supporter_ChangeFailed": {
-    "en": "The change could not be made just now. Nothing changed.",
-    "fr": "Le changement n'a pas pu être effectué pour le moment. Rien n'a changé.",
-    "es": "No se ha podido hacer el cambio ahora mismo. Nada ha cambiado.",
-    "de": "Die Änderung konnte gerade nicht vorgenommen werden. Es hat sich nichts geändert.",
-    "zh-Hans": "暂时无法完成更改。没有任何更改。",
-    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): a change that failed for another reason."
+    "en": "The change could not be completed just now. Try again in a moment.",
+    "fr": "Le changement n'a pas pu être finalisé pour le moment. Réessayez dans un instant.",
+    "es": "No se ha podido completar el cambio ahora mismo. Inténtalo de nuevo en un momento.",
+    "de": "Die Änderung konnte gerade nicht abgeschlossen werden. Versuch es gleich noch einmal.",
+    "zh-Hans": "暂时无法完成更改。请稍后再试。",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): a change that failed for another reason. Whether Stripe made it is not known, so it does not say that nothing changed."
+  },
+  "Supporter_ChangeAlready": {
+    "en": "Your subscription is already set to {0}.",
+    "fr": "Votre abonnement est déjà réglé sur {0}.",
+    "es": "Tu suscripción ya está configurada en {0}.",
+    "de": "Dein Abo ist bereits auf {0} eingestellt.",
+    "zh-Hans": "你的订阅已设置为 {0}。",
+    "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): a change to the stop the subscription already renews at, for example after a move down. {0} is the stop's name."
   },
   "Supporter_YourStop": {
     "en": "Your plan",
@@ -13667,6 +13675,14 @@
     "de": "Unbegrenzter Cloud-Speicher",
     "zh-Hans": "无限云存储",
     "comment": "Supporter window: one of the benefits listed on the offer card."
+  },
+  "Supporter_PerkStorageRange": {
+    "en": "100 GB to unlimited cloud storage",
+    "fr": "De 100 Go à un stockage cloud illimité",
+    "es": "De 100 GB a almacenamiento en la nube ilimitado",
+    "de": "100 GB bis unbegrenzter Cloud-Speicher",
+    "zh-Hans": "100 GB 至无限云存储",
+    "comment": "Desktop setup, last step: the storage benefit on the supporter card, next to the lowest amount (Supporter_PriceFrom)."
   },
   "Supporter_PerkRecognition": {
     "en": "Advanced audio recognition",
