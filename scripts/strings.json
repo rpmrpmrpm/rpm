@@ -24765,14 +24765,6 @@
     "zh-Hans": "从其他应用导入",
     "comment": "Title of the window that imports a library from another music app."
   },
-  "Migration_ChooseKicker": {
-    "en": "Where is your music now?",
-    "fr": "Où se trouve votre musique ?",
-    "es": "¿Dónde está tu música ahora?",
-    "de": "Wo ist Ihre Musik jetzt?",
-    "zh-Hans": "你的音乐现在在哪里？",
-    "comment": "Import from another app: heading above the list of apps."
-  },
   "Migration_SourceMusicBee": {
     "en": "MusicBee",
     "fr": "MusicBee",
@@ -24820,14 +24812,6 @@
     "de": "iBroadcast",
     "zh-Hans": "iBroadcast",
     "comment": "Import from another app: the iBroadcast choice. A product name."
-  },
-  "Migration_HintOnline": {
-    "en": "Signs in to your account",
-    "fr": "Se connecte à votre compte",
-    "es": "Inicia sesión en tu cuenta",
-    "de": "Meldet sich bei Ihrem Konto an",
-    "zh-Hans": "登录你的账户",
-    "comment": "Import from another app: the line under an online service's choice (iBroadcast)."
   },
   "Migration_IBroadcastSignIn": {
     "en": "Sign in to iBroadcast",
@@ -24908,22 +24892,6 @@
     "de": "Playlist-Dateien",
     "zh-Hans": "播放列表文件",
     "comment": "Import from another app: the choice for .m3u/.pls playlist files. Also the name shown for this source in the report."
-  },
-  "Migration_HintFile": {
-    "en": "Uses the library file it saves",
-    "fr": "Utilise le fichier de bibliothèque qu'elle enregistre",
-    "es": "Usa el archivo de biblioteca que guarda",
-    "de": "Nutzt die gespeicherte Mediathekdatei",
-    "zh-Hans": "使用它保存的资料库文件",
-    "comment": "Import from another app: line under MusicBee and iTunes."
-  },
-  "Migration_HintServer": {
-    "en": "Signs in to your server",
-    "fr": "Se connecte à votre serveur",
-    "es": "Inicia sesión en tu servidor",
-    "de": "Meldet sich bei Ihrem Server an",
-    "zh-Hans": "登录你的服务器",
-    "comment": "Import from another app: line under Jellyfin, Plex and Navidrome."
   },
   "Migration_HintPlaylistFiles": {
     "en": ".m3u, .m3u8 and .pls from any player",
@@ -25165,30 +25133,6 @@
     "zh-Hans": "浏览器无法打开资料库文件中的路径。请选择存放音乐的文件夹，rpm 会在其中找到每首曲目。",
     "comment": "Import from another app, web app only: why the music folder is needed."
   },
-  "Migration_Reading": {
-    "en": "Reading the library ({0} tracks found)",
-    "fr": "Lecture de la bibliothèque ({0} titres trouvés)",
-    "es": "Leyendo la biblioteca ({0} pistas encontradas)",
-    "de": "Mediathek wird gelesen ({0} Titel gefunden)",
-    "zh-Hans": "正在读取资料库（已找到 {0} 首曲目）",
-    "comment": "Import from another app: shown while the source library is read. {0} is a number."
-  },
-  "Migration_SummaryKicker": {
-    "en": "What was found",
-    "fr": "Ce qui a été trouvé",
-    "es": "Lo que se encontró",
-    "de": "Gefunden",
-    "zh-Hans": "找到的内容",
-    "comment": "Import from another app: heading of the summary."
-  },
-  "Migration_SummaryTracks": {
-    "en": "{0} tracks ({1})",
-    "fr": "{0} titres ({1})",
-    "es": "{0} pistas ({1})",
-    "de": "{0} Titel ({1})",
-    "zh-Hans": "{0} 首曲目（{1}）",
-    "comment": "Import from another app: summary line. {0} is a number, {1} a size such as 212 GB."
-  },
   "Migration_SummaryPlaylists": {
     "en": "{0} playlists",
     "fr": "{0} playlists",
@@ -25413,30 +25357,6 @@
     "zh-Hans": "正在等待连接",
     "comment": "Import from another app: progress stage while the media server or the cloud gives no answer. The import tries again by itself."
   },
-  "Migration_ProgressTracks": {
-    "en": "{0} of {1} tracks, {2} of {3}",
-    "fr": "{0} sur {1} titres, {2} sur {3}",
-    "es": "{0} de {1} pistas, {2} de {3}",
-    "de": "{0} von {1} Titeln, {2} von {3}",
-    "zh-Hans": "{1} 首中的第 {0} 首，{3} 中的 {2}",
-    "comment": "Import from another app: progress line. {0} and {1} are numbers, {2} and {3} sizes such as 14.2 GB."
-  },
-  "Migration_ProgressCounts": {
-    "en": "Imported: {0}. Already in rpm: {1}. Not imported: {2}.",
-    "fr": "Importés : {0}. Déjà dans rpm : {1}. Non importés : {2}.",
-    "es": "Importadas: {0}. Ya en rpm: {1}. No importadas: {2}.",
-    "de": "Importiert: {0}. Bereits in rpm: {1}. Nicht importiert: {2}.",
-    "zh-Hans": "已导入：{0}。已在 rpm 中：{1}。未导入：{2}。",
-    "comment": "Import from another app: progress counts. Numbers."
-  },
-  "Migration_ProgressAlbum": {
-    "en": "Now: {0}",
-    "fr": "En cours : {0}",
-    "es": "Ahora: {0}",
-    "de": "Jetzt: {0}",
-    "zh-Hans": "当前：{0}",
-    "comment": "Import from another app: the album being imported. {0} is an album name."
-  },
   "Migration_ProgressTimeLeft": {
     "en": "About {0} left",
     "fr": "Environ {0} restant",
@@ -25549,22 +25469,6 @@
     "zh-Hans": "关闭",
     "comment": "Import from another app: button."
   },
-  "Migration_ReportTitle": {
-    "en": "Import from {0} finished",
-    "fr": "Import depuis {0} terminé",
-    "es": "Importación desde {0} terminada",
-    "de": "Import aus {0} abgeschlossen",
-    "zh-Hans": "从 {0} 导入已完成",
-    "comment": "Import from another app: heading of the report. {0} is the source."
-  },
-  "Migration_ReportCounts": {
-    "en": "{0} tracks. {1} imported, {2} already in rpm, {3} not imported.",
-    "fr": "{0} titres. {1} importés, {2} déjà dans rpm, {3} non importés.",
-    "es": "{0} pistas. {1} importadas, {2} ya en rpm, {3} no importadas.",
-    "de": "{0} Titel. {1} importiert, {2} bereits in rpm, {3} nicht importiert.",
-    "zh-Hans": "{0} 首曲目。已导入 {1} 首，{2} 首已在 rpm 中，{3} 首未导入。",
-    "comment": "Import from another app: report line. Numbers."
-  },
   "Migration_ReportNotImported": {
     "en": "Not imported",
     "fr": "Non importés",
@@ -25588,14 +25492,6 @@
     "de": "rpm hatte diese Songs bereits in einem verlustbehafteten Format. Die verlustfreien Dateien sind aufgeführt, damit Sie sie selbst importieren können.",
     "zh-Hans": "rpm 中已有这些歌曲的有损格式版本。这里列出无损文件，你可以自行导入。",
     "comment": "Import from another app: explanation under the lower quality list."
-  },
-  "Migration_ReportPlaylists": {
-    "en": "{0} playlists added",
-    "fr": "{0} playlists ajoutées",
-    "es": "{0} listas añadidas",
-    "de": "{0} Playlists hinzugefügt",
-    "zh-Hans": "已添加 {0} 个播放列表",
-    "comment": "Import from another app: report line. {0} is a number."
   },
   "Migration_ReportPlaylistUnmatched": {
     "en": "{0}: {1} entries not found",
@@ -25717,14 +25613,6 @@
     "zh-Hans": "不是音乐（播客、有声书或视频）",
     "comment": "Import from another app: why an item of the source was not imported."
   },
-  "Migration_SummaryTracksOne": {
-    "en": "1 track ({0})",
-    "fr": "1 titre ({0})",
-    "es": "1 pista ({0})",
-    "de": "1 Titel ({0})",
-    "zh-Hans": "1 首曲目（{0}）",
-    "comment": "Import from another app: summary line for one track. {0} is a size."
-  },
   "Migration_SummaryPlaylistsOne": {
     "en": "1 playlist",
     "fr": "1 playlist",
@@ -25733,13 +25621,429 @@
     "zh-Hans": "1 个播放列表",
     "comment": "Import from another app: summary line for one playlist."
   },
-  "Migration_ReportPlaylistsOne": {
-    "en": "1 playlist added",
-    "fr": "1 playlist ajoutée",
-    "es": "1 lista añadida",
-    "de": "1 Playlist hinzugefügt",
-    "zh-Hans": "已添加 1 个播放列表",
-    "comment": "Import from another app: report line for one playlist."
+  "Migration_NothingChanged": {
+    "en": "Nothing in the other app is changed or removed",
+    "fr": "Rien n'est modifié ni supprimé dans l'autre app",
+    "es": "No se cambia ni se elimina nada en la otra app",
+    "de": "In der anderen App wird nichts geändert oder entfernt",
+    "zh-Hans": "另一个应用中的内容不会被更改或删除",
+    "comment": "Import from another app: line under the title on the list of apps."
+  },
+  "Migration_GroupFile": {
+    "en": "Library file on this computer",
+    "fr": "Fichier de bibliothèque sur cet ordinateur",
+    "es": "Archivo de biblioteca en este ordenador",
+    "de": "Mediathekdatei auf diesem Computer",
+    "zh-Hans": "这台电脑上的资料库文件",
+    "comment": "Import from another app: heading over MusicBee, iTunes and playlist files on the list of apps."
+  },
+  "Migration_GroupServer": {
+    "en": "Your media server",
+    "fr": "Votre serveur multimédia",
+    "es": "Tu servidor multimedia",
+    "de": "Ihr Medienserver",
+    "zh-Hans": "你的媒体服务器",
+    "comment": "Import from another app: heading over Jellyfin, Plex and Navidrome on the list of apps."
+  },
+  "Migration_GroupOnline": {
+    "en": "Online",
+    "fr": "En ligne",
+    "es": "En línea",
+    "de": "Online",
+    "zh-Hans": "在线",
+    "comment": "Import from another app: heading over iBroadcast on the list of apps."
+  },
+  "Migration_CarriesLibraryFile": {
+    "en": "Ratings, favourites, plays, playlists in folders",
+    "fr": "Notes, favoris, lectures, playlists dans leurs dossiers",
+    "es": "Valoraciones, favoritos, reproducciones, listas en carpetas",
+    "de": "Bewertungen, Favoriten, Wiedergaben, Playlists in Ordnern",
+    "zh-Hans": "评分、收藏、播放次数、文件夹中的播放列表",
+    "comment": "Import from another app: what is imported from MusicBee and iTunes, under their names on the list of apps."
+  },
+  "Migration_CarriesJellyfin": {
+    "en": "Favourites, plays, playlists",
+    "fr": "Favoris, lectures, playlists",
+    "es": "Favoritos, reproducciones, listas",
+    "de": "Favoriten, Wiedergaben, Playlists",
+    "zh-Hans": "收藏、播放次数、播放列表",
+    "comment": "Import from another app: what is imported from Jellyfin, under its name on the list of apps."
+  },
+  "Migration_CarriesPlex": {
+    "en": "Ratings, plays, playlists",
+    "fr": "Notes, lectures, playlists",
+    "es": "Valoraciones, reproducciones, listas",
+    "de": "Bewertungen, Wiedergaben, Playlists",
+    "zh-Hans": "评分、播放次数、播放列表",
+    "comment": "Import from another app: what is imported from Plex, under its name on the list of apps."
+  },
+  "Migration_CarriesNavidrome": {
+    "en": "Ratings, favourites, plays, playlists",
+    "fr": "Notes, favoris, lectures, playlists",
+    "es": "Valoraciones, favoritos, reproducciones, listas",
+    "de": "Bewertungen, Favoriten, Wiedergaben, Playlists",
+    "zh-Hans": "评分、收藏、播放次数、播放列表",
+    "comment": "Import from another app: what is imported from Navidrome, under its name on the list of apps."
+  },
+  "Migration_CarriesIBroadcast": {
+    "en": "Favourites, plays, playlists, tags",
+    "fr": "Favoris, lectures, playlists, tags",
+    "es": "Favoritos, reproducciones, listas, etiquetas",
+    "de": "Favoriten, Wiedergaben, Playlists, Tags",
+    "zh-Hans": "收藏、播放次数、播放列表、标签",
+    "comment": "Import from another app: what is imported from iBroadcast, under its name on the list of apps."
+  },
+  "Migration_WhoLibraryFile": {
+    "en": "Library file",
+    "fr": "Fichier de bibliothèque",
+    "es": "Archivo de biblioteca",
+    "de": "Mediathekdatei",
+    "zh-Hans": "资料库文件",
+    "comment": "Import from another app: top right of the window, above the name of the library file."
+  },
+  "Migration_WhoServer": {
+    "en": "{0} server",
+    "fr": "Serveur {0}",
+    "es": "Servidor {0}",
+    "de": "{0}-Server",
+    "zh-Hans": "{0} 服务器",
+    "comment": "Import from another app: top right of the window, under the server's name. {0} is Jellyfin, Plex or Navidrome."
+  },
+  "Migration_WhoYourLibrary": {
+    "en": "Your library",
+    "fr": "Votre bibliothèque",
+    "es": "Tu biblioteca",
+    "de": "Ihre Mediathek",
+    "zh-Hans": "你的资料库",
+    "comment": "Import from another app: top right of the window when importing from iBroadcast."
+  },
+  "Migration_WhoPlaylistFiles": {
+    "en": "{0} playlist files",
+    "fr": "{0} fichiers de playlist",
+    "es": "{0} archivos de lista",
+    "de": "{0} Playlist-Dateien",
+    "zh-Hans": "{0} 个播放列表文件",
+    "comment": "Import from another app: top right of the window when importing playlist files. {0} is a number above 1."
+  },
+  "Migration_WhoPlaylistFilesOne": {
+    "en": "1 playlist file",
+    "fr": "1 fichier de playlist",
+    "es": "1 archivo de lista",
+    "de": "1 Playlist-Datei",
+    "zh-Hans": "1 个播放列表文件",
+    "comment": "Import from another app: top right of the window when importing one playlist file."
+  },
+  "Migration_TracksFound": {
+    "en": "Tracks found",
+    "fr": "Titres trouvés",
+    "es": "Canciones encontradas",
+    "de": "Gefundene Titel",
+    "zh-Hans": "已找到的曲目",
+    "comment": "Import from another app: label under the number of tracks found while the library is read."
+  },
+  "Migration_StatTracks": {
+    "en": "Tracks",
+    "fr": "Titres",
+    "es": "Canciones",
+    "de": "Titel",
+    "zh-Hans": "曲目",
+    "comment": "Import from another app: label under the number of tracks on the summary."
+  },
+  "Migration_StatAlbums": {
+    "en": "Albums",
+    "fr": "Albums",
+    "es": "Álbumes",
+    "de": "Alben",
+    "zh-Hans": "专辑",
+    "comment": "Import from another app: label under the number of albums on the summary."
+  },
+  "Migration_StatArtists": {
+    "en": "Artists",
+    "fr": "Artistes",
+    "es": "Artistas",
+    "de": "Interpreten",
+    "zh-Hans": "艺人",
+    "comment": "Import from another app: label under the number of artists on the summary."
+  },
+  "Migration_StatHours": {
+    "en": "Hours",
+    "fr": "Heures",
+    "es": "Horas",
+    "de": "Stunden",
+    "zh-Hans": "小时",
+    "comment": "Import from another app: label under the playing time in hours on the summary."
+  },
+  "Migration_StatMinutes": {
+    "en": "Minutes",
+    "fr": "Minutes",
+    "es": "Minutos",
+    "de": "Minuten",
+    "zh-Hans": "分钟",
+    "comment": "Import from another app: label under the playing time in minutes on the summary, for less than an hour of music."
+  },
+  "Migration_AlsoImported": {
+    "en": "Also imported",
+    "fr": "Également importés",
+    "es": "También se importan",
+    "de": "Ebenfalls importiert",
+    "zh-Hans": "一并导入",
+    "comment": "Import from another app: heading of the card that lists the ratings, plays and other details imported with the tracks."
+  },
+  "Migration_StatRatings": {
+    "en": "Ratings",
+    "fr": "Notes",
+    "es": "Valoraciones",
+    "de": "Bewertungen",
+    "zh-Hans": "评分",
+    "comment": "Import from another app: label under the number of rated tracks."
+  },
+  "Migration_StatFavourites": {
+    "en": "Favourites",
+    "fr": "Favoris",
+    "es": "Favoritos",
+    "de": "Favoriten",
+    "zh-Hans": "收藏",
+    "comment": "Import from another app: label under the number of favourite tracks."
+  },
+  "Migration_StatPlays": {
+    "en": "Plays",
+    "fr": "Lectures",
+    "es": "Reproducciones",
+    "de": "Wiedergaben",
+    "zh-Hans": "播放次数",
+    "comment": "Import from another app: label under the total number of plays."
+  },
+  "Migration_StatLastPlayed": {
+    "en": "Last played dates",
+    "fr": "Dates de dernière lecture",
+    "es": "Fechas de última reproducción",
+    "de": "Daten der letzten Wiedergabe",
+    "zh-Hans": "最近播放日期",
+    "comment": "Import from another app: label under the number of tracks with a date last played."
+  },
+  "Migration_StatPlaylists": {
+    "en": "Playlists",
+    "fr": "Playlists",
+    "es": "Listas",
+    "de": "Playlists",
+    "zh-Hans": "播放列表",
+    "comment": "Import from another app: label under the number of playlists, and heading of the playlists card."
+  },
+  "Migration_StatAdded": {
+    "en": "Dates added",
+    "fr": "Dates d'ajout",
+    "es": "Fechas de adición",
+    "de": "Daten des Hinzufügens",
+    "zh-Hans": "添加日期",
+    "comment": "Import from another app: label under the number of tracks with a date added."
+  },
+  "Migration_StatPlaylistsAdded": {
+    "en": "Playlists added",
+    "fr": "Playlists ajoutées",
+    "es": "Listas añadidas",
+    "de": "Hinzugefügte Playlists",
+    "zh-Hans": "已添加的播放列表",
+    "comment": "Import from another app: label under the number of playlists added, on the report."
+  },
+  "Migration_MostPlayed": {
+    "en": "Most played",
+    "fr": "Les plus écoutés",
+    "es": "Los más escuchados",
+    "de": "Am häufigsten gespielt",
+    "zh-Hans": "播放最多",
+    "comment": "Import from another app: heading over the five most played artists."
+  },
+  "Migration_MostTracks": {
+    "en": "Most tracks",
+    "fr": "Le plus de titres",
+    "es": "Más canciones",
+    "de": "Die meisten Titel",
+    "zh-Hans": "曲目最多",
+    "comment": "Import from another app: heading over the five artists with the most tracks, for a library without plays."
+  },
+  "Migration_Smart": {
+    "en": "Smart",
+    "fr": "Intelligente",
+    "es": "Inteligente",
+    "de": "Intelligent",
+    "zh-Hans": "智能",
+    "comment": "Import from another app: small label after the name of a smart playlist."
+  },
+  "Migration_SmartNote": {
+    "en": "A smart playlist is imported as a plain list of the tracks it holds now.",
+    "fr": "Une playlist intelligente est importée comme une simple liste des titres qu'elle contient maintenant.",
+    "es": "Una lista inteligente se importa como una lista normal con las canciones que tiene ahora.",
+    "de": "Eine intelligente Playlist wird als einfache Liste der Titel importiert, die sie jetzt enthält.",
+    "zh-Hans": "智能播放列表会作为普通列表导入，包含它现在的曲目。",
+    "comment": "Import from another app: note under the playlists when one of them is smart."
+  },
+  "Migration_ByDecade": {
+    "en": "By decade",
+    "fr": "Par décennie",
+    "es": "Por década",
+    "de": "Nach Jahrzehnt",
+    "zh-Hans": "按年代",
+    "comment": "Import from another app: heading of the chart of tracks by decade."
+  },
+  "Migration_Decade": {
+    "en": "{0}s",
+    "fr": "années {0}",
+    "es": "años {0}",
+    "de": "{0}er",
+    "zh-Hans": "{0}年代",
+    "comment": "Import from another app: label under a column of the decade chart. {0} is the last two digits of the decade's first year, such as 90."
+  },
+  "Migration_Now": {
+    "en": "Now",
+    "fr": "En cours",
+    "es": "Ahora",
+    "de": "Jetzt",
+    "zh-Hans": "正在导入",
+    "comment": "Import from another app: heading of the card with the album being imported."
+  },
+  "Migration_ArtistAndYear": {
+    "en": "{0} · {1}",
+    "fr": "{0} · {1}",
+    "es": "{0} · {1}",
+    "de": "{0} · {1}",
+    "zh-Hans": "{0} · {1}",
+    "comment": "Import from another app: under the album being imported. {0} is the album artist, {1} the year."
+  },
+  "Migration_TracksOf": {
+    "en": "{0} of {1} tracks",
+    "fr": "{0} titres sur {1}",
+    "es": "{0} de {1} canciones",
+    "de": "{0} von {1} Titeln",
+    "zh-Hans": "{0}/{1} 首曲目",
+    "comment": "Import from another app: progress of an import or of one album. Numbers."
+  },
+  "Migration_InRpmNow": {
+    "en": "In rpm now",
+    "fr": "Maintenant dans rpm",
+    "es": "Ahora en rpm",
+    "de": "Jetzt in rpm",
+    "zh-Hans": "现已在 rpm 中",
+    "comment": "Import from another app: heading of the covers of the albums imported so far."
+  },
+  "Migration_SizeOf": {
+    "en": "{0} of {1}",
+    "fr": "{0} sur {1}",
+    "es": "{0} de {1}",
+    "de": "{0} von {1}",
+    "zh-Hans": "{0} / {1}",
+    "comment": "Import from another app: size imported so far. {0} and {1} are sizes, such as 54 GB."
+  },
+  "Migration_CountImported": {
+    "en": "{0} imported",
+    "fr": "Importés : {0}",
+    "es": "Importadas: {0}",
+    "de": "{0} importiert",
+    "zh-Hans": "已导入 {0}",
+    "comment": "Import from another app: count of tracks imported. {0} is a number."
+  },
+  "Migration_CountAlready": {
+    "en": "{0} already in rpm",
+    "fr": "Déjà dans rpm : {0}",
+    "es": "Ya en rpm: {0}",
+    "de": "{0} bereits in rpm",
+    "zh-Hans": "{0} 已在 rpm 中",
+    "comment": "Import from another app: count of tracks rpm had already. {0} is a number."
+  },
+  "Migration_CountNotImported": {
+    "en": "{0} not imported",
+    "fr": "Non importés : {0}",
+    "es": "No importadas: {0}",
+    "de": "{0} nicht importiert",
+    "zh-Hans": "未导入 {0}",
+    "comment": "Import from another app: count of tracks not imported. {0} is a number."
+  },
+  "Migration_HideNote": {
+    "en": "You can hide this window. The import continues.",
+    "fr": "Vous pouvez masquer cette fenêtre. L'import continue.",
+    "es": "Puedes ocultar esta ventana. La importación continúa.",
+    "de": "Sie können dieses Fenster ausblenden. Der Import läuft weiter.",
+    "zh-Hans": "你可以隐藏此窗口，导入会继续进行。",
+    "comment": "Import from another app: next to the Hide button while importing."
+  },
+  "Migration_ReportInRpm": {
+    "en": "{0} tracks are in rpm",
+    "fr": "{0} titres sont dans rpm",
+    "es": "{0} canciones están en rpm",
+    "de": "{0} Titel sind in rpm",
+    "zh-Hans": "{0} 首曲目已在 rpm 中",
+    "comment": "Import from another app: heading of the report. {0} is a number above 1."
+  },
+  "Migration_ReportInRpmOne": {
+    "en": "1 track is in rpm",
+    "fr": "1 titre est dans rpm",
+    "es": "1 canción está en rpm",
+    "de": "1 Titel ist in rpm",
+    "zh-Hans": "1 首曲目已在 rpm 中",
+    "comment": "Import from another app: heading of the report when one track is in rpm."
+  },
+  "Migration_MoreAlbums": {
+    "en": "And {0} more albums",
+    "fr": "Et {0} autres albums",
+    "es": "Y {0} álbumes más",
+    "de": "Und {0} weitere Alben",
+    "zh-Hans": "还有 {0} 张专辑",
+    "comment": "Import from another app: after the covers on the report. {0} is a number above 1."
+  },
+  "Migration_MoreAlbumsOne": {
+    "en": "And 1 more album",
+    "fr": "Et 1 autre album",
+    "es": "Y 1 álbum más",
+    "de": "Und 1 weiteres Album",
+    "zh-Hans": "还有 1 张专辑",
+    "comment": "Import from another app: after the covers on the report, when one more album arrived."
+  },
+  "Migration_TrackCount": {
+    "en": "{0} tracks",
+    "fr": "{0} titres",
+    "es": "{0} canciones",
+    "de": "{0} Titel",
+    "zh-Hans": "{0} 首曲目",
+    "comment": "Import from another app: count after a heading of the report. {0} is a number above 1."
+  },
+  "Migration_TrackCountOne": {
+    "en": "1 track",
+    "fr": "1 titre",
+    "es": "1 canción",
+    "de": "1 Titel",
+    "zh-Hans": "1 首曲目",
+    "comment": "Import from another app: count after a heading of the report, for one track."
+  },
+  "Migration_PlaylistNotes": {
+    "en": "Playlist notes",
+    "fr": "Remarques sur les playlists",
+    "es": "Notas sobre las listas",
+    "de": "Hinweise zu Playlists",
+    "zh-Hans": "播放列表说明",
+    "comment": "Import from another app: heading of the report's part about playlists with entries that were not found, or smart playlists."
+  },
+  "Migration_ItemCount": {
+    "en": "{0} items",
+    "fr": "{0} éléments",
+    "es": "{0} elementos",
+    "de": "{0} Elemente",
+    "zh-Hans": "{0} 项",
+    "comment": "Import from another app: count after a heading of the report. {0} is a number above 1."
+  },
+  "Migration_ItemCountOne": {
+    "en": "1 item",
+    "fr": "1 élément",
+    "es": "1 elemento",
+    "de": "1 Element",
+    "zh-Hans": "1 项",
+    "comment": "Import from another app: count after a heading of the report, for one item."
+  },
+  "Migration_TrackAlready": {
+    "en": "Already in rpm",
+    "fr": "Déjà dans rpm",
+    "es": "Ya en rpm",
+    "de": "Bereits in rpm",
+    "zh-Hans": "已在 rpm 中",
+    "comment": "Import from another app: label on a track of the album being imported that rpm had already."
   },
   "Nas_Location": {
     "en": "{0} (NAS)",
