@@ -12276,6 +12276,38 @@
     "zh-Hans": "rpm 会在你的网络中查找其他电脑以便共享音乐库，并查找可用于播放的 Google Cast 音箱。",
     "comment": "macOS, under the system's question about the local network. Written into the Mac bundle by scripts/infoplist_strings.py (Info.plist and InfoPlist.strings), not read by the app."
   },
+  "Linux_GenericName": {
+    "en": "Music Player",
+    "fr": "Lecteur de musique",
+    "es": "Reproductor de música",
+    "de": "Musikplayer",
+    "zh-Hans": "音乐播放器",
+    "comment": "Linux, the kind of app, shown under or beside the name \"rpm\" in the app menu (GenericName in the .desktop file). Written by scripts/gen_linux_desktop.py, not read by the app."
+  },
+  "Linux_Summary": {
+    "en": "A music player for your own music",
+    "fr": "Un lecteur pour votre propre musique",
+    "es": "Un reproductor para tu propia música",
+    "de": "Ein Musikplayer für Ihre eigene Musik",
+    "zh-Hans": "为你自己的音乐打造的音乐播放器",
+    "comment": "Linux, one line about the app: the tooltip in the app menu (Comment in the .desktop file) and the summary in the Snap Store, Flathub and software centres (AppStream). At most 35 characters is best, no full stop. Written by scripts/gen_linux_desktop.py, not read by the app."
+  },
+  "Linux_Description": {
+    "en": "rpm plays the music you own: the files on this computer, on another of your computers or a NAS, and your rpm cloud library. It shows your collection as records on an album wall, finds the details, artwork and lyrics of your albums, and keeps your library in step with the rpm apps on your phone and TV.",
+    "fr": "rpm lit la musique qui vous appartient : les fichiers de cet ordinateur, d'un autre de vos ordinateurs ou d'un NAS, et votre bibliothèque rpm dans le cloud. Il présente votre collection comme des disques sur un mur d'albums, trouve les informations, les pochettes et les paroles de vos albums, et garde votre bibliothèque à jour avec les apps rpm de votre téléphone et de votre téléviseur.",
+    "es": "rpm reproduce la música que es tuya: los archivos de este ordenador, de otro de tus ordenadores o de un NAS, y tu biblioteca de rpm en la nube. Muestra tu colección como discos en un muro de álbumes, encuentra los datos, las portadas y las letras de tus álbumes, y mantiene tu biblioteca al día con las apps de rpm de tu teléfono y tu televisor.",
+    "de": "rpm spielt die Musik, die Ihnen gehört: die Dateien auf diesem Computer, auf einem anderen Ihrer Computer oder einem NAS, und Ihre rpm-Bibliothek in der Cloud. Es zeigt Ihre Sammlung als Platten auf einer Albumwand, findet die Angaben, Cover und Songtexte Ihrer Alben und hält Ihre Bibliothek mit den rpm-Apps auf Ihrem Telefon und Fernseher abgeglichen.",
+    "zh-Hans": "rpm 播放属于你的音乐：这台电脑上的文件、你其他电脑或 NAS 上的文件，以及你的 rpm 云音乐库。它把你的收藏以唱片的形式展示在专辑墙上，为你的专辑查找信息、封面和歌词，并让你的音乐库与手机和电视上的 rpm 应用保持同步。",
+    "comment": "Linux, the paragraph that describes the app in the Snap Store, Flathub and software centres (AppStream description). Written by scripts/gen_linux_desktop.py, not read by the app."
+  },
+  "Linux_Keywords": {
+    "en": "music;player;audio;album;collection;library;",
+    "fr": "musique;lecteur;audio;album;collection;bibliothèque;",
+    "es": "música;reproductor;audio;álbum;colección;biblioteca;",
+    "de": "Musik;Player;Audio;Album;Sammlung;Bibliothek;",
+    "zh-Hans": "音乐;播放器;音频;专辑;收藏;音乐库;",
+    "comment": "Linux, search words for the app menu (Keywords in the .desktop file): words separated by ';', with a ';' at the end. Written by scripts/gen_linux_desktop.py, not read by the app."
+  },
   "Wikipedia_Licence": {
     "en": "CC BY-SA 4.0",
     "fr": "CC BY-SA 4.0",
