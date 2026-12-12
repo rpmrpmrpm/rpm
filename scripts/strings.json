@@ -1057,14 +1057,14 @@
     "zh-Hans": "{0} 首失败"
   },
   "Cloud_Heading": {
-    "en": "Cloud storage",
-    "fr": "Stockage cloud",
-    "es": "Almacenamiento en la nube",
-    "de": "Cloud-Speicher",
-    "zh-Hans": "云存储"
+    "en": "rpm cloud storage",
+    "fr": "Stockage cloud rpm",
+    "es": "Almacenamiento en la nube de rpm",
+    "de": "rpm-Cloud-Speicher",
+    "zh-Hans": "rpm 云存储"
   },
   "Cloud_Intro": {
-    "en": "Keep your music safe in the rpm cloud, as well as on this computer. Your files stay right where they are unless you say otherwise.",
+    "en": "Keep your music safe in rpm cloud, as well as on this computer. Your files stay right where they are unless you say otherwise.",
     "fr": "Gardez votre musique en sécurité dans le cloud rpm, en plus de cet ordinateur. Vos fichiers restent où ils sont, sauf si vous en décidez autrement.",
     "es": "Guarda tu música a salvo en la nube de rpm, además de en este ordenador. Tus archivos se quedan donde están, salvo que digas lo contrario.",
     "de": "Bewahre deine Musik sicher in der rpm-Cloud auf, zusätzlich zu diesem Computer. Deine Dateien bleiben, wo sie sind, solange du nichts anderes sagst.",
@@ -1113,19 +1113,19 @@
     "zh-Hans": "仅同步你选择的曲目。"
   },
   "Cloud_OnlyInCloud": {
-    "en": "Music that is only in the cloud",
-    "fr": "Musique uniquement dans le cloud",
-    "es": "Música que solo está en la nube",
-    "de": "Musik, die nur in der Cloud liegt",
-    "zh-Hans": "仅存于云端的音乐",
+    "en": "Music that is only in rpm cloud",
+    "fr": "Musique uniquement dans le cloud rpm",
+    "es": "Música que solo está en la nube de rpm",
+    "de": "Musik, die nur in der rpm-Cloud liegt",
+    "zh-Hans": "仅存于 rpm 云端的音乐",
     "comment": "Cloud settings, heading of the card that says what is not on this computer."
   },
   "Cloud_OnlyInCloudHint": {
-    "en": "rpm never removes your files. If you delete music to free up space, the cloud copy stays, and you can download it again any time from the right-click menu.",
-    "fr": "rpm ne supprime jamais vos fichiers. Si vous effacez de la musique pour libérer de la place, la copie dans le cloud reste, et vous pouvez la retélécharger à tout moment depuis le menu du clic droit.",
-    "es": "rpm nunca elimina tus archivos. Si borras música para liberar espacio, la copia en la nube se queda, y puedes volver a descargarla cuando quieras desde el menú del botón derecho.",
-    "de": "rpm entfernt nie deine Dateien. Wenn du Musik löschst, um Platz zu schaffen, bleibt die Kopie in der Cloud, und du kannst sie jederzeit über das Rechtsklickmenü wieder herunterladen.",
-    "zh-Hans": "rpm 从不删除你的文件。如果你为了腾出空间删掉音乐，云端副本仍会保留，你随时可以从右键菜单重新下载。",
+    "en": "rpm never removes your files. If you delete music to free up space, the copy in rpm cloud stays, and you can download it again any time from the right-click menu.",
+    "fr": "rpm ne supprime jamais vos fichiers. Si vous effacez de la musique pour libérer de la place, la copie dans le cloud rpm reste, et vous pouvez la retélécharger à tout moment depuis le menu du clic droit.",
+    "es": "rpm nunca elimina tus archivos. Si borras música para liberar espacio, la copia en la nube de rpm se queda, y puedes volver a descargarla cuando quieras desde el menú del botón derecho.",
+    "de": "rpm entfernt nie deine Dateien. Wenn du Musik löschst, um Platz zu schaffen, bleibt die Kopie in der rpm-Cloud, und du kannst sie jederzeit über das Rechtsklickmenü wieder herunterladen.",
+    "zh-Hans": "rpm 从不删除你的文件。如果你为了腾出空间删掉音乐，rpm 云端副本仍会保留，你随时可以从右键菜单重新下载。",
     "comment": "Cloud settings, under Cloud_OnlyInCloud."
   },
   "Cloud_Pending": {
@@ -1150,18 +1150,18 @@
     "zh-Hans": "登录"
   },
   "Cloud_SignInNeeded": {
-    "en": "Sign in to your rpm account to use cloud storage.",
-    "fr": "Connectez-vous à votre compte rpm pour utiliser le stockage cloud.",
-    "es": "Inicia sesión en tu cuenta rpm para usar el almacenamiento en la nube.",
-    "de": "Melde dich bei deinem rpm-Konto an, um Cloud-Speicher zu nutzen.",
-    "zh-Hans": "登录你的 rpm 账户即可使用云存储。"
+    "en": "Sign in to your rpm account to use rpm cloud.",
+    "fr": "Connectez-vous à votre compte rpm pour utiliser le stockage cloud rpm.",
+    "es": "Inicia sesión en tu cuenta rpm para usar el almacenamiento en la nube de rpm.",
+    "de": "Melde dich bei deinem rpm-Konto an, um rpm-Cloud-Speicher zu nutzen.",
+    "zh-Hans": "登录你的 rpm 账户即可使用 rpm 云存储。"
   },
   "Cloud_UpToDate": {
-    "en": "Everything is in the cloud.",
-    "fr": "Tout est dans le cloud.",
-    "es": "Todo está en la nube.",
-    "de": "Alles ist in der Cloud.",
-    "zh-Hans": "全部已同步到云端。"
+    "en": "Everything is in rpm cloud.",
+    "fr": "Tout est dans le cloud rpm.",
+    "es": "Todo está en la nube de rpm.",
+    "de": "Alles ist in der rpm-Cloud.",
+    "zh-Hans": "全部已同步到 rpm 云端。"
   },
   "Cloud_Uploading": {
     "en": "Uploading {0}",
@@ -3327,11 +3327,11 @@
     "zh-Hans": "选择图片"
   },
   "Settings_Cloud": {
-    "en": "Cloud",
-    "fr": "Cloud",
-    "es": "Nube",
-    "de": "Cloud",
-    "zh-Hans": "云端"
+    "en": "rpm cloud",
+    "fr": "Cloud rpm",
+    "es": "Nube de rpm",
+    "de": "rpm-Cloud",
+    "zh-Hans": "rpm 云端"
   },
   "Settings_Library": {
     "en": "Collection",
@@ -4162,11 +4162,11 @@
     "zh-Hans": "艺人"
   },
   "AlbumMenu_AddToCloud": {
-    "en": "Add to cloud",
-    "fr": "Ajouter au cloud",
-    "es": "Añadir a la nube",
-    "de": "Zur Cloud hinzufügen",
-    "zh-Hans": "添加到云端",
+    "en": "Add to rpm cloud",
+    "fr": "Ajouter au cloud rpm",
+    "es": "Añadir a la nube de rpm",
+    "de": "Zur rpm-Cloud hinzufügen",
+    "zh-Hans": "添加到 rpm 云端",
     "comment": "Album context-menu item: upload the whole album to the cloud."
   },
   "Delete_Menu": {
@@ -4194,11 +4194,11 @@
     "comment": "Delete submenu entry, dialog title and confirm button: move the files on this computer to the Trash and leave the cloud copy alone."
   },
   "Delete_Cloud": {
-    "en": "Delete from cloud",
-    "fr": "Supprimer du cloud",
-    "es": "Eliminar de la nube",
-    "de": "Aus der Cloud löschen",
-    "zh-Hans": "从云端删除",
+    "en": "Delete from rpm cloud",
+    "fr": "Supprimer du cloud rpm",
+    "es": "Eliminar de la nube de rpm",
+    "de": "Aus der rpm-Cloud löschen",
+    "zh-Hans": "从 rpm 云端删除",
     "comment": "Delete submenu entry, dialog title and confirm button: delete the cloud copy and leave the files on this computer alone."
   },
   "Delete_Everywhere": {
@@ -4210,123 +4210,123 @@
     "comment": "Delete submenu entry, dialog title and confirm button: move the local files to the Trash and delete the cloud copy."
   },
   "AlbumDelete_Local": {
-    "en": "Move the local files of \"{0}\" to the Trash? The cloud copy stays, so the album stays in your collection and plays from the cloud.",
-    "fr": "Déplacer les fichiers locaux de « {0} » vers la corbeille ? La copie dans le cloud est conservée, donc l’album reste dans votre collection et se lit depuis le cloud.",
-    "es": "¿Mover los archivos locales de «{0}» a la papelera? La copia en la nube se mantiene, así que el álbum sigue en tu colección y se reproduce desde la nube.",
-    "de": "Die lokalen Dateien von „{0}“ in den Papierkorb verschieben? Die Cloud-Kopie bleibt erhalten, das Album bleibt also in deiner Sammlung und wird aus der Cloud abgespielt.",
-    "zh-Hans": "将“{0}”的本地文件移到废纸篓？云端副本会保留，因此该专辑仍在你的收藏中，并可从云端播放。",
+    "en": "Move the local files of \"{0}\" to the Trash? The copy in rpm cloud stays, so the album stays in your collection and plays from rpm cloud.",
+    "fr": "Déplacer les fichiers locaux de « {0} » vers la corbeille ? La copie dans le cloud rpm est conservée, donc l’album reste dans votre collection et se lit depuis le cloud rpm.",
+    "es": "¿Mover los archivos locales de «{0}» a la papelera? La copia en la nube de rpm se mantiene, así que el álbum sigue en tu colección y se reproduce desde la nube de rpm.",
+    "de": "Die lokalen Dateien von „{0}“ in den Papierkorb verschieben? Die rpm-Cloud-Kopie bleibt erhalten, das Album bleibt also in deiner Sammlung und wird aus der rpm-Cloud abgespielt.",
+    "zh-Hans": "将“{0}”的本地文件移到废纸篓？rpm 云端副本会保留，因此该专辑仍在你的收藏中，并可从 rpm 云端播放。",
     "comment": "Delete-album confirmation for \"Delete local files\" when the album is also in the cloud. {0} is the album name."
   },
   "AlbumDelete_LocalLast": {
-    "en": "Move \"{0}\" to the Trash? It is not in the cloud, so the album is removed from your collection. You can restore it from the Trash.",
-    "fr": "Déplacer « {0} » vers la corbeille ? L’album n’est pas dans le cloud, il est donc retiré de votre collection. Vous pouvez le restaurer depuis la corbeille.",
-    "es": "¿Mover «{0}» a la papelera? No está en la nube, así que el álbum se quita de tu colección. Puedes restaurarlo desde la papelera.",
-    "de": "„{0}“ in den Papierkorb verschieben? Das Album ist nicht in der Cloud und wird daher aus deiner Sammlung entfernt. Du kannst es aus dem Papierkorb wiederherstellen.",
-    "zh-Hans": "将“{0}”移到废纸篓？该专辑不在云端，因此会从你的收藏中移除。你可以从废纸篓恢复。",
+    "en": "Move \"{0}\" to the Trash? It is not in rpm cloud, so the album is removed from your collection. You can restore it from the Trash.",
+    "fr": "Déplacer « {0} » vers la corbeille ? L’album n’est pas dans le cloud rpm, il est donc retiré de votre collection. Vous pouvez le restaurer depuis la corbeille.",
+    "es": "¿Mover «{0}» a la papelera? No está en la nube de rpm, así que el álbum se quita de tu colección. Puedes restaurarlo desde la papelera.",
+    "de": "„{0}“ in den Papierkorb verschieben? Das Album ist nicht in der rpm-Cloud und wird daher aus deiner Sammlung entfernt. Du kannst es aus dem Papierkorb wiederherstellen.",
+    "zh-Hans": "将“{0}”移到废纸篓？该专辑不在 rpm 云端，因此会从你的收藏中移除。你可以从废纸篓恢复。",
     "comment": "Delete-album confirmation for \"Delete local files\" when the album has no cloud copy, so it leaves the library. {0} is the album name."
   },
   "AlbumDelete_Cloud": {
-    "en": "Delete the cloud copy of \"{0}\"? The files on this computer stay. The album is removed from the cloud on every device signed in to this account.",
-    "fr": "Supprimer la copie de « {0} » dans le cloud ? Les fichiers sur cet ordinateur sont conservés. L’album est retiré du cloud sur tous les appareils connectés à ce compte.",
-    "es": "¿Eliminar la copia en la nube de «{0}»? Los archivos de este equipo se mantienen. El álbum se quita de la nube en todos los dispositivos con esta cuenta.",
-    "de": "Die Cloud-Kopie von „{0}“ löschen? Die Dateien auf diesem Computer bleiben erhalten. Das Album wird auf allen mit diesem Konto angemeldeten Geräten aus der Cloud entfernt.",
-    "zh-Hans": "删除“{0}”的云端副本？此电脑上的文件会保留。该专辑将从登录此账户的所有设备的云端移除。",
+    "en": "Delete the copy of \"{0}\" in rpm cloud? The files on this computer stay. The album is removed from rpm cloud on every device signed in to this account.",
+    "fr": "Supprimer la copie de « {0} » dans le cloud rpm ? Les fichiers sur cet ordinateur sont conservés. L’album est retiré du cloud rpm sur tous les appareils connectés à ce compte.",
+    "es": "¿Eliminar la copia en la nube de rpm de «{0}»? Los archivos de este equipo se mantienen. El álbum se quita de la nube de rpm en todos los dispositivos con esta cuenta.",
+    "de": "Die rpm-Cloud-Kopie von „{0}“ löschen? Die Dateien auf diesem Computer bleiben erhalten. Das Album wird auf allen mit diesem Konto angemeldeten Geräten aus der rpm-Cloud entfernt.",
+    "zh-Hans": "删除“{0}”的 rpm 云端副本？此电脑上的文件会保留。该专辑将从登录此账户的所有设备的 rpm 云端移除。",
     "comment": "Delete-album confirmation for \"Delete from cloud\" when the files are also on this computer. {0} is the album name."
   },
   "AlbumDelete_CloudLast": {
-    "en": "\"{0}\" is only in the cloud. Deleting the cloud copy removes the album from your collection and from every device signed in to this account. This cannot be undone.",
-    "fr": "« {0} » n’existe que dans le cloud. Supprimer la copie dans le cloud retire l’album de votre collection et de tous les appareils connectés à ce compte. Cette action est irréversible.",
-    "es": "«{0}» solo está en la nube. Eliminar la copia en la nube quita el álbum de tu colección y de todos los dispositivos con esta cuenta. Esta acción no se puede deshacer.",
-    "de": "„{0}“ ist nur in der Cloud. Wenn du die Cloud-Kopie löschst, wird das Album aus deiner Sammlung und von allen mit diesem Konto angemeldeten Geräten entfernt. Das lässt sich nicht rückgängig machen.",
-    "zh-Hans": "“{0}”仅存在于云端。删除云端副本会将该专辑从你的收藏以及登录此账户的所有设备中移除。此操作无法撤销。",
+    "en": "\"{0}\" is only in rpm cloud. Deleting it from rpm cloud removes the album from your collection and from every device signed in to this account. This cannot be undone.",
+    "fr": "« {0} » n’existe que dans le cloud rpm. Supprimer la copie dans le cloud rpm retire l’album de votre collection et de tous les appareils connectés à ce compte. Cette action est irréversible.",
+    "es": "«{0}» solo está en la nube de rpm. Eliminar la copia en la nube de rpm quita el álbum de tu colección y de todos los dispositivos con esta cuenta. Esta acción no se puede deshacer.",
+    "de": "„{0}“ ist nur in der rpm-Cloud. Wenn du die rpm-Cloud-Kopie löschst, wird das Album aus deiner Sammlung und von allen mit diesem Konto angemeldeten Geräten entfernt. Das lässt sich nicht rückgängig machen.",
+    "zh-Hans": "“{0}”仅存在于 rpm 云端。删除 rpm 云端副本会将该专辑从你的收藏以及登录此账户的所有设备中移除。此操作无法撤销。",
     "comment": "Delete-album confirmation for \"Delete from cloud\" when the cloud copy is the only one, so the album leaves the library. {0} is the album name."
   },
   "AlbumDelete_Everywhere": {
-    "en": "Delete \"{0}\" everywhere? The local files go to the Trash and the cloud copy is deleted from every device signed in to this account.",
-    "fr": "Supprimer « {0} » partout ? Les fichiers locaux vont à la corbeille et la copie dans le cloud est supprimée de tous les appareils connectés à ce compte.",
-    "es": "¿Eliminar «{0}» en todas partes? Los archivos locales van a la papelera y la copia en la nube se elimina de todos los dispositivos con esta cuenta.",
-    "de": "„{0}“ überall löschen? Die lokalen Dateien wandern in den Papierkorb und die Cloud-Kopie wird auf allen mit diesem Konto angemeldeten Geräten gelöscht.",
-    "zh-Hans": "在所有位置删除“{0}”？本地文件会移到废纸篓，云端副本会从登录此账户的所有设备中删除。",
+    "en": "Delete \"{0}\" everywhere? The local files go to the Trash and the copy in rpm cloud is deleted from every device signed in to this account.",
+    "fr": "Supprimer « {0} » partout ? Les fichiers locaux vont à la corbeille et la copie dans le cloud rpm est supprimée de tous les appareils connectés à ce compte.",
+    "es": "¿Eliminar «{0}» en todas partes? Los archivos locales van a la papelera y la copia en la nube de rpm se elimina de todos los dispositivos con esta cuenta.",
+    "de": "„{0}“ überall löschen? Die lokalen Dateien wandern in den Papierkorb und die rpm-Cloud-Kopie wird auf allen mit diesem Konto angemeldeten Geräten gelöscht.",
+    "zh-Hans": "在所有位置删除“{0}”？本地文件会移到废纸篓，rpm 云端副本会从登录此账户的所有设备中删除。",
     "comment": "Delete-album confirmation for \"Delete everywhere\". {0} is the album name."
   },
   "TrackDelete_Local": {
-    "en": "Move the local file of \"{0}\" to the Trash? The cloud copy stays, so the track stays in your collection and plays from the cloud.",
-    "fr": "Déplacer le fichier local de « {0} » vers la corbeille ? La copie dans le cloud est conservée, donc le morceau reste dans votre collection et se lit depuis le cloud.",
-    "es": "¿Mover el archivo local de «{0}» a la papelera? La copia en la nube se mantiene, así que la pista sigue en tu colección y se reproduce desde la nube.",
-    "de": "Die lokale Datei von „{0}“ in den Papierkorb verschieben? Die Cloud-Kopie bleibt erhalten, der Titel bleibt also in deiner Sammlung und wird aus der Cloud abgespielt.",
-    "zh-Hans": "将“{0}”的本地文件移到废纸篓？云端副本会保留，因此该曲目仍在你的收藏中，并可从云端播放。",
+    "en": "Move the local file of \"{0}\" to the Trash? The copy in rpm cloud stays, so the track stays in your collection and plays from rpm cloud.",
+    "fr": "Déplacer le fichier local de « {0} » vers la corbeille ? La copie dans le cloud rpm est conservée, donc le morceau reste dans votre collection et se lit depuis le cloud rpm.",
+    "es": "¿Mover el archivo local de «{0}» a la papelera? La copia en la nube de rpm se mantiene, así que la pista sigue en tu colección y se reproduce desde la nube de rpm.",
+    "de": "Die lokale Datei von „{0}“ in den Papierkorb verschieben? Die rpm-Cloud-Kopie bleibt erhalten, der Titel bleibt also in deiner Sammlung und wird aus der rpm-Cloud abgespielt.",
+    "zh-Hans": "将“{0}”的本地文件移到废纸篓？rpm 云端副本会保留，因此该曲目仍在你的收藏中，并可从 rpm 云端播放。",
     "comment": "Delete-track confirmation for \"Delete local files\" when the track is also in the cloud. {0} is the track title."
   },
   "TrackDelete_LocalLast": {
-    "en": "Move \"{0}\" to the Trash? It is not in the cloud, so the track is removed from your collection. You can restore it from the Trash.",
-    "fr": "Déplacer « {0} » vers la corbeille ? Le morceau n’est pas dans le cloud, il est donc retiré de votre collection. Vous pouvez le restaurer depuis la corbeille.",
-    "es": "¿Mover «{0}» a la papelera? No está en la nube, así que la pista se quita de tu colección. Puedes restaurarla desde la papelera.",
-    "de": "„{0}“ in den Papierkorb verschieben? Der Titel ist nicht in der Cloud und wird daher aus deiner Sammlung entfernt. Du kannst ihn aus dem Papierkorb wiederherstellen.",
-    "zh-Hans": "将“{0}”移到废纸篓？该曲目不在云端，因此会从你的收藏中移除。你可以从废纸篓恢复。",
+    "en": "Move \"{0}\" to the Trash? It is not in rpm cloud, so the track is removed from your collection. You can restore it from the Trash.",
+    "fr": "Déplacer « {0} » vers la corbeille ? Le morceau n’est pas dans le cloud rpm, il est donc retiré de votre collection. Vous pouvez le restaurer depuis la corbeille.",
+    "es": "¿Mover «{0}» a la papelera? No está en la nube de rpm, así que la pista se quita de tu colección. Puedes restaurarla desde la papelera.",
+    "de": "„{0}“ in den Papierkorb verschieben? Der Titel ist nicht in der rpm-Cloud und wird daher aus deiner Sammlung entfernt. Du kannst ihn aus dem Papierkorb wiederherstellen.",
+    "zh-Hans": "将“{0}”移到废纸篓？该曲目不在 rpm 云端，因此会从你的收藏中移除。你可以从废纸篓恢复。",
     "comment": "Delete-track confirmation for \"Delete local files\" when the track has no cloud copy, so it leaves the library. {0} is the track title."
   },
   "TrackDelete_Cloud": {
-    "en": "Delete the cloud copy of \"{0}\"? The file on this computer stays. The track is removed from the cloud on every device signed in to this account.",
-    "fr": "Supprimer la copie de « {0} » dans le cloud ? Le fichier sur cet ordinateur est conservé. Le morceau est retiré du cloud sur tous les appareils connectés à ce compte.",
-    "es": "¿Eliminar la copia en la nube de «{0}»? El archivo de este equipo se mantiene. La pista se quita de la nube en todos los dispositivos con esta cuenta.",
-    "de": "Die Cloud-Kopie von „{0}“ löschen? Die Datei auf diesem Computer bleibt erhalten. Der Titel wird auf allen mit diesem Konto angemeldeten Geräten aus der Cloud entfernt.",
-    "zh-Hans": "删除“{0}”的云端副本？此电脑上的文件会保留。该曲目将从登录此账户的所有设备的云端移除。",
+    "en": "Delete the copy of \"{0}\" in rpm cloud? The file on this computer stays. The track is removed from rpm cloud on every device signed in to this account.",
+    "fr": "Supprimer la copie de « {0} » dans le cloud rpm ? Le fichier sur cet ordinateur est conservé. Le morceau est retiré du cloud rpm sur tous les appareils connectés à ce compte.",
+    "es": "¿Eliminar la copia en la nube de rpm de «{0}»? El archivo de este equipo se mantiene. La pista se quita de la nube de rpm en todos los dispositivos con esta cuenta.",
+    "de": "Die rpm-Cloud-Kopie von „{0}“ löschen? Die Datei auf diesem Computer bleibt erhalten. Der Titel wird auf allen mit diesem Konto angemeldeten Geräten aus der rpm-Cloud entfernt.",
+    "zh-Hans": "删除“{0}”的 rpm 云端副本？此电脑上的文件会保留。该曲目将从登录此账户的所有设备的 rpm 云端移除。",
     "comment": "Delete-track confirmation for \"Delete from cloud\" when the file is also on this computer. {0} is the track title."
   },
   "TrackDelete_CloudLast": {
-    "en": "\"{0}\" is only in the cloud. Deleting the cloud copy removes the track from your collection and from every device signed in to this account. This cannot be undone.",
-    "fr": "« {0} » n’existe que dans le cloud. Supprimer la copie dans le cloud retire le morceau de votre collection et de tous les appareils connectés à ce compte. Cette action est irréversible.",
-    "es": "«{0}» solo está en la nube. Eliminar la copia en la nube quita la pista de tu colección y de todos los dispositivos con esta cuenta. Esta acción no se puede deshacer.",
-    "de": "„{0}“ ist nur in der Cloud. Wenn du die Cloud-Kopie löschst, wird der Titel aus deiner Sammlung und von allen mit diesem Konto angemeldeten Geräten entfernt. Das lässt sich nicht rückgängig machen.",
-    "zh-Hans": "“{0}”仅存在于云端。删除云端副本会将该曲目从你的收藏以及登录此账户的所有设备中移除。此操作无法撤销。",
+    "en": "\"{0}\" is only in rpm cloud. Deleting it from rpm cloud removes the track from your collection and from every device signed in to this account. This cannot be undone.",
+    "fr": "« {0} » n’existe que dans le cloud rpm. Supprimer la copie dans le cloud rpm retire le morceau de votre collection et de tous les appareils connectés à ce compte. Cette action est irréversible.",
+    "es": "«{0}» solo está en la nube de rpm. Eliminar la copia en la nube de rpm quita la pista de tu colección y de todos los dispositivos con esta cuenta. Esta acción no se puede deshacer.",
+    "de": "„{0}“ ist nur in der rpm-Cloud. Wenn du die rpm-Cloud-Kopie löschst, wird der Titel aus deiner Sammlung und von allen mit diesem Konto angemeldeten Geräten entfernt. Das lässt sich nicht rückgängig machen.",
+    "zh-Hans": "“{0}”仅存在于 rpm 云端。删除 rpm 云端副本会将该曲目从你的收藏以及登录此账户的所有设备中移除。此操作无法撤销。",
     "comment": "Delete-track confirmation for \"Delete from cloud\" when the cloud copy is the only one, so the track leaves the library. {0} is the track title."
   },
   "TrackDelete_Everywhere": {
-    "en": "Delete \"{0}\" everywhere? The local file goes to the Trash and the cloud copy is deleted from every device signed in to this account.",
-    "fr": "Supprimer « {0} » partout ? Le fichier local va à la corbeille et la copie dans le cloud est supprimée de tous les appareils connectés à ce compte.",
-    "es": "¿Eliminar «{0}» en todas partes? El archivo local va a la papelera y la copia en la nube se elimina de todos los dispositivos con esta cuenta.",
-    "de": "„{0}“ überall löschen? Die lokale Datei wandert in den Papierkorb und die Cloud-Kopie wird auf allen mit diesem Konto angemeldeten Geräten gelöscht.",
-    "zh-Hans": "在所有位置删除“{0}”？本地文件会移到废纸篓，云端副本会从登录此账户的所有设备中删除。",
+    "en": "Delete \"{0}\" everywhere? The local file goes to the Trash and the copy in rpm cloud is deleted from every device signed in to this account.",
+    "fr": "Supprimer « {0} » partout ? Le fichier local va à la corbeille et la copie dans le cloud rpm est supprimée de tous les appareils connectés à ce compte.",
+    "es": "¿Eliminar «{0}» en todas partes? El archivo local va a la papelera y la copia en la nube de rpm se elimina de todos los dispositivos con esta cuenta.",
+    "de": "„{0}“ überall löschen? Die lokale Datei wandert in den Papierkorb und die rpm-Cloud-Kopie wird auf allen mit diesem Konto angemeldeten Geräten gelöscht.",
+    "zh-Hans": "在所有位置删除“{0}”？本地文件会移到废纸篓，rpm 云端副本会从登录此账户的所有设备中删除。",
     "comment": "Delete-track confirmation for \"Delete everywhere\". {0} is the track title."
   },
   "TrackDelete_ManyLocal": {
-    "en": "Move the local files of {0} tracks to the Trash? Their cloud copies stay, so they stay in your collection and play from the cloud.",
-    "fr": "Déplacer les fichiers locaux de {0} morceaux vers la corbeille ? Leurs copies dans le cloud sont conservées, donc ils restent dans votre collection et se lisent depuis le cloud.",
-    "es": "¿Mover los archivos locales de {0} pistas a la papelera? Sus copias en la nube se mantienen, así que siguen en tu colección y se reproducen desde la nube.",
-    "de": "Die lokalen Dateien von {0} Titeln in den Papierkorb verschieben? Ihre Cloud-Kopien bleiben erhalten, sie bleiben also in deiner Sammlung und werden aus der Cloud abgespielt.",
-    "zh-Hans": "将 {0} 首曲目的本地文件移到废纸篓？云端副本会保留，因此它们仍在你的收藏中，并可从云端播放。",
+    "en": "Move the local files of {0} tracks to the Trash? Their copies in rpm cloud stay, so they stay in your collection and play from rpm cloud.",
+    "fr": "Déplacer les fichiers locaux de {0} morceaux vers la corbeille ? Leurs copies dans le cloud rpm sont conservées, donc ils restent dans votre collection et se lisent depuis le cloud rpm.",
+    "es": "¿Mover los archivos locales de {0} pistas a la papelera? Sus copias en la nube de rpm se mantienen, así que siguen en tu colección y se reproducen desde la nube de rpm.",
+    "de": "Die lokalen Dateien von {0} Titeln in den Papierkorb verschieben? Ihre rpm-Cloud-Kopien bleiben erhalten, sie bleiben also in deiner Sammlung und werden aus der rpm-Cloud abgespielt.",
+    "zh-Hans": "将 {0} 首曲目的本地文件移到废纸篓？rpm 云端副本会保留，因此它们仍在你的收藏中，并可从 rpm 云端播放。",
     "comment": "Delete-track confirmation for \"Delete local files\" on a selection that is entirely in the cloud. {0} is the number of tracks."
   },
   "TrackDelete_ManyLocalLast": {
-    "en": "Move {0} tracks to the Trash? Tracks that are not in the cloud are removed from your collection. You can restore them from the Trash.",
-    "fr": "Déplacer {0} morceaux vers la corbeille ? Les morceaux qui ne sont pas dans le cloud sont retirés de votre collection. Vous pouvez les restaurer depuis la corbeille.",
-    "es": "¿Mover {0} pistas a la papelera? Las pistas que no están en la nube se quitan de tu colección. Puedes restaurarlas desde la papelera.",
-    "de": "{0} Titel in den Papierkorb verschieben? Titel, die nicht in der Cloud sind, werden aus deiner Sammlung entfernt. Du kannst sie aus dem Papierkorb wiederherstellen.",
-    "zh-Hans": "将 {0} 首曲目移到废纸篓？不在云端的曲目会从你的收藏中移除。你可以从废纸篓恢复。",
+    "en": "Move {0} tracks to the Trash? Tracks that are not in rpm cloud are removed from your collection. You can restore them from the Trash.",
+    "fr": "Déplacer {0} morceaux vers la corbeille ? Les morceaux qui ne sont pas dans le cloud rpm sont retirés de votre collection. Vous pouvez les restaurer depuis la corbeille.",
+    "es": "¿Mover {0} pistas a la papelera? Las pistas que no están en la nube de rpm se quitan de tu colección. Puedes restaurarlas desde la papelera.",
+    "de": "{0} Titel in den Papierkorb verschieben? Titel, die nicht in der rpm-Cloud sind, werden aus deiner Sammlung entfernt. Du kannst sie aus dem Papierkorb wiederherstellen.",
+    "zh-Hans": "将 {0} 首曲目移到废纸篓？不在 rpm 云端的曲目会从你的收藏中移除。你可以从废纸篓恢复。",
     "comment": "Delete-track confirmation for \"Delete local files\" on a selection where at least one track has no cloud copy. {0} is the number of tracks."
   },
   "TrackDelete_ManyCloud": {
-    "en": "Delete the cloud copies of {0} tracks? The files on this computer stay. They are removed from the cloud on every device signed in to this account.",
-    "fr": "Supprimer les copies de {0} morceaux dans le cloud ? Les fichiers sur cet ordinateur sont conservés. Ils sont retirés du cloud sur tous les appareils connectés à ce compte.",
-    "es": "¿Eliminar las copias en la nube de {0} pistas? Los archivos de este equipo se mantienen. Se quitan de la nube en todos los dispositivos con esta cuenta.",
-    "de": "Die Cloud-Kopien von {0} Titeln löschen? Die Dateien auf diesem Computer bleiben erhalten. Sie werden auf allen mit diesem Konto angemeldeten Geräten aus der Cloud entfernt.",
-    "zh-Hans": "删除 {0} 首曲目的云端副本？此电脑上的文件会保留。它们将从登录此账户的所有设备的云端移除。",
+    "en": "Delete the copies of {0} tracks in rpm cloud? The files on this computer stay. They are removed from rpm cloud on every device signed in to this account.",
+    "fr": "Supprimer les copies de {0} morceaux dans le cloud rpm ? Les fichiers sur cet ordinateur sont conservés. Ils sont retirés du cloud rpm sur tous les appareils connectés à ce compte.",
+    "es": "¿Eliminar las copias en la nube de rpm de {0} pistas? Los archivos de este equipo se mantienen. Se quitan de la nube de rpm en todos los dispositivos con esta cuenta.",
+    "de": "Die rpm-Cloud-Kopien von {0} Titeln löschen? Die Dateien auf diesem Computer bleiben erhalten. Sie werden auf allen mit diesem Konto angemeldeten Geräten aus der rpm-Cloud entfernt.",
+    "zh-Hans": "删除 {0} 首曲目的 rpm 云端副本？此电脑上的文件会保留。它们将从登录此账户的所有设备的 rpm 云端移除。",
     "comment": "Delete-track confirmation for \"Delete from cloud\" on a selection whose files are all on this computer. {0} is the number of tracks."
   },
   "TrackDelete_ManyCloudLast": {
-    "en": "Delete the cloud copies of {0} tracks? Tracks that are only in the cloud are removed from your collection and from every device signed in to this account. This cannot be undone.",
-    "fr": "Supprimer les copies de {0} morceaux dans le cloud ? Les morceaux qui n’existent que dans le cloud sont retirés de votre collection et de tous les appareils connectés à ce compte. Cette action est irréversible.",
-    "es": "¿Eliminar las copias en la nube de {0} pistas? Las pistas que solo están en la nube se quitan de tu colección y de todos los dispositivos con esta cuenta. Esta acción no se puede deshacer.",
-    "de": "Die Cloud-Kopien von {0} Titeln löschen? Titel, die nur in der Cloud sind, werden aus deiner Sammlung und von allen mit diesem Konto angemeldeten Geräten entfernt. Das lässt sich nicht rückgängig machen.",
-    "zh-Hans": "删除 {0} 首曲目的云端副本？仅存在于云端的曲目会从你的收藏以及登录此账户的所有设备中移除。此操作无法撤销。",
+    "en": "Delete the copies of {0} tracks in rpm cloud? Tracks that are only in rpm cloud are removed from your collection and from every device signed in to this account. This cannot be undone.",
+    "fr": "Supprimer les copies de {0} morceaux dans le cloud rpm ? Les morceaux qui n’existent que dans le cloud rpm sont retirés de votre collection et de tous les appareils connectés à ce compte. Cette action est irréversible.",
+    "es": "¿Eliminar las copias en la nube de rpm de {0} pistas? Las pistas que solo están en la nube de rpm se quitan de tu colección y de todos los dispositivos con esta cuenta. Esta acción no se puede deshacer.",
+    "de": "Die rpm-Cloud-Kopien von {0} Titeln löschen? Titel, die nur in der rpm-Cloud sind, werden aus deiner Sammlung und von allen mit diesem Konto angemeldeten Geräten entfernt. Das lässt sich nicht rückgängig machen.",
+    "zh-Hans": "删除 {0} 首曲目的 rpm 云端副本？仅存在于 rpm 云端的曲目会从你的收藏以及登录此账户的所有设备中移除。此操作无法撤销。",
     "comment": "Delete-track confirmation for \"Delete from cloud\" on a selection where at least one track is only in the cloud. {0} is the number of tracks."
   },
   "TrackDelete_ManyEverywhere": {
-    "en": "Delete {0} tracks everywhere? The local files go to the Trash and the cloud copies are deleted from every device signed in to this account.",
-    "fr": "Supprimer {0} morceaux partout ? Les fichiers locaux vont à la corbeille et les copies dans le cloud sont supprimées de tous les appareils connectés à ce compte.",
-    "es": "¿Eliminar {0} pistas en todas partes? Los archivos locales van a la papelera y las copias en la nube se eliminan de todos los dispositivos con esta cuenta.",
-    "de": "{0} Titel überall löschen? Die lokalen Dateien wandern in den Papierkorb und die Cloud-Kopien werden auf allen mit diesem Konto angemeldeten Geräten gelöscht.",
-    "zh-Hans": "在所有位置删除 {0} 首曲目？本地文件会移到废纸篓，云端副本会从登录此账户的所有设备中删除。",
+    "en": "Delete {0} tracks everywhere? The local files go to the Trash and the copies in rpm cloud are deleted from every device signed in to this account.",
+    "fr": "Supprimer {0} morceaux partout ? Les fichiers locaux vont à la corbeille et les copies dans le cloud rpm sont supprimées de tous les appareils connectés à ce compte.",
+    "es": "¿Eliminar {0} pistas en todas partes? Los archivos locales van a la papelera y las copias en la nube de rpm se eliminan de todos los dispositivos con esta cuenta.",
+    "de": "{0} Titel überall löschen? Die lokalen Dateien wandern in den Papierkorb und die rpm-Cloud-Kopien werden auf allen mit diesem Konto angemeldeten Geräten gelöscht.",
+    "zh-Hans": "在所有位置删除 {0} 首曲目？本地文件会移到废纸篓，rpm 云端副本会从登录此账户的所有设备中删除。",
     "comment": "Delete-track confirmation for \"Delete everywhere\" on a selection. {0} is the number of tracks."
   },
   "AlbumMenu_AddToPlaylist": {
@@ -4890,35 +4890,35 @@
     "comment": "Playlist tree context menu: remove a song or nested playlist from its playlist."
   },
   "Playlists_AddToCloud": {
-    "en": "Add to cloud",
-    "fr": "Ajouter au cloud",
-    "es": "Añadir a la nube",
-    "de": "Zur Cloud hinzufügen",
-    "zh-Hans": "添加到云端",
+    "en": "Add to rpm cloud",
+    "fr": "Ajouter au cloud rpm",
+    "es": "Añadir a la nube de rpm",
+    "de": "Zur rpm-Cloud hinzufügen",
+    "zh-Hans": "添加到 rpm 云端",
     "comment": "Playlist tree context menu: upload the playlist and every track it plays to the cloud."
   },
   "Playlists_RemoveFromCloud": {
-    "en": "Remove from cloud",
-    "fr": "Retirer du cloud",
-    "es": "Quitar de la nube",
-    "de": "Aus Cloud entfernen",
-    "zh-Hans": "从云端移除",
+    "en": "Remove from rpm cloud",
+    "fr": "Retirer du cloud rpm",
+    "es": "Quitar de la nube de rpm",
+    "de": "Aus der rpm-Cloud entfernen",
+    "zh-Hans": "从 rpm 云端移除",
     "comment": "Playlist tree context menu: remove the playlist from the cloud, and the tracks that were only there for it."
   },
   "Playlists_AddManyToCloud": {
-    "en": "Add {0} playlists to cloud",
-    "fr": "Ajouter {0} playlists au cloud",
-    "es": "Añadir {0} listas a la nube",
-    "de": "{0} Playlists zur Cloud hinzufügen",
-    "zh-Hans": "将 {0} 个播放列表添加到云端",
+    "en": "Add {0} playlists to rpm cloud",
+    "fr": "Ajouter {0} playlists au cloud rpm",
+    "es": "Añadir {0} listas a la nube de rpm",
+    "de": "{0} Playlists zur rpm-Cloud hinzufügen",
+    "zh-Hans": "将 {0} 个播放列表添加到 rpm 云端",
     "comment": "Playlist tree context menu when several playlists are selected: upload those playlists and every track they play to the cloud. {0} is the number of selected playlists that are not in the cloud yet (2 or more)."
   },
   "Playlists_RemoveManyFromCloud": {
-    "en": "Remove {0} playlists from cloud",
-    "fr": "Retirer {0} playlists du cloud",
-    "es": "Quitar {0} listas de la nube",
-    "de": "{0} Playlists aus der Cloud entfernen",
-    "zh-Hans": "从云端移除 {0} 个播放列表",
+    "en": "Remove {0} playlists from rpm cloud",
+    "fr": "Retirer {0} playlists du cloud rpm",
+    "es": "Quitar {0} listas de la nube de rpm",
+    "de": "{0} Playlists aus der rpm-Cloud entfernen",
+    "zh-Hans": "从 rpm 云端移除 {0} 个播放列表",
     "comment": "Playlist tree context menu when several playlists are selected: remove those playlists from the cloud, and the tracks that were only there for them. {0} is the number of selected playlists that are in the cloud (2 or more)."
   },
   "Playlists_Play": {
@@ -6546,11 +6546,11 @@
     "comment": "Tooltip on the heart button in a radio station row."
   },
   "Rpm_SignIn_Subtitle": {
-    "en": "Your music collection, streamed from the cloud. Sign in to play it.",
-    "fr": "Votre collection musicale, diffusée depuis le cloud. Connectez-vous pour l'écouter.",
-    "es": "Tu colección de música, en streaming desde la nube. Inicia sesión para escucharla.",
-    "de": "Deine Musiksammlung, gestreamt aus der Cloud. Melde dich an, um sie zu hören.",
-    "zh-Hans": "你的音乐收藏，从云端播放。登录后即可收听。",
+    "en": "Your music collection, streamed from rpm cloud. Sign in to play it.",
+    "fr": "Votre collection musicale, diffusée depuis le cloud rpm. Connectez-vous pour l'écouter.",
+    "es": "Tu colección de música, en streaming desde la nube de rpm. Inicia sesión para escucharla.",
+    "de": "Deine Musiksammlung, gestreamt aus der rpm-Cloud. Melde dich an, um sie zu hören.",
+    "zh-Hans": "你的音乐收藏，从 rpm 云端播放。登录后即可收听。",
     "comment": "Subtitle on the iPhone sign-in gate."
   },
   "Rpm_Tab_Radio": {
@@ -9177,11 +9177,11 @@
     "comment": "Profile tab (iPhone), Account card: the red key beside Sign out, one third of the row wide, that opens the delete-account confirmation. One word, because the key is too narrow for Account_Delete. Read aloud as Account_Delete."
   },
   "Rpm_Profile_Storage": {
-    "en": "Cloud storage",
-    "fr": "Stockage cloud",
-    "es": "Almacenamiento en la nube",
-    "de": "Cloud-Speicher",
-    "zh-Hans": "云端存储"
+    "en": "rpm cloud storage",
+    "fr": "Stockage cloud rpm",
+    "es": "Almacenamiento en la nube de rpm",
+    "de": "rpm-Cloud-Speicher",
+    "zh-Hans": "rpm 云端存储"
   },
   "Rpm_Profile_StorageTracks": {
     "en": "{0} tracks",
@@ -9214,11 +9214,11 @@
     "comment": "Settings, Profile page: the standing of an account that does not support rpm."
   },
   "Rpm_Profile_PlanFreeDetail": {
-    "en": "25 GB of cloud storage, every feature, no time limit.",
-    "fr": "25 Go de stockage cloud, toutes les fonctions, sans limite de durée.",
-    "es": "25 GB de almacenamiento en la nube, todas las funciones, sin límite de tiempo.",
-    "de": "25 GB Cloud-Speicher, alle Funktionen, ohne Zeitlimit.",
-    "zh-Hans": "25 GB 云存储空间，全部功能，无时间限制。",
+    "en": "25 GB of rpm cloud storage, every feature, no time limit.",
+    "fr": "25 Go de stockage cloud rpm, toutes les fonctions, sans limite de durée.",
+    "es": "25 GB de almacenamiento en la nube de rpm, todas las funciones, sin límite de tiempo.",
+    "de": "25 GB rpm-Cloud-Speicher, alle Funktionen, ohne Zeitlimit.",
+    "zh-Hans": "25 GB rpm 云存储空间，全部功能，无时间限制。",
     "comment": "Settings, Profile page: what an account gets without supporting rpm."
   },
   "Rpm_Profile_PlanFreeAppeal": {
@@ -9237,11 +9237,11 @@
     "zh-Hans": "支持者"
   },
   "Rpm_Profile_PlanSupporterDetail": {
-    "en": "Unlimited cloud storage, higher bitrates, advanced recognition, DJ mode and more.",
-    "fr": "Stockage cloud illimité, débits plus élevés, reconnaissance avancée, mode DJ et plus encore.",
-    "es": "Almacenamiento en la nube ilimitado, mayor tasa de bits, reconocimiento avanzado, modo DJ y mucho más.",
-    "de": "Unbegrenzter Cloud-Speicher, höhere Bitraten, erweiterte Erkennung, DJ-Modus und mehr.",
-    "zh-Hans": "无限云存储、更高码率、高级识别、DJ 模式等更多功能。",
+    "en": "Unlimited rpm cloud storage, higher bitrates, advanced recognition, DJ mode and more.",
+    "fr": "Stockage cloud rpm illimité, débits plus élevés, reconnaissance avancée, mode DJ et plus encore.",
+    "es": "Almacenamiento ilimitado en la nube de rpm, mayor tasa de bits, reconocimiento avanzado, modo DJ y mucho más.",
+    "de": "Unbegrenzter rpm-Cloud-Speicher, höhere Bitraten, erweiterte Erkennung, DJ-Modus und mehr.",
+    "zh-Hans": "无限 rpm 云存储、更高码率、高级识别、DJ 模式等更多功能。",
     "comment": "Settings, Profile page: what supporting rpm gets you."
   },
   "Rpm_Profile_PlanSupporterThanks": {
@@ -9261,11 +9261,11 @@
     "comment": "Settings, Profile page: the standing of an account marked as a closed beta tester."
   },
   "Rpm_Profile_PlanTesterDetail": {
-    "en": "Supporter features and 100 GB of cloud storage.",
-    "fr": "Fonctions des soutiens et 100 Go de stockage cloud.",
-    "es": "Funciones de colaborador y 100 GB de almacenamiento en la nube.",
-    "de": "Unterstützer-Funktionen und 100 GB Cloud-Speicher.",
-    "zh-Hans": "支持者功能和 100 GB 云存储。",
+    "en": "Supporter features and 100 GB of rpm cloud storage.",
+    "fr": "Fonctions des soutiens et 100 Go de stockage cloud rpm.",
+    "es": "Funciones de colaborador y 100 GB de almacenamiento en la nube de rpm.",
+    "de": "Unterstützer-Funktionen und 100 GB rpm-Cloud-Speicher.",
+    "zh-Hans": "支持者功能和 100 GB rpm 云存储。",
     "comment": "Settings, Profile page: what a closed beta tester gets."
   },
   "Rpm_Profile_PlanTesterThanks": {
@@ -9488,11 +9488,11 @@
     "zh-Hans": "模板：{0}"
   },
   "CloudChip_Title": {
-    "en": "Cloud",
-    "fr": "Cloud",
-    "es": "Nube",
-    "de": "Cloud",
-    "zh-Hans": "云端"
+    "en": "rpm cloud",
+    "fr": "Cloud rpm",
+    "es": "Nube de rpm",
+    "de": "rpm-Cloud",
+    "zh-Hans": "rpm 云端"
   },
   "CloudChip_CountUpload": {
     "en": "{0} of {1} tracks uploaded",
@@ -9527,19 +9527,19 @@
     "comment": "Cloud chip flyout, line above the bar for the whole run: tracks that went through, out of the total. Download of one track ({1} is 1)."
   },
   "CloudChip_CountRemove": {
-    "en": "{0} of {1} tracks removed from the cloud",
-    "fr": "Pistes retirées du cloud : {0} sur {1}",
-    "es": "{0} de {1} pistas quitadas de la nube",
-    "de": "{0} von {1} Titeln aus der Cloud entfernt",
-    "zh-Hans": "已从云端移除 {0} / {1} 首",
+    "en": "{0} of {1} tracks removed from rpm cloud",
+    "fr": "Pistes retirées du cloud rpm : {0} sur {1}",
+    "es": "{0} de {1} pistas quitadas de la nube de rpm",
+    "de": "{0} von {1} Titeln aus der rpm-Cloud entfernt",
+    "zh-Hans": "已从 rpm 云端移除 {0} / {1} 首",
     "comment": "Cloud chip flyout, line above the bar for the whole run: tracks that went through, out of the total. Removal from the cloud."
   },
   "CloudChip_CountRemoveOne": {
-    "en": "{0} of {1} track removed from the cloud",
-    "fr": "Piste retirée du cloud : {0} sur {1}",
-    "es": "{0} de {1} pista quitada de la nube",
-    "de": "{0} von {1} Titel aus der Cloud entfernt",
-    "zh-Hans": "已从云端移除 {0} / {1} 首",
+    "en": "{0} of {1} track removed from rpm cloud",
+    "fr": "Piste retirée du cloud rpm : {0} sur {1}",
+    "es": "{0} de {1} pista quitada de la nube de rpm",
+    "de": "{0} von {1} Titel aus der rpm-Cloud entfernt",
+    "zh-Hans": "已从 rpm 云端移除 {0} / {1} 首",
     "comment": "Cloud chip flyout, line above the bar for the whole run: tracks that went through, out of the total. Removal of one track ({1} is 1)."
   },
   "CloudChip_CountDone": {
@@ -9567,11 +9567,11 @@
     "comment": "Cloud chip flyout, count line after the user pauses a run. {0} is the count, for example \"12 of 200 tracks uploaded\"."
   },
   "CloudChip_FailedCount": {
-    "en": "{0} failed. Open cloud settings to see why.",
-    "fr": "Échecs : {0}. Ouvrez les réglages du cloud pour voir pourquoi.",
-    "es": "Con errores: {0}. Abre los ajustes de la nube para ver por qué.",
-    "de": "Fehlgeschlagen: {0}. Öffnen Sie die Cloud-Einstellungen, um zu sehen, warum.",
-    "zh-Hans": "{0} 首失败。打开云端设置查看原因。",
+    "en": "{0} failed. Open rpm cloud settings to see why.",
+    "fr": "Échecs : {0}. Ouvrez les réglages du cloud rpm pour voir pourquoi.",
+    "es": "Con errores: {0}. Abre los ajustes de la nube de rpm para ver por qué.",
+    "de": "Fehlgeschlagen: {0}. Öffnen Sie die rpm-Cloud-Einstellungen, um zu sehen, warum.",
+    "zh-Hans": "{0} 首失败。打开 rpm 云端设置查看原因。",
     "comment": "Cloud chip flyout, red link under the bar, shown only when tracks failed. {0} is how many. Opens the error list in cloud settings."
   },
   "CloudChip_InProgress": {
@@ -9684,11 +9684,11 @@
     "comment": "Tooltip on the cloud chip's Resume button."
   },
   "Cloud_History": {
-    "en": "Recent cloud activity",
-    "fr": "Activité cloud récente",
-    "es": "Actividad reciente en la nube",
-    "de": "Letzte Cloud-Aktivität",
-    "zh-Hans": "最近的云端活动"
+    "en": "Recent rpm cloud activity",
+    "fr": "Activité récente du cloud rpm",
+    "es": "Actividad reciente en la nube de rpm",
+    "de": "Letzte rpm-Cloud-Aktivität",
+    "zh-Hans": "最近的 rpm 云端活动"
   },
   "Cloud_HistoryHint": {
     "en": "Everything uploaded, removed and downloaded in the last {0} days.",
@@ -9775,11 +9775,11 @@
     "zh-Hans": "正在检查需要上传的内容。"
   },
   "CloudChip_SummaryPreparingRemove": {
-    "en": "Taking music out of the cloud.",
-    "fr": "Retrait de musique du cloud.",
-    "es": "Quitando música de la nube.",
-    "de": "Musik wird aus der Cloud entfernt.",
-    "zh-Hans": "正在从云端移除音乐。"
+    "en": "Taking music out of rpm cloud.",
+    "fr": "Retrait de musique du cloud rpm.",
+    "es": "Quitando música de la nube de rpm.",
+    "de": "Musik wird aus der rpm-Cloud entfernt.",
+    "zh-Hans": "正在从 rpm 云端移除音乐。"
   },
   "CloudChip_SummaryPreparingRestore": {
     "en": "Downloading your music.",
@@ -9796,18 +9796,18 @@
     "zh-Hans": "个人资料"
   },
   "Profile_SignedOut": {
-    "en": "You’re not signed in. With an account, you get cloud storage, the catalogues and your plan.",
-    "fr": "Vous n’êtes pas connecté. Avec un compte, vous profitez du stockage cloud, des catalogues et de votre formule.",
-    "es": "No has iniciado sesión. Con una cuenta tienes almacenamiento en la nube, los catálogos y tu plan.",
-    "de": "Du bist nicht angemeldet. Mit einem Konto bekommst du Cloud-Speicher, die Kataloge und deinen Tarif.",
-    "zh-Hans": "你还没有登录。有了帐户，就能使用云端存储、目录和你的方案。"
+    "en": "You’re not signed in. With an account, you get rpm cloud storage, the catalogues and your plan.",
+    "fr": "Vous n’êtes pas connecté. Avec un compte, vous profitez du stockage cloud rpm, des catalogues et de votre formule.",
+    "es": "No has iniciado sesión. Con una cuenta tienes almacenamiento en la nube de rpm, los catálogos y tu plan.",
+    "de": "Du bist nicht angemeldet. Mit einem Konto bekommst du rpm-Cloud-Speicher, die Kataloge und deinen Tarif.",
+    "zh-Hans": "你还没有登录。有了帐户，就能使用 rpm 云端存储、目录和你的方案。"
   },
   "Profile_SignOutDetail": {
-    "en": "Signing out stops the cloud sync. Don’t worry, the music on this computer stays exactly where it is.",
-    "fr": "Se déconnecter arrête la synchronisation cloud. Pas d’inquiétude, la musique de cet ordinateur reste exactement où elle est.",
-    "es": "Cerrar sesión detiene la sincronización con la nube. Tranquilo, la música de este ordenador se queda exactamente donde está.",
-    "de": "Beim Abmelden stoppt die Cloud-Synchronisierung. Keine Sorge, die Musik auf diesem Computer bleibt genau, wo sie ist.",
-    "zh-Hans": "退出登录会停止云同步。别担心，这台电脑上的音乐原封不动。"
+    "en": "Signing out stops syncing with rpm cloud. Don’t worry, the music on this computer stays exactly where it is.",
+    "fr": "Se déconnecter arrête la synchronisation avec le cloud rpm. Pas d’inquiétude, la musique de cet ordinateur reste exactement où elle est.",
+    "es": "Cerrar sesión detiene la sincronización con la nube de rpm. Tranquilo, la música de este ordenador se queda exactamente donde está.",
+    "de": "Beim Abmelden stoppt die rpm-Cloud-Synchronisierung. Keine Sorge, die Musik auf diesem Computer bleibt genau, wo sie ist.",
+    "zh-Hans": "退出登录会停止 rpm 云同步。别担心，这台电脑上的音乐原封不动。"
   },
   "Account_Delete": {
     "en": "Delete account",
@@ -9826,11 +9826,11 @@
     "comment": "Title of the delete-account confirmation."
   },
   "Account_DeleteBody": {
-    "en": "This deletes your rpm account, your profile and everything in your cloud library: uploaded music, cover art and playlists. Your reviews and comments stay, shown as Deleted user. This cannot be undone.",
-    "fr": "Cela supprime votre compte rpm, votre profil et tout le contenu de votre bibliothèque cloud : musique envoyée, pochettes et playlists. Vos critiques et commentaires restent, affichés sous le nom Utilisateur supprimé. Cette action est irréversible.",
-    "es": "Esto elimina tu cuenta de rpm, tu perfil y todo lo que hay en tu biblioteca en la nube: música subida, portadas y listas de reproducción. Tus reseñas y comentarios se quedan y se muestran como Usuario eliminado. No se puede deshacer.",
-    "de": "Dadurch werden dein rpm-Konto, dein Profil und alles in deiner Cloud-Bibliothek gelöscht: hochgeladene Musik, Cover und Playlists. Deine Rezensionen und Kommentare bleiben und werden als Gelöschter Nutzer angezeigt. Dies kann nicht rückgängig gemacht werden.",
-    "zh-Hans": "这会删除你的 rpm 账户、个人资料以及云端音乐库中的所有内容：已上传的音乐、封面和播放列表。你的评论和留言会保留，显示为“已删除的用户”。此操作无法撤销。",
+    "en": "This deletes your rpm account, your profile and everything in your rpm cloud library: uploaded music, cover art and playlists. Your reviews and comments stay, shown as Deleted user. This cannot be undone.",
+    "fr": "Cela supprime votre compte rpm, votre profil et tout le contenu de votre bibliothèque cloud rpm : musique envoyée, pochettes et playlists. Vos critiques et commentaires restent, affichés sous le nom Utilisateur supprimé. Cette action est irréversible.",
+    "es": "Esto elimina tu cuenta de rpm, tu perfil y todo lo que hay en tu biblioteca en la nube de rpm: música subida, portadas y listas de reproducción. Tus reseñas y comentarios se quedan y se muestran como Usuario eliminado. No se puede deshacer.",
+    "de": "Dadurch werden dein rpm-Konto, dein Profil und alles in deiner rpm-Cloud-Bibliothek gelöscht: hochgeladene Musik, Cover und Playlists. Deine Rezensionen und Kommentare bleiben und werden als Gelöschter Nutzer angezeigt. Dies kann nicht rückgängig gemacht werden.",
+    "zh-Hans": "这会删除你的 rpm 账户、个人资料以及 rpm 云端音乐库中的所有内容：已上传的音乐、封面和播放列表。你的评论和留言会保留，显示为“已删除的用户”。此操作无法撤销。",
     "comment": "Body of the delete-account confirmation, on both heads."
   },
   "Account_DeleteKeepsFiles": {
@@ -9842,19 +9842,19 @@
     "comment": "Second line of the delete-account confirmation on the desktop."
   },
   "Account_DeleteCloudOnlyOne": {
-    "en": "1 track is only in the cloud and will be lost.",
-    "fr": "1 morceau n'est que dans le cloud et sera perdu.",
-    "es": "1 canción solo está en la nube y se perderá.",
-    "de": "1 Titel ist nur in der Cloud und geht verloren.",
-    "zh-Hans": "有 1 首曲目仅存在于云端，将会丢失。",
+    "en": "1 track is only in rpm cloud and will be lost.",
+    "fr": "1 morceau n'est que dans le cloud rpm et sera perdu.",
+    "es": "1 canción solo está en la nube de rpm y se perderá.",
+    "de": "1 Titel ist nur in der rpm-Cloud und geht verloren.",
+    "zh-Hans": "有 1 首曲目仅存在于 rpm 云端，将会丢失。",
     "comment": "Desktop delete-account confirmation, when exactly one track on this computer exists only in the cloud (offloaded)."
   },
   "Account_DeleteCloudOnly": {
-    "en": "{0} tracks are only in the cloud and will be lost.",
-    "fr": "{0} morceaux ne sont que dans le cloud et seront perdus.",
-    "es": "{0} canciones solo están en la nube y se perderán.",
-    "de": "{0} Titel sind nur in der Cloud und gehen verloren.",
-    "zh-Hans": "有 {0} 首曲目仅存在于云端，将会丢失。",
+    "en": "{0} tracks are only in rpm cloud and will be lost.",
+    "fr": "{0} morceaux ne sont que dans le cloud rpm et seront perdus.",
+    "es": "{0} canciones solo están en la nube de rpm y se perderán.",
+    "de": "{0} Titel sind nur in der rpm-Cloud und gehen verloren.",
+    "zh-Hans": "有 {0} 首曲目仅存在于 rpm 云端，将会丢失。",
     "comment": "Desktop delete-account confirmation, when more than one track on this computer exists only in the cloud. {0} is the count."
   },
   "Account_DeleteTypeEmail": {
@@ -9898,11 +9898,11 @@
     "comment": "Title of the note shown after the account was deleted."
   },
   "Account_DeletedBody": {
-    "en": "Your account is deleted and you’re signed out. Your cloud library is removed within two hours. You can of course keep using rpm without an account.",
-    "fr": "Votre compte est supprimé et vous êtes déconnecté. Votre bibliothèque cloud est effacée dans les deux heures. Vous pouvez bien sûr continuer à utiliser rpm sans compte.",
-    "es": "Tu cuenta se ha eliminado y has cerrado sesión. Tu biblioteca en la nube se borra en un plazo de dos horas. Por supuesto, puedes seguir usando rpm sin cuenta.",
-    "de": "Dein Konto ist gelöscht und du bist abgemeldet. Deine Cloud-Bibliothek wird innerhalb von zwei Stunden entfernt. Du kannst rpm natürlich auch ohne Konto weiter nutzen.",
-    "zh-Hans": "你的帐户已删除，你也已退出登录。云端音乐库会在两小时内移除。当然，你仍然可以不登录继续使用 rpm。",
+    "en": "Your account is deleted and you’re signed out. Your rpm cloud library is removed within two hours. You can of course keep using rpm without an account.",
+    "fr": "Votre compte est supprimé et vous êtes déconnecté. Votre bibliothèque cloud rpm est effacée dans les deux heures. Vous pouvez bien sûr continuer à utiliser rpm sans compte.",
+    "es": "Tu cuenta se ha eliminado y has cerrado sesión. Tu biblioteca en la nube de rpm se borra en un plazo de dos horas. Por supuesto, puedes seguir usando rpm sin cuenta.",
+    "de": "Dein Konto ist gelöscht und du bist abgemeldet. Deine rpm-Cloud-Bibliothek wird innerhalb von zwei Stunden entfernt. Du kannst rpm natürlich auch ohne Konto weiter nutzen.",
+    "zh-Hans": "你的帐户已删除，你也已退出登录。rpm 云端音乐库会在两小时内移除。当然，你仍然可以不登录继续使用 rpm。",
     "comment": "Body of the note shown after the account was deleted, on both heads."
   },
   "Community_DeletedUser": {
@@ -10167,11 +10167,11 @@
     "comment": "Feedback window, area list. Covers cover art, track details and the catalogues."
   },
   "Feedback_AreaCloud": {
-    "en": "Cloud",
-    "fr": "Cloud",
-    "es": "Nube",
-    "de": "Cloud",
-    "zh-Hans": "云端",
+    "en": "rpm cloud",
+    "fr": "Cloud rpm",
+    "es": "Nube de rpm",
+    "de": "rpm-Cloud",
+    "zh-Hans": "rpm 云端",
     "comment": "Feedback window, area list."
   },
   "Feedback_AreaRadio": {
@@ -11313,11 +11313,11 @@
     "zh-Hans": "大小"
   },
   "Review_ColCloud": {
-    "en": "Cloud",
-    "fr": "Cloud",
-    "es": "Nube",
-    "de": "Cloud",
-    "zh-Hans": "云端"
+    "en": "rpm cloud",
+    "fr": "Cloud rpm",
+    "es": "Nube de rpm",
+    "de": "rpm-Cloud",
+    "zh-Hans": "rpm 云端"
   },
   "Review_ColFolder": {
     "en": "Folder",
@@ -11362,11 +11362,11 @@
     "zh-Hans": "已同步"
   },
   "Cloud_StateCloudOnly": {
-    "en": "Cloud only",
-    "fr": "Cloud seul",
-    "es": "Solo en la nube",
-    "de": "Nur Cloud",
-    "zh-Hans": "仅云端"
+    "en": "rpm cloud only",
+    "fr": "Cloud rpm uniquement",
+    "es": "Solo en la nube de rpm",
+    "de": "Nur rpm-Cloud",
+    "zh-Hans": "仅 rpm 云端"
   },
   "Cloud_StateError": {
     "en": "Failed",
@@ -12453,11 +12453,11 @@
     "comment": "Cloud settings: title of the card listing what the cloud failed to do."
   },
   "Cloud_ErrorsHint": {
-    "en": "What the cloud couldn’t do, and why. Send us a report and we’ll take a look.",
-    "fr": "Ce que le cloud n’a pas pu faire, et pourquoi. Envoyez-nous un rapport et nous y jetterons un œil.",
-    "es": "Lo que la nube no pudo hacer, y por qué. Envíanos un informe y le echaremos un vistazo.",
-    "de": "Was die Cloud nicht geschafft hat, und warum. Schick uns einen Bericht, und wir sehen uns das an.",
-    "zh-Hans": "云端没能完成的操作及原因。给我们发一份报告，我们会看看是怎么回事。",
+    "en": "What rpm cloud couldn’t do, and why. Send us a report and we’ll take a look.",
+    "fr": "Ce que le cloud rpm n’a pas pu faire, et pourquoi. Envoyez-nous un rapport et nous y jetterons un œil.",
+    "es": "Lo que la nube de rpm no pudo hacer, y por qué. Envíanos un informe y le echaremos un vistazo.",
+    "de": "Was die rpm-Cloud nicht geschafft hat, und warum. Schick uns einen Bericht, und wir sehen uns das an.",
+    "zh-Hans": "rpm 云端没能完成的操作及原因。给我们发一份报告，我们会看看是怎么回事。",
     "comment": "Cloud settings: hint under the errors card title."
   },
   "Cloud_ErrorsEmpty": {
@@ -12548,11 +12548,11 @@
     "zh-Hans": "取回你的文件？"
   },
   "Cloud_BringBackBody": {
-    "en": "{0} tracks are missing from this computer but still safe in the cloud. Downloading them takes {1}, and this disk has {2} free. Only tracks removed on this computer come back, not ones you removed on your other machines.",
-    "fr": "{0} pistes manquent sur cet ordinateur mais sont toujours à l’abri dans le cloud. Les télécharger demande {1}, et ce disque a {2} de libre. Seules les pistes supprimées sur cet ordinateur reviennent, pas celles supprimées sur vos autres machines.",
-    "es": "Faltan {0} pistas en este ordenador, pero siguen a salvo en la nube. Descargarlas ocupa {1}, y este disco tiene {2} libres. Solo vuelven las pistas eliminadas en este ordenador, no las que quitaste en tus otros equipos.",
-    "de": "{0} Titel fehlen auf diesem Computer, sind aber noch sicher in der Cloud. Zum Herunterladen brauchst du {1}, und auf diesem Laufwerk sind {2} frei. Es kommen nur Titel zurück, die auf diesem Computer entfernt wurden, nicht die von deinen anderen Rechnern.",
-    "zh-Hans": "这台电脑上少了 {0} 首曲目，但它们还安全地保存在云端。下载需要 {1}，这块磁盘还有 {2} 可用。只会找回在这台电脑上删除的曲目，不包括你在其他电脑上删除的。"
+    "en": "{0} tracks are missing from this computer but still safe in rpm cloud. Downloading them takes {1}, and this disk has {2} free. Only tracks removed on this computer come back, not ones you removed on your other machines.",
+    "fr": "{0} pistes manquent sur cet ordinateur mais sont toujours à l’abri dans le cloud rpm. Les télécharger demande {1}, et ce disque a {2} de libre. Seules les pistes supprimées sur cet ordinateur reviennent, pas celles supprimées sur vos autres machines.",
+    "es": "Faltan {0} pistas en este ordenador, pero siguen a salvo en la nube de rpm. Descargarlas ocupa {1}, y este disco tiene {2} libres. Solo vuelven las pistas eliminadas en este ordenador, no las que quitaste en tus otros equipos.",
+    "de": "{0} Titel fehlen auf diesem Computer, sind aber noch sicher in der rpm-Cloud. Zum Herunterladen brauchst du {1}, und auf diesem Laufwerk sind {2} frei. Es kommen nur Titel zurück, die auf diesem Computer entfernt wurden, nicht die von deinen anderen Rechnern.",
+    "zh-Hans": "这台电脑上少了 {0} 首曲目，但它们还安全地保存在 rpm 云端。下载需要 {1}，这块磁盘还有 {2} 可用。只会找回在这台电脑上删除的曲目，不包括你在其他电脑上删除的。"
   },
   "Cloud_BringBackConfirm": {
     "en": "Download them",
@@ -12562,11 +12562,11 @@
     "zh-Hans": "下载"
   },
   "Cloud_BringBackLeave": {
-    "en": "Leave them in the cloud",
-    "fr": "Les laisser dans le cloud",
-    "es": "Dejarlas en la nube",
-    "de": "In der Cloud lassen",
-    "zh-Hans": "保留在云端"
+    "en": "Leave them in rpm cloud",
+    "fr": "Les laisser dans le cloud rpm",
+    "es": "Dejarlas en la nube de rpm",
+    "de": "In der rpm-Cloud lassen",
+    "zh-Hans": "保留在 rpm 云端"
   },
   "Cloud_BringBackNoSpace": {
     "en": "There’s not enough room on this disk: you need {0}, and {1} is free.",
@@ -12583,11 +12583,11 @@
     "zh-Hans": "{1} 首中有 {0} 首无法下载。"
   },
   "Cloud_OffloadState": {
-    "en": "{0} tracks live only in the cloud, which saves {1} on this computer.",
-    "fr": "{0} pistes vivent uniquement dans le cloud, ce qui libère {1} sur cet ordinateur.",
-    "es": "{0} pistas viven solo en la nube, lo que ahorra {1} en este ordenador.",
-    "de": "{0} Titel liegen nur in der Cloud, das spart {1} auf diesem Computer.",
-    "zh-Hans": "有 {0} 首曲目只存放在云端，为这台电脑省下了 {1}。"
+    "en": "{0} tracks live only in rpm cloud, which saves {1} on this computer.",
+    "fr": "{0} pistes vivent uniquement dans le cloud rpm, ce qui libère {1} sur cet ordinateur.",
+    "es": "{0} pistas viven solo en la nube de rpm, lo que ahorra {1} en este ordenador.",
+    "de": "{0} Titel liegen nur in der rpm-Cloud, das spart {1} auf diesem Computer.",
+    "zh-Hans": "有 {0} 首曲目只存放在 rpm 云端，为这台电脑省下了 {1}。"
   },
   "Cloud_OffloadStateNone": {
     "en": "No tracks are missing from this computer.",
@@ -12605,25 +12605,25 @@
     "zh-Hans": "全部取回"
   },
   "Cloud_TrackNotInCloud": {
-    "en": "Not in the cloud after all: back in the upload queue",
-    "fr": "Finalement pas dans le cloud : de retour dans la file d'envoi",
-    "es": "No estaba en la nube: vuelve a la cola de subida",
-    "de": "Doch nicht in der Cloud: zurück in der Upload-Warteschlange",
-    "zh-Hans": "云端并无此曲目：已重新加入上传队列"
+    "en": "Not in rpm cloud after all: back in the upload queue",
+    "fr": "Finalement pas dans le cloud rpm : de retour dans la file d'envoi",
+    "es": "No estaba en la nube de rpm: vuelve a la cola de subida",
+    "de": "Doch nicht in der rpm-Cloud: zurück in der Upload-Warteschlange",
+    "zh-Hans": "rpm 云端并无此曲目：已重新加入上传队列"
   },
   "Cloud_ManyTracksMissing": {
-    "en": "The cloud says it holds none of these tracks. Nothing has been changed. Check you are signed in to the right account.",
-    "fr": "Le cloud affirme ne détenir aucun de ces morceaux. Rien n’a été modifié : vérifiez que vous êtes connecté au bon compte.",
-    "es": "La nube dice no tener ninguna de estas pistas. No se ha cambiado nada: comprueba que has iniciado sesión en la cuenta correcta.",
-    "de": "Die Cloud sagt, sie habe keinen dieser Titel. Es wurde nichts geändert. Prüfe, ob du im richtigen Konto angemeldet bist.",
-    "zh-Hans": "云端表示未持有这些曲目。未做任何更改。请确认已登录正确的账户。"
+    "en": "rpm cloud says it holds none of these tracks. Nothing has been changed. Check you are signed in to the right account.",
+    "fr": "Le cloud rpm affirme ne détenir aucun de ces morceaux. Rien n’a été modifié : vérifiez que vous êtes connecté au bon compte.",
+    "es": "La nube de rpm dice no tener ninguna de estas pistas. No se ha cambiado nada: comprueba que has iniciado sesión en la cuenta correcta.",
+    "de": "Die rpm-Cloud sagt, sie habe keinen dieser Titel. Es wurde nichts geändert. Prüfe, ob du im richtigen Konto angemeldet bist.",
+    "zh-Hans": "rpm 云端表示未持有这些曲目。未做任何更改。请确认已登录正确的账户。"
   },
   "CloudChip_StageVerifying": {
-    "en": "Checking the cloud copy",
-    "fr": "Vérification de la copie dans le cloud",
-    "es": "Comprobando la copia en la nube",
-    "de": "Cloud-Kopie wird geprüft",
-    "zh-Hans": "正在检查云端副本"
+    "en": "Checking the copy in rpm cloud",
+    "fr": "Vérification de la copie dans le cloud rpm",
+    "es": "Comprobando la copia en la nube de rpm",
+    "de": "rpm-Cloud-Kopie wird geprüft",
+    "zh-Hans": "正在检查 rpm 云端副本"
   },
   "CloudChip_StageFailedOffload": {
     "en": "Kept on this computer",
@@ -12655,11 +12655,11 @@
     "comment": "Log book verb: the cloud copy was kept, the file on this computer was deleted."
   },
   "Cloud_OffloadElsewhere": {
-    "en": "{0} tracks have never been on this computer. Your other computers uploaded them, and they stream straight from the cloud.",
-    "fr": "{0} pistes n’ont jamais été sur cet ordinateur. Vos autres ordinateurs les ont envoyées, et elles sont diffusées directement depuis le cloud.",
-    "es": "{0} pistas nunca han estado en este ordenador. Las subieron tus otros ordenadores y se reproducen directamente desde la nube.",
-    "de": "{0} Titel waren nie auf diesem Computer. Deine anderen Computer haben sie hochgeladen, und sie streamen direkt aus der Cloud.",
-    "zh-Hans": "有 {0} 首曲目从未在这台电脑上出现过。它们由你的其他电脑上传，直接从云端播放。"
+    "en": "{0} tracks have never been on this computer. Your other computers uploaded them, and they stream straight from rpm cloud.",
+    "fr": "{0} pistes n’ont jamais été sur cet ordinateur. Vos autres ordinateurs les ont envoyées, et elles sont diffusées directement depuis le cloud rpm.",
+    "es": "{0} pistas nunca han estado en este ordenador. Las subieron tus otros ordenadores y se reproducen directamente desde la nube de rpm.",
+    "de": "{0} Titel waren nie auf diesem Computer. Deine anderen Computer haben sie hochgeladen, und sie streamen direkt aus der rpm-Cloud.",
+    "zh-Hans": "有 {0} 首曲目从未在这台电脑上出现过。它们由你的其他电脑上传，直接从 rpm 云端播放。"
   },
   "Queue_ImportingMove": {
     "en": "Moving selected files to your collection",
@@ -13133,11 +13133,11 @@
     "comment": "Tooltip of the same button while the composition is already drawn in, so the next press spreads it out again."
   },
   "Cloud_StorageFull": {
-    "en": "Cloud storage is full. Nothing more will be uploaded until you free some space.",
-    "fr": "Le stockage cloud est plein. Plus rien ne sera envoyé tant que vous n'aurez pas libéré de l'espace.",
-    "es": "El almacenamiento en la nube está lleno. No se subirá nada más hasta que liberes espacio.",
-    "de": "Der Cloud-Speicher ist voll. Es wird nichts mehr hochgeladen, bis Sie Speicher freigeben.",
-    "zh-Hans": "云存储空间已满。在腾出空间之前不会再上传任何内容。",
+    "en": "rpm cloud storage is full. Nothing more will be uploaded until you free some space.",
+    "fr": "Le stockage cloud rpm est plein. Plus rien ne sera envoyé tant que vous n'aurez pas libéré de l'espace.",
+    "es": "El almacenamiento en la nube de rpm está lleno. No se subirá nada más hasta que liberes espacio.",
+    "de": "Der rpm-Cloud-Speicher ist voll. Es wird nichts mehr hochgeladen, bis Sie Speicher freigeben.",
+    "zh-Hans": "rpm 云存储空间已满。在腾出空间之前不会再上传任何内容。",
     "comment": "Cloud settings status line: the upload queue has stopped because the account is at its storage limit."
   },
   "Settings_Normalize": {
@@ -13453,19 +13453,19 @@
     "comment": "The line under the greeting above. Lower case on purpose, as the app's own name is. Keep the ♡."
   },
   "CloudFull_Title": {
-    "en": "Cloud storage is full",
-    "fr": "Le stockage cloud est plein",
-    "es": "El almacenamiento en la nube está lleno",
-    "de": "Der Cloud-Speicher ist voll",
-    "zh-Hans": "云存储空间已满",
+    "en": "rpm cloud storage is full",
+    "fr": "Le stockage cloud rpm est plein",
+    "es": "El almacenamiento en la nube de rpm está lleno",
+    "de": "Der rpm-Cloud-Speicher ist voll",
+    "zh-Hans": "rpm 云存储空间已满",
     "comment": "Title of the window shown when the free cloud storage has run out."
   },
   "CloudFull_Body": {
-    "en": "rpm will stop uploading additional music. Please consider becoming a supporter to unlock unlimited cloud storage.",
-    "fr": "rpm va cesser d'envoyer de la musique supplémentaire. Envisagez de devenir soutien pour débloquer un stockage cloud illimité.",
-    "es": "rpm dejará de subir más música. Puedes hacerte colaborador para desbloquear el almacenamiento en la nube ilimitado.",
-    "de": "rpm lädt keine weitere Musik mehr hoch. Werde Unterstützer, um unbegrenzten Cloud-Speicher freizuschalten.",
-    "zh-Hans": "rpm 将停止上传新的音乐。你可以考虑成为支持者，解锁无限云存储。",
+    "en": "rpm will stop uploading additional music. Please consider becoming a supporter to unlock unlimited rpm cloud storage.",
+    "fr": "rpm va cesser d'envoyer de la musique supplémentaire. Envisagez de devenir soutien pour débloquer un stockage cloud rpm illimité.",
+    "es": "rpm dejará de subir más música. Puedes hacerte colaborador para desbloquear el almacenamiento ilimitado en la nube de rpm.",
+    "de": "rpm lädt keine weitere Musik mehr hoch. Werde Unterstützer, um unbegrenzten rpm-Cloud-Speicher freizuschalten.",
+    "zh-Hans": "rpm 将停止上传新的音乐。你可以考虑成为支持者，解锁无限 rpm 云存储。",
     "comment": "Storage-full window: the opening line, under the usage bar."
   },
   "Supporter_OfferTitle": {
@@ -13533,35 +13533,35 @@
     "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): the name under the €15 position."
   },
   "Supporter_StopFreeDetail": {
-    "en": "25 GB of cloud storage, free for every account.",
-    "fr": "25 Go de stockage cloud, gratuits pour chaque compte.",
-    "es": "25 GB de almacenamiento en la nube, gratis para cada cuenta.",
-    "de": "25 GB Cloud-Speicher, kostenlos für jedes Konto.",
-    "zh-Hans": "25 GB 云端空间，每个账户免费。",
+    "en": "25 GB of rpm cloud storage, free for every account.",
+    "fr": "25 Go de stockage cloud rpm, gratuits pour chaque compte.",
+    "es": "25 GB de almacenamiento en la nube de rpm, gratis para cada cuenta.",
+    "de": "25 GB rpm-Cloud-Speicher, kostenlos für jedes Konto.",
+    "zh-Hans": "25 GB rpm 云端空间，每个账户免费。",
     "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): what the €0 position gives."
   },
   "Supporter_StopGb100Detail": {
-    "en": "100 GB of cloud storage and every supporter extra. €5 / $5 a month (€0.05 per GB).",
-    "fr": "100 Go de stockage cloud et tous les avantages des soutiens. 5 € / 5 $ par mois (0,05 € par Go).",
-    "es": "100 GB de almacenamiento en la nube y todas las ventajas de colaborador. 5 € / 5 $ al mes (0,05 € por GB).",
-    "de": "100 GB Cloud-Speicher und alle Extras für Unterstützer. 5 € / 5 $ pro Monat (0,05 € pro GB).",
-    "zh-Hans": "100 GB 云端空间及全部支持者福利。每月 €5 / $5（每 GB €0.05）。",
+    "en": "100 GB of rpm cloud storage and every supporter extra. €5 / $5 a month (€0.05 per GB).",
+    "fr": "100 Go de stockage cloud rpm et tous les avantages des soutiens. 5 € / 5 $ par mois (0,05 € par Go).",
+    "es": "100 GB de almacenamiento en la nube de rpm y todas las ventajas de colaborador. 5 € / 5 $ al mes (0,05 € por GB).",
+    "de": "100 GB rpm-Cloud-Speicher und alle Extras für Unterstützer. 5 € / 5 $ pro Monat (0,05 € pro GB).",
+    "zh-Hans": "100 GB rpm 云端空间及全部支持者福利。每月 €5 / $5（每 GB €0.05）。",
     "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): what the €5 position gives and costs. Prices include VAT."
   },
   "Supporter_StopGb250Detail": {
-    "en": "250 GB of cloud storage and every supporter extra. €10 / $10 a month (€0.04 per GB).",
-    "fr": "250 Go de stockage cloud et tous les avantages des soutiens. 10 € / 10 $ par mois (0,04 € par Go).",
-    "es": "250 GB de almacenamiento en la nube y todas las ventajas de colaborador. 10 € / 10 $ al mes (0,04 € por GB).",
-    "de": "250 GB Cloud-Speicher und alle Extras für Unterstützer. 10 € / 10 $ pro Monat (0,04 € pro GB).",
-    "zh-Hans": "250 GB 云端空间及全部支持者福利。每月 €10 / $10（每 GB €0.04）。",
+    "en": "250 GB of rpm cloud storage and every supporter extra. €10 / $10 a month (€0.04 per GB).",
+    "fr": "250 Go de stockage cloud rpm et tous les avantages des soutiens. 10 € / 10 $ par mois (0,04 € par Go).",
+    "es": "250 GB de almacenamiento en la nube de rpm y todas las ventajas de colaborador. 10 € / 10 $ al mes (0,04 € por GB).",
+    "de": "250 GB rpm-Cloud-Speicher und alle Extras für Unterstützer. 10 € / 10 $ pro Monat (0,04 € pro GB).",
+    "zh-Hans": "250 GB rpm 云端空间及全部支持者福利。每月 €10 / $10（每 GB €0.04）。",
     "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): what the €10 position gives and costs. Prices include VAT."
   },
   "Supporter_StopUnlimitedDetail": {
-    "en": "Unlimited cloud storage and every supporter extra. €15 / $15 a month.",
-    "fr": "Stockage cloud illimité et tous les avantages des soutiens. 15 € / 15 $ par mois.",
-    "es": "Almacenamiento en la nube ilimitado y todas las ventajas de colaborador. 15 € / 15 $ al mes.",
-    "de": "Unbegrenzter Cloud-Speicher und alle Extras für Unterstützer. 15 € / 15 $ pro Monat.",
-    "zh-Hans": "不限量云端空间及全部支持者福利。每月 €15 / $15。",
+    "en": "Unlimited rpm cloud storage and every supporter extra. €15 / $15 a month.",
+    "fr": "Stockage cloud rpm illimité et tous les avantages des soutiens. 15 € / 15 $ par mois.",
+    "es": "Almacenamiento ilimitado en la nube de rpm y todas las ventajas de colaborador. 15 € / 15 $ al mes.",
+    "de": "Unbegrenzter rpm-Cloud-Speicher und alle Extras für Unterstützer. 15 € / 15 $ pro Monat.",
+    "zh-Hans": "不限量 rpm 云端空间及全部支持者福利。每月 €15 / $15。",
     "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): what the €15 position gives and costs. No price per GB here, on purpose."
   },
   "Supporter_ChangeTo": {
@@ -13589,11 +13589,11 @@
     "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): note under the button when the chosen stop is lower than the one paid for."
   },
   "Supporter_ChangedUp": {
-    "en": "You now have {0} of cloud storage. Thank you!",
-    "fr": "Vous avez maintenant {0} de stockage cloud. Merci !",
-    "es": "Ahora tienes {0} de almacenamiento en la nube. ¡Gracias!",
-    "de": "Du hast jetzt {0} Cloud-Speicher. Danke!",
-    "zh-Hans": "你现在拥有 {0} 云端空间。谢谢你！",
+    "en": "You now have {0} of rpm cloud storage. Thank you!",
+    "fr": "Vous avez maintenant {0} de stockage cloud rpm. Merci !",
+    "es": "Ahora tienes {0} de almacenamiento en la nube de rpm. ¡Gracias!",
+    "de": "Du hast jetzt {0} rpm-Cloud-Speicher. Danke!",
+    "zh-Hans": "你现在拥有 {0} rpm 云端空间。谢谢你！",
     "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): after a move up. {0} is the stop's name (100 GB, 250 GB or Unlimited)."
   },
   "Supporter_ChangedDown": {
@@ -13637,51 +13637,51 @@
     "comment": "Supporter slider (web Settings, desktop supporter window and Cloud settings): label at the position the account pays for now."
   },
   "Cloud_SupporterYesStop": {
-    "en": "You’re a supporter with {0} of cloud storage. Thank you!",
-    "fr": "Vous êtes un soutien de rpm, avec {0} de stockage cloud. Merci !",
-    "es": "Eres colaborador, con {0} de almacenamiento en la nube. ¡Gracias!",
-    "de": "Du bist Unterstützer, mit {0} Cloud-Speicher. Danke!",
-    "zh-Hans": "你是支持者，拥有 {0} 云端空间。谢谢你！",
+    "en": "You’re a supporter with {0} of rpm cloud storage. Thank you!",
+    "fr": "Vous êtes un soutien de rpm, avec {0} de stockage cloud rpm. Merci !",
+    "es": "Eres colaborador, con {0} de almacenamiento en la nube de rpm. ¡Gracias!",
+    "de": "Du bist Unterstützer, mit {0} rpm-Cloud-Speicher. Danke!",
+    "zh-Hans": "你是支持者，拥有 {0} rpm 云端空间。谢谢你！",
     "comment": "Cloud settings: the standing of a supporter on the 100 GB or 250 GB stop. {0} is 100 GB or 250 GB."
   },
   "Cloud_SupporterYesStopUntil": {
-    "en": "You’re a supporter until {0}, with {1} of cloud storage. Thank you!",
-    "fr": "Vous êtes un soutien de rpm jusqu’au {0}, avec {1} de stockage cloud. Merci !",
-    "es": "Eres colaborador hasta el {0}, con {1} de almacenamiento en la nube. ¡Gracias!",
-    "de": "Du bist Unterstützer bis zum {0}, mit {1} Cloud-Speicher. Danke!",
-    "zh-Hans": "你的支持者身份有效至 {0}，拥有 {1} 云端空间。谢谢你！",
+    "en": "You’re a supporter until {0}, with {1} of rpm cloud storage. Thank you!",
+    "fr": "Vous êtes un soutien de rpm jusqu’au {0}, avec {1} de stockage cloud rpm. Merci !",
+    "es": "Eres colaborador hasta el {0}, con {1} de almacenamiento en la nube de rpm. ¡Gracias!",
+    "de": "Du bist Unterstützer bis zum {0}, mit {1} rpm-Cloud-Speicher. Danke!",
+    "zh-Hans": "你的支持者身份有效至 {0}，拥有 {1} rpm 云端空间。谢谢你！",
     "comment": "Cloud settings: the standing of a supporter on the 100 GB or 250 GB stop whose support ends. {0} is a date, {1} is 100 GB or 250 GB."
   },
   "CloudFull_BodySupporter": {
-    "en": "rpm will stop uploading additional music. You can choose a higher amount for more cloud storage.",
-    "fr": "rpm va cesser d'envoyer de la musique supplémentaire. Vous pouvez choisir un montant plus élevé pour plus de stockage cloud.",
-    "es": "rpm dejará de subir más música. Puedes elegir un importe mayor para tener más almacenamiento en la nube.",
-    "de": "rpm lädt keine weitere Musik mehr hoch. Du kannst einen höheren Betrag wählen, um mehr Cloud-Speicher zu bekommen.",
-    "zh-Hans": "rpm 将停止上传新的音乐。你可以选择更高的金额来获得更多云端空间。",
+    "en": "rpm will stop uploading additional music. You can choose a higher amount for more rpm cloud storage.",
+    "fr": "rpm va cesser d'envoyer de la musique supplémentaire. Vous pouvez choisir un montant plus élevé pour plus de stockage cloud rpm.",
+    "es": "rpm dejará de subir más música. Puedes elegir un importe mayor para tener más almacenamiento en la nube de rpm.",
+    "de": "rpm lädt keine weitere Musik mehr hoch. Du kannst einen höheren Betrag wählen, um mehr rpm-Cloud-Speicher zu bekommen.",
+    "zh-Hans": "rpm 将停止上传新的音乐。你可以选择更高的金额来获得更多 rpm 云端空间。",
     "comment": "Storage-full window, for a supporter on the 100 GB or 250 GB stop."
   },
   "Rpm_Profile_PlanSupporterDetailStop": {
-    "en": "{0} of cloud storage, higher bitrates, advanced recognition, DJ mode and more.",
-    "fr": "{0} de stockage cloud, débits plus élevés, reconnaissance avancée, mode DJ et plus encore.",
-    "es": "{0} de almacenamiento en la nube, mayor tasa de bits, reconocimiento avanzado, modo DJ y mucho más.",
-    "de": "{0} Cloud-Speicher, höhere Bitraten, erweiterte Erkennung, DJ-Modus und mehr.",
-    "zh-Hans": "{0} 云端空间、更高码率、高级识别、DJ 模式等更多功能。",
+    "en": "{0} of rpm cloud storage, higher bitrates, advanced recognition, DJ mode and more.",
+    "fr": "{0} de stockage cloud rpm, débits plus élevés, reconnaissance avancée, mode DJ et plus encore.",
+    "es": "{0} de almacenamiento en la nube de rpm, mayor tasa de bits, reconocimiento avanzado, modo DJ y mucho más.",
+    "de": "{0} rpm-Cloud-Speicher, höhere Bitraten, erweiterte Erkennung, DJ-Modus und mehr.",
+    "zh-Hans": "{0} rpm 云端空间、更高码率、高级识别、DJ 模式等更多功能。",
     "comment": "Web Settings, supporter card: what a supporter on the 100 GB or 250 GB stop has. {0} is 100 GB or 250 GB."
   },
   "Supporter_PerkStorage": {
-    "en": "Unlimited cloud storage",
-    "fr": "Stockage cloud illimité",
-    "es": "Almacenamiento en la nube ilimitado",
-    "de": "Unbegrenzter Cloud-Speicher",
-    "zh-Hans": "无限云存储",
+    "en": "Unlimited rpm cloud storage",
+    "fr": "Stockage cloud rpm illimité",
+    "es": "Almacenamiento ilimitado en la nube de rpm",
+    "de": "Unbegrenzter rpm-Cloud-Speicher",
+    "zh-Hans": "无限 rpm 云存储",
     "comment": "Supporter window: one of the benefits listed on the offer card."
   },
   "Supporter_PerkStorageRange": {
-    "en": "100 GB to unlimited cloud storage",
-    "fr": "De 100 Go à un stockage cloud illimité",
-    "es": "De 100 GB a almacenamiento en la nube ilimitado",
-    "de": "100 GB bis unbegrenzter Cloud-Speicher",
-    "zh-Hans": "100 GB 至无限云存储",
+    "en": "100 GB to unlimited rpm cloud storage",
+    "fr": "De 100 Go à un stockage cloud rpm illimité",
+    "es": "De 100 GB a almacenamiento ilimitado en la nube de rpm",
+    "de": "100 GB bis unbegrenzter rpm-Cloud-Speicher",
+    "zh-Hans": "100 GB 至无限 rpm 云存储",
     "comment": "Desktop setup, last step: the storage benefit on the supporter card, next to the lowest amount (Supporter_PriceFrom)."
   },
   "Supporter_PerkRecognition": {
@@ -13965,11 +13965,11 @@
     "comment": "Cloud settings: the warning shown while the account is almost full."
   },
   "Cloud_SyncAllPaused": {
-    "en": "Your cloud storage filled up, so rpm switched to syncing only your selected music.",
-    "fr": "Votre espace cloud est plein, alors rpm ne synchronise plus que la musique sélectionnée.",
-    "es": "Tu almacenamiento en la nube se llenó, así que rpm pasó a sincronizar solo la música seleccionada.",
-    "de": "Dein Cloud-Speicher ist voll, deshalb synchronisiert rpm jetzt nur noch deine ausgewählte Musik.",
-    "zh-Hans": "你的云端空间满了，所以 rpm 改为只同步你选中的音乐。",
+    "en": "Your rpm cloud storage filled up, so rpm switched to syncing only your selected music.",
+    "fr": "Votre espace cloud rpm est plein, alors rpm ne synchronise plus que la musique sélectionnée.",
+    "es": "Tu almacenamiento en la nube de rpm se llenó, así que rpm pasó a sincronizar solo la música seleccionada.",
+    "de": "Dein rpm-Cloud-Speicher ist voll, deshalb synchronisiert rpm jetzt nur noch deine ausgewählte Musik.",
+    "zh-Hans": "你的 rpm 云端空间满了，所以 rpm 改为只同步你选中的音乐。",
     "comment": "Cloud settings: shown while the sync mode is the one the full store dropped it to."
   },
   "Cloud_SupporterHeading": {
@@ -13981,35 +13981,35 @@
     "comment": "Cloud settings: title of the card showing whether the account supports rpm."
   },
   "Cloud_SupporterFree": {
-    "en": "Free account with 25 GB of cloud storage.",
-    "fr": "Compte gratuit avec 25 Go de stockage cloud.",
-    "es": "Cuenta gratuita con 25 GB de almacenamiento en la nube.",
-    "de": "Kostenloses Konto mit 25 GB Cloud-Speicher.",
-    "zh-Hans": "免费账户，含 25 GB 云存储。",
+    "en": "Free account with 25 GB of rpm cloud storage.",
+    "fr": "Compte gratuit avec 25 Go de stockage cloud rpm.",
+    "es": "Cuenta gratuita con 25 GB de almacenamiento en la nube de rpm.",
+    "de": "Kostenloses Konto mit 25 GB rpm-Cloud-Speicher.",
+    "zh-Hans": "免费账户，含 25 GB rpm 云存储。",
     "comment": "Cloud settings: the standing of an account that is not a supporter."
   },
   "Cloud_SupporterYes": {
-    "en": "You’re a supporter, so your cloud storage is unlimited. Thank you!",
-    "fr": "Vous êtes un soutien de rpm, votre espace cloud est donc illimité. Merci !",
-    "es": "Eres colaborador, así que tu almacenamiento en la nube es ilimitado. ¡Gracias!",
-    "de": "Du bist Unterstützer, dein Cloud-Speicher ist also unbegrenzt. Danke!",
-    "zh-Hans": "你是支持者，云端空间不限量。谢谢你！",
+    "en": "You’re a supporter, so your rpm cloud storage is unlimited. Thank you!",
+    "fr": "Vous êtes un soutien de rpm, votre espace cloud rpm est donc illimité. Merci !",
+    "es": "Eres colaborador, así que tu almacenamiento en la nube de rpm es ilimitado. ¡Gracias!",
+    "de": "Du bist Unterstützer, dein rpm-Cloud-Speicher ist also unbegrenzt. Danke!",
+    "zh-Hans": "你是支持者，rpm 云端空间不限量。谢谢你！",
     "comment": "Cloud settings: the standing of a supporter."
   },
   "Cloud_SupporterYesUntil": {
-    "en": "You’re a supporter until {0}, so your cloud storage is unlimited. Thank you!",
-    "fr": "Vous êtes un soutien de rpm jusqu’au {0}, votre espace cloud est donc illimité. Merci !",
-    "es": "Eres colaborador hasta el {0}, así que tu almacenamiento en la nube es ilimitado. ¡Gracias!",
-    "de": "Du bist bis {0} Unterstützer, dein Cloud-Speicher ist also unbegrenzt. Danke!",
-    "zh-Hans": "你的支持者身份有效至 {0}，云端空间不限量。谢谢你！",
+    "en": "You’re a supporter until {0}, so your rpm cloud storage is unlimited. Thank you!",
+    "fr": "Vous êtes un soutien de rpm jusqu’au {0}, votre espace cloud rpm est donc illimité. Merci !",
+    "es": "Eres colaborador hasta el {0}, así que tu almacenamiento en la nube de rpm es ilimitado. ¡Gracias!",
+    "de": "Du bist bis {0} Unterstützer, dein rpm-Cloud-Speicher ist also unbegrenzt. Danke!",
+    "zh-Hans": "你的支持者身份有效至 {0}，rpm 云端空间不限量。谢谢你！",
     "comment": "Cloud settings: a supporter whose support has an end date."
   },
   "Cloud_SupporterTester": {
-    "en": "You’re a closed beta tester, so you get the supporter features and 100 GB of cloud storage. Thanks for helping out!",
-    "fr": "Vous faites partie de la bêta fermée : vous profitez des fonctions réservées aux soutiens et de 100 Go de stockage cloud. Merci pour votre aide !",
-    "es": "Eres tester de la beta cerrada, así que tienes las funciones de colaborador y 100 GB de almacenamiento en la nube. ¡Gracias por echar una mano!",
-    "de": "Du bist Tester der geschlossenen Beta und bekommst die Unterstützer-Funktionen und 100 GB Cloud-Speicher. Danke fürs Mithelfen!",
-    "zh-Hans": "你是封闭测试成员，可以使用支持者功能和 100 GB 云端空间。谢谢你的帮忙！",
+    "en": "You’re a closed beta tester, so you get the supporter features and 100 GB of rpm cloud storage. Thanks for helping out!",
+    "fr": "Vous faites partie de la bêta fermée : vous profitez des fonctions réservées aux soutiens et de 100 Go de stockage cloud rpm. Merci pour votre aide !",
+    "es": "Eres tester de la beta cerrada, así que tienes las funciones de colaborador y 100 GB de almacenamiento en la nube de rpm. ¡Gracias por echar una mano!",
+    "de": "Du bist Tester der geschlossenen Beta und bekommst die Unterstützer-Funktionen und 100 GB rpm-Cloud-Speicher. Danke fürs Mithelfen!",
+    "zh-Hans": "你是封闭测试成员，可以使用支持者功能和 100 GB rpm 云端空间。谢谢你的帮忙！",
     "comment": "Cloud settings: the standing of an account marked as a closed beta tester."
   },
   "Cloud_SupporterUnknown": {
@@ -15597,11 +15597,11 @@
     "comment": "Title of the window shown when a DJ set is asked for and no track can be analysed: this computer cannot run the model and the cloud cannot be reached."
   },
   "Dj_UnavailableBody": {
-    "en": "The DJ model is not available right now, so these tracks cannot be mixed. This computer cannot run the model and the cloud could not be reached. The tracks are still in the queue and play normally.",
-    "fr": "Le modèle DJ n'est pas disponible pour le moment, ces pistes ne peuvent donc pas être mixées. Cet ordinateur ne peut pas exécuter le modèle et le cloud est injoignable. Les pistes restent dans la file d'attente et se lisent normalement.",
-    "es": "El modelo de DJ no está disponible en este momento, así que estas pistas no se pueden mezclar. Este ordenador no puede ejecutar el modelo y no se pudo conectar con la nube. Las pistas siguen en la cola y se reproducen con normalidad.",
-    "de": "Das DJ-Modell ist derzeit nicht verfügbar, daher können diese Titel nicht gemischt werden. Dieser Computer kann das Modell nicht ausführen und die Cloud war nicht erreichbar. Die Titel bleiben in der Warteschlange und werden normal abgespielt.",
-    "zh-Hans": "DJ 模型当前不可用，因此无法混音这些曲目。这台电脑无法运行该模型，也无法连接到云端。曲目仍在队列中，可正常播放。",
+    "en": "The DJ model is not available right now, so these tracks cannot be mixed. This computer cannot run the model and rpm cloud could not be reached. The tracks are still in the queue and play normally.",
+    "fr": "Le modèle DJ n'est pas disponible pour le moment, ces pistes ne peuvent donc pas être mixées. Cet ordinateur ne peut pas exécuter le modèle et le cloud rpm est injoignable. Les pistes restent dans la file d'attente et se lisent normalement.",
+    "es": "El modelo de DJ no está disponible en este momento, así que estas pistas no se pueden mezclar. Este ordenador no puede ejecutar el modelo y no se pudo conectar con la nube de rpm. Las pistas siguen en la cola y se reproducen con normalidad.",
+    "de": "Das DJ-Modell ist derzeit nicht verfügbar, daher können diese Titel nicht gemischt werden. Dieser Computer kann das Modell nicht ausführen und die rpm-Cloud war nicht erreichbar. Die Titel bleiben in der Warteschlange und werden normal abgespielt.",
+    "zh-Hans": "DJ 模型当前不可用，因此无法混音这些曲目。这台电脑无法运行该模型，也无法连接到 rpm 云端。曲目仍在队列中，可正常播放。",
     "comment": "Body of the window shown when a DJ set is asked for and no track can be analysed: no model on this machine and no cloud."
   },
   "Common_Ok": {
@@ -16005,19 +16005,19 @@
     "comment": "Sharing chip and library settings: the other computer runs a newer version than this one. {0} is its name."
   },
   "Share_PlaybackLost": {
-    "en": "Cannot play from this collection. There is no connection to the network or the cloud.",
-    "fr": "Lecture impossible depuis cette collection. Aucune connexion au réseau ou au cloud.",
-    "es": "No se puede reproducir desde esta colección. No hay conexión con la red ni con la nube.",
-    "de": "Wiedergabe aus dieser Sammlung nicht möglich. Keine Verbindung zum Netzwerk oder zur Cloud.",
-    "zh-Hans": "无法从此音乐收藏播放。无法连接到网络或云端。",
+    "en": "Cannot play from this collection. There is no connection to the network or to rpm cloud.",
+    "fr": "Lecture impossible depuis cette collection. Aucune connexion au réseau ou au cloud rpm.",
+    "es": "No se puede reproducir desde esta colección. No hay conexión con la red ni con la nube de rpm.",
+    "de": "Wiedergabe aus dieser Sammlung nicht möglich. Keine Verbindung zum Netzwerk oder zur rpm-Cloud.",
+    "zh-Hans": "无法从此音乐收藏播放。无法连接到网络或 rpm 云端。",
     "comment": "Library band, red: playback stopped because neither the computer sharing the track nor the cloud could be reached."
   },
   "Share_PeerAway": {
-    "en": "{0} is not on the same network. Only albums and playlists in the cloud are available.",
-    "fr": "{0} n'est pas sur le même réseau. Seuls les albums et les playlists dans le cloud sont disponibles.",
-    "es": "{0} no está en la misma red. Solo están disponibles los álbumes y las listas de reproducción en la nube.",
-    "de": "{0} ist nicht im selben Netzwerk. Nur Alben und Playlists in der Cloud sind verfügbar.",
-    "zh-Hans": "{0} 不在同一网络中。仅云端专辑和播放列表可用。",
+    "en": "{0} is not on the same network. Only albums and playlists in rpm cloud are available.",
+    "fr": "{0} n'est pas sur le même réseau. Seuls les albums et les playlists dans le cloud rpm sont disponibles.",
+    "es": "{0} no está en la misma red. Solo están disponibles los álbumes y las listas de reproducción en la nube de rpm.",
+    "de": "{0} ist nicht im selben Netzwerk. Nur Alben und Playlists in der rpm-Cloud sind verfügbar.",
+    "zh-Hans": "{0} 不在同一网络中。仅 rpm 云端专辑和播放列表可用。",
     "comment": "Library band: the computer whose shared library is on screen is not on this network."
   },
   "Net_Offline": {
@@ -17853,11 +17853,11 @@
     "comment": "Phone: name of a shared library whose owner has no profile name."
   },
   "Rpm_Share_CloudOnly": {
-    "en": "Cloud tracks only",
-    "fr": "Titres dans le cloud uniquement",
-    "es": "Solo pistas en la nube",
-    "de": "Nur Titel in der Cloud",
-    "zh-Hans": "仅云端曲目",
+    "en": "Tracks in rpm cloud only",
+    "fr": "Titres dans le cloud rpm uniquement",
+    "es": "Solo pistas en la nube de rpm",
+    "de": "Nur Titel in der rpm-Cloud",
+    "zh-Hans": "仅 rpm 云端曲目",
     "comment": "Phone: what a shared library holds on a phone, shown under its name in the picker."
   },
   "Rpm_Share_SharedBy": {
@@ -17885,11 +17885,11 @@
     "comment": "Phone profile: label on the shared library that the library tab is showing."
   },
   "Rpm_Share_EmptyShelf": {
-    "en": "This library has no tracks in the cloud yet.",
-    "fr": "Cette bibliothèque n'a encore aucun titre dans le cloud.",
-    "es": "Esta biblioteca todavía no tiene pistas en la nube.",
-    "de": "Diese Bibliothek hat noch keine Titel in der Cloud.",
-    "zh-Hans": "此音乐库云端暂无曲目。",
+    "en": "This library has no tracks in rpm cloud yet.",
+    "fr": "Cette bibliothèque n'a encore aucun titre dans le cloud rpm.",
+    "es": "Esta biblioteca todavía no tiene pistas en la nube de rpm.",
+    "de": "Diese Bibliothek hat noch keine Titel in der rpm-Cloud.",
+    "zh-Hans": "此音乐库 rpm 云端暂无曲目。",
     "comment": "Phone: empty state of the library tab while a shared library is open. Only the owner's cloud tracks reach a phone."
   },
   "Rpm_Share_NotServed": {
@@ -17949,11 +17949,11 @@
     "comment": "Empty state of the iPhone speaker sheet: covers both the network and the permission."
   },
   "Rpm_Playlists_EmptyHere": {
-    "en": "No playlists here yet. Pick one for the cloud in rpm on your computer.",
-    "fr": "Aucune liste de lecture ici. Choisissez-en une pour le cloud dans rpm sur votre ordinateur.",
-    "es": "Aún no hay listas aquí. Elige una para la nube en rpm en tu ordenador.",
-    "de": "Hier gibt es noch keine Playlists. Wähle eine in rpm auf deinem Computer für die Cloud aus.",
-    "zh-Hans": "这里还没有播放列表。在电脑的 rpm 中选一个同步到云端。",
+    "en": "No playlists here yet. Add one to rpm cloud from rpm on your computer.",
+    "fr": "Aucune liste de lecture ici. Choisissez-en une pour le cloud rpm dans rpm sur votre ordinateur.",
+    "es": "Aún no hay listas aquí. Elige una para la nube de rpm en rpm en tu ordenador.",
+    "de": "Hier gibt es noch keine Playlists. Wähle eine in rpm auf deinem Computer für die rpm-Cloud aus.",
+    "zh-Hans": "这里还没有播放列表。在电脑的 rpm 中选一个同步到 rpm 云端。",
     "comment": "Empty state of the iPhone Playlists tab."
   },
   "Rpm_Playlists_CreateFailed": {
@@ -17997,11 +17997,11 @@
     "comment": "iPhone: title of the confirmation before a playlist is deleted. {0} is the playlist's name."
   },
   "Rpm_PlaylistDelete_Body": {
-    "en": "The playlist is removed from the cloud. The songs stay in your collection, and a computer that has this playlist keeps its copy.",
-    "fr": "La playlist est retirée du cloud. Les morceaux restent dans votre collection, et un ordinateur qui a cette playlist garde sa copie.",
-    "es": "La lista se quita de la nube. Las canciones siguen en tu colección, y un ordenador que tenga esta lista conserva su copia.",
-    "de": "Die Playlist wird aus der Cloud entfernt. Die Titel bleiben in deiner Sammlung, und ein Computer, der diese Playlist hat, behält seine Kopie.",
-    "zh-Hans": "播放列表将从云端移除。歌曲仍保留在你的收藏中，已有此播放列表的电脑会保留它的副本。",
+    "en": "The playlist is removed from rpm cloud. The songs stay in your collection, and a computer that has this playlist keeps its copy.",
+    "fr": "La playlist est retirée du cloud rpm. Les morceaux restent dans votre collection, et un ordinateur qui a cette playlist garde sa copie.",
+    "es": "La lista se quita de la nube de rpm. Las canciones siguen en tu colección, y un ordenador que tenga esta lista conserva su copia.",
+    "de": "Die Playlist wird aus der rpm-Cloud entfernt. Die Titel bleiben in deiner Sammlung, und ein Computer, der diese Playlist hat, behält seine Kopie.",
+    "zh-Hans": "播放列表将从 rpm 云端移除。歌曲仍保留在你的收藏中，已有此播放列表的电脑会保留它的副本。",
     "comment": "iPhone: text of the confirmation before a playlist is deleted."
   },
   "Rpm_Playlists_RenameFailed": {
@@ -19949,11 +19949,11 @@
     "comment": "About screen: what LibVLCSharp is used for."
   },
   "Credits_Ffmpeg_Use": {
-    "en": "Decodes every file you play, and encodes what is sent to the cloud.",
-    "fr": "Décode chaque fichier que vous écoutez et encode ce qui est envoyé vers le cloud.",
-    "es": "Descodifica cada archivo que reproduces y codifica lo que se envía a la nube.",
-    "de": "Dekodiert jede Datei, die du abspielst, und kodiert, was in die Cloud geht.",
-    "zh-Hans": "解码你播放的每一个文件，并编码上传到云端的内容。",
+    "en": "Decodes every file you play, and encodes what is sent to rpm cloud.",
+    "fr": "Décode chaque fichier que vous écoutez et encode ce qui est envoyé vers le cloud rpm.",
+    "es": "Descodifica cada archivo que reproduces y codifica lo que se envía a la nube de rpm.",
+    "de": "Dekodiert jede Datei, die du abspielst, und kodiert, was in die rpm-Cloud geht.",
+    "zh-Hans": "解码你播放的每一个文件，并编码上传到 rpm 云端的内容。",
     "comment": "About screen: what FFmpeg is used for."
   },
   "Credits_Lame_Use": {
@@ -20877,27 +20877,27 @@
     "comment": "Setup wizard step 2, under the Music collection heading, above the destination grid."
   },
   "QueueDup_InCloud": {
-    "en": "In your cloud, with no file on this computer. Importing it puts the file here.",
-    "fr": "Dans votre cloud, sans fichier sur cet ordinateur. L'importer place le fichier ici.",
-    "es": "En tu nube, sin archivo en este ordenador. Al importarlo, el archivo queda aquí.",
-    "de": "In deiner Cloud, ohne Datei auf diesem Computer. Beim Import landet die Datei hier.",
-    "zh-Hans": "已在你的云端，但此电脑上没有文件。导入后文件就会在本机。",
+    "en": "In your rpm cloud, with no file on this computer. Importing it puts the file here.",
+    "fr": "Dans votre cloud rpm, sans fichier sur cet ordinateur. L'importer place le fichier ici.",
+    "es": "En tu nube de rpm, sin archivo en este ordenador. Al importarlo, el archivo queda aquí.",
+    "de": "In deiner rpm-Cloud, ohne Datei auf diesem Computer. Beim Import landet die Datei hier.",
+    "zh-Hans": "已在你的 rpm 云端，但此电脑上没有文件。导入后文件就会在本机。",
     "comment": "Tooltip on the cloud mark in the import queue."
   },
   "Queue_StatusInCloud": {
-    "en": "{0} already in your cloud",
-    "fr": "{0} déjà dans votre cloud",
-    "es": "{0} ya en tu nube",
-    "de": "{0} bereits in deiner Cloud",
-    "zh-Hans": "{0} 首已在你的云端",
+    "en": "{0} already in your rpm cloud",
+    "fr": "{0} déjà dans votre cloud rpm",
+    "es": "{0} ya en tu nube de rpm",
+    "de": "{0} bereits in deiner rpm-Cloud",
+    "zh-Hans": "{0} 首已在你的 rpm 云端",
     "comment": "Setup wizard step 2 and the import pane: files the collection lists as cloud records."
   },
   "Queue_StatusInCloudOne": {
-    "en": "1 already in your cloud",
-    "fr": "1 déjà dans votre cloud",
-    "es": "1 ya en tu nube",
-    "de": "1 bereits in deiner Cloud",
-    "zh-Hans": "1 首已在你的云端",
+    "en": "1 already in your rpm cloud",
+    "fr": "1 déjà dans votre cloud rpm",
+    "es": "1 ya en tu nube de rpm",
+    "de": "1 bereits in deiner rpm-Cloud",
+    "zh-Hans": "1 首已在你的 rpm 云端",
     "comment": "Setup wizard step 2 and the import pane: files the collection lists as cloud records."
   },
   "Wizard_GoImport": {
@@ -21109,11 +21109,11 @@
     "comment": "Settings button that puts every coachmark back."
   },
   "Coach_SignIn": {
-    "en": "Take your music with you! Sign in to rpm to use the cloud, so your collection is on your phone and streams wherever you are.",
-    "fr": "Emportez votre musique partout ! Connectez-vous à rpm pour utiliser le cloud : votre collection sur votre téléphone, et en streaming où que vous soyez.",
-    "es": "¡Llévate tu música contigo! Inicia sesión en rpm para usar la nube: tu colección en tu teléfono y en streaming estés donde estés.",
-    "de": "Nimm deine Musik mit! Melde dich bei rpm an, um die Cloud zu nutzen: deine Sammlung auf deinem Handy, gestreamt, wo immer du bist.",
-    "zh-Hans": "把音乐随身带走！登录 rpm 即可使用云端：收藏就在你的手机上，随时随地都能播放。",
+    "en": "Take your music with you! Sign in to rpm to use rpm cloud, so your collection is on your phone and streams wherever you are.",
+    "fr": "Emportez votre musique partout ! Connectez-vous à rpm pour utiliser le cloud rpm : votre collection sur votre téléphone, et en streaming où que vous soyez.",
+    "es": "¡Llévate tu música contigo! Inicia sesión en rpm para usar la nube de rpm: tu colección en tu teléfono y en streaming estés donde estés.",
+    "de": "Nimm deine Musik mit! Melde dich bei rpm an, um die rpm-Cloud zu nutzen: deine Sammlung auf deinem Handy, gestreamt, wo immer du bist.",
+    "zh-Hans": "把音乐随身带走！登录 rpm 即可使用 rpm 云端：收藏就在你的手机上，随时随地都能播放。",
     "comment": "First-run hint pointing at the menu, shown only while signed out."
   },
   "Settings_Hints": {
@@ -21229,11 +21229,11 @@
     "comment": "Destructive button that removes downloaded albums from the iPhone."
   },
   "Rpm_Download_RemoveQuestion": {
-    "en": "Remove this album from your iPhone? It stays in your cloud library.",
-    "fr": "Supprimer cet album de votre iPhone ? Il reste dans votre bibliothèque cloud.",
-    "es": "¿Eliminar este álbum de tu iPhone? Seguirá en tu biblioteca en la nube.",
-    "de": "Dieses Album vom iPhone entfernen? Es bleibt in deiner Cloud-Bibliothek.",
-    "zh-Hans": "要从 iPhone 移除这张专辑吗？它仍会保留在你的云端音乐库中。",
+    "en": "Remove this album from your iPhone? It stays in your rpm cloud library.",
+    "fr": "Supprimer cet album de votre iPhone ? Il reste dans votre bibliothèque cloud rpm.",
+    "es": "¿Eliminar este álbum de tu iPhone? Seguirá en tu biblioteca en la nube de rpm.",
+    "de": "Dieses Album vom iPhone entfernen? Es bleibt in deiner rpm-Cloud-Bibliothek.",
+    "zh-Hans": "要从 iPhone 移除这张专辑吗？它仍会保留在你的 rpm 云端音乐库中。",
     "comment": "Title of the dialog that removes one downloaded album from the iPhone."
   },
   "Rpm_Download_StopPlaylistQuestion": {
@@ -21245,19 +21245,19 @@
     "comment": "iPhone: title of the dialog that stops a playlist download."
   },
   "Rpm_Download_RemovePlaylistQuestion": {
-    "en": "Remove this playlist from your iPhone? It stays in your cloud library.",
-    "fr": "Retirer cette playlist de votre iPhone ? Elle reste dans votre bibliothèque cloud.",
-    "es": "¿Quitar esta lista de reproducción de tu iPhone? Seguirá en tu biblioteca en la nube.",
-    "de": "Diese Playlist von deinem iPhone entfernen? Sie bleibt in deiner Cloud-Mediathek.",
-    "zh-Hans": "要从 iPhone 中移除此播放列表吗？它仍保留在你的云端资料库中。",
+    "en": "Remove this playlist from your iPhone? It stays in your rpm cloud library.",
+    "fr": "Retirer cette playlist de votre iPhone ? Elle reste dans votre bibliothèque cloud rpm.",
+    "es": "¿Quitar esta lista de reproducción de tu iPhone? Seguirá en tu biblioteca en la nube de rpm.",
+    "de": "Diese Playlist von deinem iPhone entfernen? Sie bleibt in deiner rpm-Cloud-Mediathek.",
+    "zh-Hans": "要从 iPhone 中移除此播放列表吗？它仍保留在你的 rpm 云端资料库中。",
     "comment": "iPhone: title of the dialog that removes one downloaded playlist from the phone. Songs that a downloaded album also holds stay on the phone."
   },
   "Rpm_Download_RemoveSongQuestion": {
-    "en": "Remove this song from your iPhone? It stays in your cloud library.",
-    "fr": "Supprimer ce morceau de votre iPhone ? Il reste dans votre bibliothèque cloud.",
-    "es": "¿Eliminar esta canción de tu iPhone? Seguirá en tu biblioteca en la nube.",
-    "de": "Diesen Song vom iPhone entfernen? Er bleibt in deiner Cloud-Bibliothek.",
-    "zh-Hans": "要从 iPhone 移除这首歌曲吗？它仍会保留在你的云端音乐库中。",
+    "en": "Remove this song from your iPhone? It stays in your rpm cloud library.",
+    "fr": "Supprimer ce morceau de votre iPhone ? Il reste dans votre bibliothèque cloud rpm.",
+    "es": "¿Eliminar esta canción de tu iPhone? Seguirá en tu biblioteca en la nube de rpm.",
+    "de": "Diesen Song vom iPhone entfernen? Er bleibt in deiner rpm-Cloud-Bibliothek.",
+    "zh-Hans": "要从 iPhone 移除这首歌曲吗？它仍会保留在你的 rpm 云端音乐库中。",
     "comment": "iPhone: title of the dialog on the downloads list that removes one song downloaded on its own."
   },
   "Rpm_Downloads_SummaryOnePlaylist": {
@@ -21301,43 +21301,43 @@
     "comment": "iPhone and Android phone downloads, when playlists or songs downloaded on their own are among them: how many downloads in all, then the space they use, e.g. '14 downloads (3.2 GB)'. {0} = count, {1} = size."
   },
   "Rpm_Downloads_RemoveMixedQuestion": {
-    "en": "Remove {0} downloads from your iPhone? They stay in your cloud library.",
-    "fr": "Retirer {0} téléchargements de votre iPhone ? Ils restent dans votre bibliothèque cloud.",
-    "es": "¿Quitar {0} descargas de tu iPhone? Seguirán en tu biblioteca en la nube.",
-    "de": "{0} Downloads von deinem iPhone entfernen? Sie bleiben in deiner Cloud-Mediathek.",
-    "zh-Hans": "要从 iPhone 中移除 {0} 项下载吗？它们仍保留在你的云端资料库中。",
+    "en": "Remove {0} downloads from your iPhone? They stay in your rpm cloud library.",
+    "fr": "Retirer {0} téléchargements de votre iPhone ? Ils restent dans votre bibliothèque cloud rpm.",
+    "es": "¿Quitar {0} descargas de tu iPhone? Seguirán en tu biblioteca en la nube de rpm.",
+    "de": "{0} Downloads von deinem iPhone entfernen? Sie bleiben in deiner rpm-Cloud-Mediathek.",
+    "zh-Hans": "要从 iPhone 中移除 {0} 项下载吗？它们仍保留在你的 rpm 云端资料库中。",
     "comment": "iPhone: title of the dialog that removes several downloads from the phone when playlists or songs downloaded on their own are among them. {0} = how many."
   },
   "Phone_Download_RemoveQuestion": {
-    "en": "Remove this album from your phone? It stays in your cloud library.",
-    "fr": "Supprimer cet album de votre téléphone ? Il reste dans votre bibliothèque cloud.",
-    "es": "¿Eliminar este álbum de tu teléfono? Seguirá en tu biblioteca en la nube.",
-    "de": "Dieses Album vom Handy entfernen? Es bleibt in deiner Cloud-Bibliothek.",
-    "zh-Hans": "要从手机移除这张专辑吗？它仍会保留在你的云端音乐库中。",
+    "en": "Remove this album from your phone? It stays in your rpm cloud library.",
+    "fr": "Supprimer cet album de votre téléphone ? Il reste dans votre bibliothèque cloud rpm.",
+    "es": "¿Eliminar este álbum de tu teléfono? Seguirá en tu biblioteca en la nube de rpm.",
+    "de": "Dieses Album vom Handy entfernen? Es bleibt in deiner rpm-Cloud-Bibliothek.",
+    "zh-Hans": "要从手机移除这张专辑吗？它仍会保留在你的 rpm 云端音乐库中。",
     "comment": "Android phone: title of the dialog that removes one downloaded album from the phone. Rpm_Download_RemoveQuestion says iPhone."
   },
   "Phone_Download_RemovePlaylistQuestion": {
-    "en": "Remove this playlist from your phone? It stays in your cloud library.",
-    "fr": "Retirer cette playlist de votre téléphone ? Elle reste dans votre bibliothèque cloud.",
-    "es": "¿Quitar esta lista de reproducción de tu teléfono? Seguirá en tu biblioteca en la nube.",
-    "de": "Diese Playlist vom Handy entfernen? Sie bleibt in deiner Cloud-Mediathek.",
-    "zh-Hans": "要从手机移除此播放列表吗？它仍保留在你的云端资料库中。",
+    "en": "Remove this playlist from your phone? It stays in your rpm cloud library.",
+    "fr": "Retirer cette playlist de votre téléphone ? Elle reste dans votre bibliothèque cloud rpm.",
+    "es": "¿Quitar esta lista de reproducción de tu teléfono? Seguirá en tu biblioteca en la nube de rpm.",
+    "de": "Diese Playlist vom Handy entfernen? Sie bleibt in deiner rpm-Cloud-Mediathek.",
+    "zh-Hans": "要从手机移除此播放列表吗？它仍保留在你的 rpm 云端资料库中。",
     "comment": "Android phone: title of the dialog that removes one downloaded playlist from the phone. Songs that a downloaded album also holds stay on the phone. Rpm_Download_RemovePlaylistQuestion says iPhone."
   },
   "Phone_Download_RemoveSongQuestion": {
-    "en": "Remove this song from your phone? It stays in your cloud library.",
-    "fr": "Supprimer ce morceau de votre téléphone ? Il reste dans votre bibliothèque cloud.",
-    "es": "¿Eliminar esta canción de tu teléfono? Seguirá en tu biblioteca en la nube.",
-    "de": "Diesen Song vom Handy entfernen? Er bleibt in deiner Cloud-Bibliothek.",
-    "zh-Hans": "要从手机移除这首歌曲吗？它仍会保留在你的云端音乐库中。",
+    "en": "Remove this song from your phone? It stays in your rpm cloud library.",
+    "fr": "Supprimer ce morceau de votre téléphone ? Il reste dans votre bibliothèque cloud rpm.",
+    "es": "¿Eliminar esta canción de tu teléfono? Seguirá en tu biblioteca en la nube de rpm.",
+    "de": "Diesen Song vom Handy entfernen? Er bleibt in deiner rpm-Cloud-Bibliothek.",
+    "zh-Hans": "要从手机移除这首歌曲吗？它仍会保留在你的 rpm 云端音乐库中。",
     "comment": "Android phone: title of the dialog on the downloads list that removes one song downloaded on its own. Rpm_Download_RemoveSongQuestion says iPhone."
   },
   "Phone_Downloads_RemoveMixedQuestion": {
-    "en": "Remove {0} downloads from your phone? They stay in your cloud library.",
-    "fr": "Retirer {0} téléchargements de votre téléphone ? Ils restent dans votre bibliothèque cloud.",
-    "es": "¿Quitar {0} descargas de tu teléfono? Seguirán en tu biblioteca en la nube.",
-    "de": "{0} Downloads vom Handy entfernen? Sie bleiben in deiner Cloud-Mediathek.",
-    "zh-Hans": "要从手机移除 {0} 项下载吗？它们仍保留在你的云端资料库中。",
+    "en": "Remove {0} downloads from your phone? They stay in your rpm cloud library.",
+    "fr": "Retirer {0} téléchargements de votre téléphone ? Ils restent dans votre bibliothèque cloud rpm.",
+    "es": "¿Quitar {0} descargas de tu teléfono? Seguirán en tu biblioteca en la nube de rpm.",
+    "de": "{0} Downloads vom Handy entfernen? Sie bleiben in deiner rpm-Cloud-Mediathek.",
+    "zh-Hans": "要从手机移除 {0} 项下载吗？它们仍保留在你的 rpm 云端资料库中。",
     "comment": "Android phone: title of the dialog that removes several downloads from the phone when playlists or songs downloaded on their own are among them. {0} = how many. Rpm_Downloads_RemoveMixedQuestion says iPhone."
   },
   "Rpm_Downloads_Title": {
@@ -21429,19 +21429,19 @@
     "comment": "Button on the iPhone downloads list that removes the selected albums. {0} is how many are selected."
   },
   "Rpm_Downloads_RemoveQuestion": {
-    "en": "Remove {0} albums from your iPhone? They stay in your cloud library.",
-    "fr": "Supprimer {0} albums de votre iPhone ? Ils restent dans votre bibliothèque cloud.",
-    "es": "¿Eliminar {0} álbumes de tu iPhone? Seguirán en tu biblioteca en la nube.",
-    "de": "{0} Alben vom iPhone entfernen? Sie bleiben in deiner Cloud-Bibliothek.",
-    "zh-Hans": "要从 iPhone 移除 {0} 张专辑吗？它们仍会保留在你的云端音乐库中。",
+    "en": "Remove {0} albums from your iPhone? They stay in your rpm cloud library.",
+    "fr": "Supprimer {0} albums de votre iPhone ? Ils restent dans votre bibliothèque cloud rpm.",
+    "es": "¿Eliminar {0} álbumes de tu iPhone? Seguirán en tu biblioteca en la nube de rpm.",
+    "de": "{0} Alben vom iPhone entfernen? Sie bleiben in deiner rpm-Cloud-Bibliothek.",
+    "zh-Hans": "要从 iPhone 移除 {0} 张专辑吗？它们仍会保留在你的 rpm 云端音乐库中。",
     "comment": "Title of the dialog that removes several downloaded albums from the iPhone."
   },
   "Phone_Downloads_RemoveQuestion": {
-    "en": "Remove {0} albums from your phone? They stay in your cloud library.",
-    "fr": "Supprimer {0} albums de votre téléphone ? Ils restent dans votre bibliothèque cloud.",
-    "es": "¿Eliminar {0} álbumes de tu teléfono? Seguirán en tu biblioteca en la nube.",
-    "de": "{0} Alben vom Handy entfernen? Sie bleiben in deiner Cloud-Bibliothek.",
-    "zh-Hans": "要从手机移除 {0} 张专辑吗？它们仍会保留在你的云端音乐库中。",
+    "en": "Remove {0} albums from your phone? They stay in your rpm cloud library.",
+    "fr": "Supprimer {0} albums de votre téléphone ? Ils restent dans votre bibliothèque cloud rpm.",
+    "es": "¿Eliminar {0} álbumes de tu teléfono? Seguirán en tu biblioteca en la nube de rpm.",
+    "de": "{0} Alben vom Handy entfernen? Sie bleiben in deiner rpm-Cloud-Bibliothek.",
+    "zh-Hans": "要从手机移除 {0} 张专辑吗？它们仍会保留在你的 rpm 云端音乐库中。",
     "comment": "Android phone: title of the dialog that removes several downloaded albums from the phone. {0} is how many. Rpm_Downloads_RemoveQuestion says iPhone."
   },
   "Rpm_Downloads_Empty": {
@@ -21581,27 +21581,27 @@
     "comment": "Cloud settings status line. {0} is the reason, one of the Fault_ sentences."
   },
   "Cloud_TracksNotRemoved": {
-    "en": "{0} of {1} tracks could not be removed from the cloud. {2}",
-    "fr": "{0} morceaux sur {1} n'ont pas pu être retirés du cloud. {2}",
-    "es": "No se pudieron quitar de la nube {0} de {1} pistas. {2}",
-    "de": "{0} von {1} Titeln konnten nicht aus der Cloud entfernt werden. {2}",
-    "zh-Hans": "{1} 首中有 {0} 首无法从云端移除。{2}",
+    "en": "{0} of {1} tracks could not be removed from rpm cloud. {2}",
+    "fr": "{0} morceaux sur {1} n'ont pas pu être retirés du cloud rpm. {2}",
+    "es": "No se pudieron quitar de la nube de rpm {0} de {1} pistas. {2}",
+    "de": "{0} von {1} Titeln konnten nicht aus der rpm-Cloud entfernt werden. {2}",
+    "zh-Hans": "{1} 首中有 {0} 首无法从 rpm 云端移除。{2}",
     "comment": "Cloud settings status line after removing an album, playlist or folder from the cloud. {2} is the reason, one of the Fault_ sentences."
   },
   "Cloud_PlaylistNotRemoved": {
-    "en": "The playlist could not be removed from the cloud. {0}",
-    "fr": "La playlist n'a pas pu être retirée du cloud. {0}",
-    "es": "No se pudo quitar la lista de reproducción de la nube. {0}",
-    "de": "Die Playlist konnte nicht aus der Cloud entfernt werden. {0}",
-    "zh-Hans": "无法从云端移除该播放列表。{0}",
+    "en": "The playlist could not be removed from rpm cloud. {0}",
+    "fr": "La playlist n'a pas pu être retirée du cloud rpm. {0}",
+    "es": "No se pudo quitar la lista de reproducción de la nube de rpm. {0}",
+    "de": "Die Playlist konnte nicht aus der rpm-Cloud entfernt werden. {0}",
+    "zh-Hans": "无法从 rpm 云端移除该播放列表。{0}",
     "comment": "Cloud settings status line. {0} is the reason, one of the Fault_ sentences."
   },
   "Cloud_PlaylistNotStored": {
-    "en": "The playlist \"{0}\" could not be saved to the cloud. {1}",
-    "fr": "La playlist « {0} » n'a pas pu être enregistrée dans le cloud. {1}",
-    "es": "No se pudo guardar la lista de reproducción «{0}» en la nube. {1}",
-    "de": "Die Playlist „{0}“ konnte nicht in der Cloud gespeichert werden. {1}",
-    "zh-Hans": "无法将播放列表“{0}”保存到云端。{1}",
+    "en": "The playlist \"{0}\" could not be saved to rpm cloud. {1}",
+    "fr": "La playlist « {0} » n'a pas pu être enregistrée dans le cloud rpm. {1}",
+    "es": "No se pudo guardar la lista de reproducción «{0}» en la nube de rpm. {1}",
+    "de": "Die Playlist „{0}“ konnte nicht in der rpm-Cloud gespeichert werden. {1}",
+    "zh-Hans": "无法将播放列表“{0}”保存到 rpm 云端。{1}",
     "comment": "Cloud settings status line. {0} is the playlist name, {1} the reason (one of the Fault_ sentences)."
   },
   "Cast_Disconnected": {
@@ -21821,11 +21821,11 @@
     "comment": "Library settings, sharing section. {0} is the other computer's name. Its shelf here stops updating."
   },
   "Sharing_CloudFailed": {
-    "en": "The cloud copies could not be shared. {0}",
-    "fr": "Les copies dans le cloud n'ont pas pu être partagées. {0}",
-    "es": "No se pudieron compartir las copias de la nube. {0}",
-    "de": "Die Cloud-Kopien konnten nicht geteilt werden. {0}",
-    "zh-Hans": "无法共享云端副本。{0}",
+    "en": "The copies in rpm cloud could not be shared. {0}",
+    "fr": "Les copies dans le cloud rpm n'ont pas pu être partagées. {0}",
+    "es": "No se pudieron compartir las copias de la nube de rpm. {0}",
+    "de": "Die rpm-Cloud-Kopien konnten nicht geteilt werden. {0}",
+    "zh-Hans": "无法共享 rpm 云端副本。{0}",
     "comment": "Library settings, sharing section. {0} is the reason, one of the Fault_ sentences."
   },
   "Cast_ThisComputer": {
@@ -23053,11 +23053,11 @@
     "comment": "iPhone: a change to a playlist was refused because it is another account's."
   },
   "Rpm_PlaylistWrite_Gone": {
-    "en": "That playlist is no longer in the cloud.",
-    "fr": "Cette liste de lecture n'est plus dans le cloud.",
-    "es": "Esa lista ya no está en la nube.",
-    "de": "Diese Playlist ist nicht mehr in der Cloud.",
-    "zh-Hans": "该播放列表已不在云端。",
+    "en": "That playlist is no longer in rpm cloud.",
+    "fr": "Cette liste de lecture n'est plus dans le cloud rpm.",
+    "es": "Esa lista ya no está en la nube de rpm.",
+    "de": "Diese Playlist ist nicht mehr in der rpm-Cloud.",
+    "zh-Hans": "该播放列表已不在 rpm 云端。",
     "comment": "iPhone: a change to a playlist failed because the playlist was deleted elsewhere."
   },
   "Rpm_PlaylistWrite_Generated": {
@@ -23077,11 +23077,11 @@
     "comment": "iPhone: a playlist change was refused twice in a row because another device kept changing it."
   },
   "Rpm_PlaylistWrite_Unseen": {
-    "en": "Some of this playlist isn't in the cloud yet, so its order can't be saved.",
-    "fr": "Une partie de cette liste de lecture n'est pas encore dans le cloud, son ordre ne peut donc pas être enregistré.",
-    "es": "Parte de esta lista todavía no está en la nube, así que no se puede guardar su orden.",
-    "de": "Ein Teil dieser Playlist ist noch nicht in der Cloud, deshalb kann die Reihenfolge nicht gespeichert werden.",
-    "zh-Hans": "此播放列表的部分曲目尚未上传到云端，因此无法保存其顺序。",
+    "en": "Some of this playlist isn't in rpm cloud yet, so its order can't be saved.",
+    "fr": "Une partie de cette liste de lecture n'est pas encore dans le cloud rpm, son ordre ne peut donc pas être enregistré.",
+    "es": "Parte de esta lista todavía no está en la nube de rpm, así que no se puede guardar su orden.",
+    "de": "Ein Teil dieser Playlist ist noch nicht in der rpm-Cloud, deshalb kann die Reihenfolge nicht gespeichert werden.",
+    "zh-Hans": "此播放列表的部分曲目尚未上传到 rpm 云端，因此无法保存其顺序。",
     "comment": "iPhone: reordering a playlist was refused because some of its tracks are not uploaded yet."
   },
   "Rpm_Error_SessionExpired": {
@@ -23093,11 +23093,11 @@
     "comment": "iPhone: any request refused because the sign-in is no longer valid."
   },
   "Rpm_Error_StorageFull": {
-    "en": "Your cloud storage is full.",
-    "fr": "Votre stockage cloud est plein.",
-    "es": "Tu almacenamiento en la nube está lleno.",
-    "de": "Dein Cloud-Speicher ist voll.",
-    "zh-Hans": "你的云存储空间已满。",
+    "en": "Your rpm cloud storage is full.",
+    "fr": "Votre stockage cloud rpm est plein.",
+    "es": "Tu almacenamiento en la nube de rpm está lleno.",
+    "de": "Dein rpm-Cloud-Speicher ist voll.",
+    "zh-Hans": "你的 rpm 云存储空间已满。",
     "comment": "iPhone: a request refused because the account's cloud storage is full."
   },
   "Rpm_Error_ShareUnavailable": {
@@ -24077,11 +24077,11 @@
     "comment": "The beta welcome, second point: reporting back."
   },
   "Beta_WelcomeGet": {
-    "en": "As a thank you, you get rpm for iPhone with 100 GB in the cloud, and all the supporter perks. rpm for Android TV is almost ready, and you'll get it first!",
-    "fr": "Pour vous remercier, vous recevez rpm pour iPhone avec 100 Go dans le cloud, et tous les avantages des supporters. rpm pour Android TV est presque prêt, et vous l'aurez en premier !",
-    "es": "Como agradecimiento, recibes rpm para iPhone con 100 GB en la nube y todas las ventajas de supporter. rpm para Android TV está casi listo, ¡y lo tendrás antes que nadie!",
-    "de": "Als Dankeschön bekommst du rpm für das iPhone mit 100 GB in der Cloud und alle Supporter-Vorteile. rpm für Android TV ist fast fertig, und du bekommst es zuerst!",
-    "zh-Hans": "作为感谢，你将获得带 100 GB 云空间的 iPhone 版 rpm，以及所有支持者福利。Android TV 版 rpm 即将完成，你会第一个拿到！",
+    "en": "As a thank you, you get rpm for iPhone with 100 GB in rpm cloud, and all the supporter perks. rpm for Android TV is almost ready, and you'll get it first!",
+    "fr": "Pour vous remercier, vous recevez rpm pour iPhone avec 100 Go dans le cloud rpm, et tous les avantages des supporters. rpm pour Android TV est presque prêt, et vous l'aurez en premier !",
+    "es": "Como agradecimiento, recibes rpm para iPhone con 100 GB en la nube de rpm y todas las ventajas de supporter. rpm para Android TV está casi listo, ¡y lo tendrás antes que nadie!",
+    "de": "Als Dankeschön bekommst du rpm für das iPhone mit 100 GB in der rpm-Cloud und alle Supporter-Vorteile. rpm für Android TV ist fast fertig, und du bekommst es zuerst!",
+    "zh-Hans": "作为感谢，你将获得带 100 GB rpm 云空间的 iPhone 版 rpm，以及所有支持者福利。Android TV 版 rpm 即将完成，你会第一个拿到！",
     "comment": "The beta welcome, third point: what testers get."
   },
   "Coach_ImportSources": {
@@ -24125,11 +24125,11 @@
     "comment": "Setup wizard step 2 heading."
   },
   "Wizard_AccountBody": {
-    "en": "Take your music with you! With an rpm account, your collection is on your phone and streams wherever you are. The cloud only works for people with an account, but everything else works without one, so you can always do this later.",
-    "fr": "Emportez votre musique partout ! Avec un compte rpm, votre collection est sur votre téléphone et en streaming où que vous soyez. Le cloud ne fonctionne qu'avec un compte, mais tout le reste fonctionne sans, alors vous pouvez toujours le faire plus tard.",
-    "es": "¡Llévate tu música contigo! Con una cuenta de rpm, tu colección está en tu teléfono y en streaming estés donde estés. La nube solo funciona con una cuenta, pero todo lo demás funciona sin ella, así que siempre puedes hacerlo más tarde.",
-    "de": "Nimm deine Musik mit! Mit einem rpm-Konto ist deine Sammlung auf deinem Handy und wird gestreamt, wo immer du bist. Die Cloud funktioniert nur mit einem Konto, alles andere aber auch ohne, also kannst du das jederzeit später machen.",
-    "zh-Hans": "把音乐随身带走！有了 rpm 账户，你的收藏就在手机上，随时随地都能播放。云端功能仅限有账户的用户使用，其他一切无需账户也能用，所以你随时可以稍后再登录。",
+    "en": "Take your music with you! With an rpm account, your collection is on your phone and streams wherever you are. rpm cloud only works for people with an account, but everything else works without one, so you can always do this later.",
+    "fr": "Emportez votre musique partout ! Avec un compte rpm, votre collection est sur votre téléphone et en streaming où que vous soyez. Le cloud rpm ne fonctionne qu'avec un compte, mais tout le reste fonctionne sans, alors vous pouvez toujours le faire plus tard.",
+    "es": "¡Llévate tu música contigo! Con una cuenta de rpm, tu colección está en tu teléfono y en streaming estés donde estés. La nube de rpm solo funciona con una cuenta, pero todo lo demás funciona sin ella, así que siempre puedes hacerlo más tarde.",
+    "de": "Nimm deine Musik mit! Mit einem rpm-Konto ist deine Sammlung auf deinem Handy und wird gestreamt, wo immer du bist. Die rpm-Cloud funktioniert nur mit einem Konto, alles andere aber auch ohne, also kannst du das jederzeit später machen.",
+    "zh-Hans": "把音乐随身带走！有了 rpm 账户，你的收藏就在手机上，随时随地都能播放。rpm 云端功能仅限有账户的用户使用，其他一切无需账户也能用，所以你随时可以稍后再登录。",
     "comment": "Setup wizard step 2, line under the heading: the cloud needs an account, nothing else does."
   },
   "Wizard_AccountSignedIn": {
@@ -24405,11 +24405,11 @@
     "comment": "Web app library pane, when the account has no tracks yet."
   },
   "Web_ImportCannotStore": {
-    "en": "This file type can't be stored in the cloud.",
-    "fr": "Ce type de fichier ne peut pas être stocké dans le cloud.",
-    "es": "Este tipo de archivo no se puede guardar en la nube.",
-    "de": "Dieser Dateityp kann nicht in der Cloud gespeichert werden.",
-    "zh-Hans": "此文件类型无法存储到云端。",
+    "en": "This file type can't be stored in rpm cloud.",
+    "fr": "Ce type de fichier ne peut pas être stocké dans le cloud rpm.",
+    "es": "Este tipo de archivo no se puede guardar en la nube de rpm.",
+    "de": "Dieser Dateityp kann nicht in der rpm-Cloud gespeichert werden.",
+    "zh-Hans": "此文件类型无法存储到 rpm 云端。",
     "comment": "Web app import queue, on a file in a format the store cannot hold."
   },
   "Web_ImportStagePreparing": {
@@ -24602,11 +24602,11 @@
     "zh-Hans": "macOS 12 至 14 的 Intel Mac"
   },
   "Web_DeleteAsk": {
-    "en": "Delete {0} from your cloud library? This cannot be undone.",
-    "fr": "Supprimer {0} de votre bibliothèque cloud ? Cette action est irréversible.",
-    "es": "¿Eliminar {0} de tu biblioteca en la nube? No se puede deshacer.",
-    "de": "{0} aus deiner Cloud-Bibliothek löschen? Das lässt sich nicht rückgängig machen.",
-    "zh-Hans": "要从云端音乐库删除“{0}”吗？此操作无法撤销。"
+    "en": "Delete {0} from your rpm cloud library? This cannot be undone.",
+    "fr": "Supprimer {0} de votre bibliothèque cloud rpm ? Cette action est irréversible.",
+    "es": "¿Eliminar {0} de tu biblioteca en la nube de rpm? No se puede deshacer.",
+    "de": "{0} aus deiner rpm-Cloud-Bibliothek löschen? Das lässt sich nicht rückgängig machen.",
+    "zh-Hans": "要从 rpm 云端音乐库删除“{0}”吗？此操作无法撤销。"
   },
   "Web_ImportAlbumFileTip": {
     "en": "This looks like a whole album in one file. The desktop app can split it into tracks.",
@@ -24657,11 +24657,11 @@
     "comment": "Web app, track metadata from a release: shown while the filled-in tags are saved."
   },
   "Web_ArtHint": {
-    "en": "The picture is saved as the album cover in your cloud, and added to the file when the track is downloaded.",
-    "fr": "L'image est enregistrée comme pochette de l'album dans votre cloud, et ajoutée au fichier quand le morceau est téléchargé.",
-    "es": "La imagen se guarda como portada del álbum en tu nube y se añade al archivo cuando se descarga la pista.",
-    "de": "Das Bild wird als Albumcover in deiner Cloud gespeichert und beim Herunterladen des Titels in die Datei eingefügt.",
-    "zh-Hans": "图片会作为专辑封面保存在你的云端，并在下载曲目时加入文件。",
+    "en": "The picture is saved as the album cover in your rpm cloud, and added to the file when the track is downloaded.",
+    "fr": "L'image est enregistrée comme pochette de l'album dans votre cloud rpm, et ajoutée au fichier quand le morceau est téléchargé.",
+    "es": "La imagen se guarda como portada del álbum en tu nube de rpm y se añade al archivo cuando se descarga la pista.",
+    "de": "Das Bild wird als Albumcover in deiner rpm-Cloud gespeichert und beim Herunterladen des Titels in die Datei eingefügt.",
+    "zh-Hans": "图片会作为专辑封面保存在你的 rpm 云端，并在下载曲目时加入文件。",
     "comment": "Web app, track details, Artwork tab: where a picture chosen here is saved."
   },
   "Web_PlaylistFolderHint": {
@@ -25254,11 +25254,11 @@
     "comment": "Import from another app: line under 'This computer'."
   },
   "Migration_ToCloud": {
-    "en": "Cloud only",
-    "fr": "Cloud uniquement",
-    "es": "Solo en la nube",
-    "de": "Nur Cloud",
-    "zh-Hans": "仅云端",
+    "en": "rpm cloud only",
+    "fr": "Cloud rpm uniquement",
+    "es": "Solo en la nube de rpm",
+    "de": "Nur rpm-Cloud",
+    "zh-Hans": "仅 rpm 云端",
     "comment": "Import from another app: destination choice."
   },
   "Migration_ToCloudHint": {
@@ -25286,27 +25286,27 @@
     "comment": "Import from another app: shown instead of the Start button when the disk is too small. {0} and {1} are sizes."
   },
   "Migration_SpaceCloud": {
-    "en": "Needs about {0}. {1} free in your cloud storage.",
-    "fr": "Nécessite environ {0}. {1} libres dans votre stockage cloud.",
-    "es": "Necesita unos {0}. {1} libres en tu almacenamiento en la nube.",
-    "de": "Benötigt etwa {0}. {1} frei in Ihrem Cloud-Speicher.",
-    "zh-Hans": "约需 {0}。你的云存储可用 {1}。",
+    "en": "Needs about {0}. {1} free in your rpm cloud storage.",
+    "fr": "Nécessite environ {0}. {1} libres dans votre stockage cloud rpm.",
+    "es": "Necesita unos {0}. {1} libres en tu almacenamiento en la nube de rpm.",
+    "de": "Benötigt etwa {0}. {1} frei in Ihrem rpm-Cloud-Speicher.",
+    "zh-Hans": "约需 {0}。你的 rpm 云存储可用 {1}。",
     "comment": "Import from another app: space line for a cloud import. {0} and {1} are sizes."
   },
   "Migration_SpaceCloudShort": {
-    "en": "Needs about {0}, and your cloud storage has {1} free. Albums are imported until the space is used.",
-    "fr": "Nécessite environ {0}, et votre stockage cloud a {1} libres. Les albums sont importés jusqu'à ce que l'espace soit utilisé.",
-    "es": "Necesita unos {0} y tu almacenamiento en la nube tiene {1} libres. Los álbumes se importan hasta que se use el espacio.",
-    "de": "Benötigt etwa {0}, Ihr Cloud-Speicher hat {1} frei. Alben werden importiert, bis der Platz verbraucht ist.",
-    "zh-Hans": "约需 {0}，你的云存储可用 {1}。专辑会一直导入到空间用完为止。",
+    "en": "Needs about {0}, and your rpm cloud storage has {1} free. Albums are imported until the space is used.",
+    "fr": "Nécessite environ {0}, et votre stockage cloud rpm a {1} libres. Les albums sont importés jusqu'à ce que l'espace soit utilisé.",
+    "es": "Necesita unos {0} y tu almacenamiento en la nube de rpm tiene {1} libres. Los álbumes se importan hasta que se use el espacio.",
+    "de": "Benötigt etwa {0}, Ihr rpm-Cloud-Speicher hat {1} frei. Alben werden importiert, bis der Platz verbraucht ist.",
+    "zh-Hans": "约需 {0}，你的 rpm 云存储可用 {1}。专辑会一直导入到空间用完为止。",
     "comment": "Import from another app: space line when the cloud storage is too small. {0} and {1} are sizes."
   },
   "Migration_CloudSignInNeeded": {
-    "en": "Sign in to your rpm account to import to the cloud.",
-    "fr": "Connectez-vous à votre compte rpm pour importer dans le cloud.",
-    "es": "Inicia sesión en tu cuenta de rpm para importar a la nube.",
-    "de": "Melden Sie sich bei Ihrem rpm-Konto an, um in die Cloud zu importieren.",
-    "zh-Hans": "登录你的 rpm 帐户才能导入到云端。",
+    "en": "Sign in to your rpm account to import to rpm cloud.",
+    "fr": "Connectez-vous à votre compte rpm pour importer dans le cloud rpm.",
+    "es": "Inicia sesión en tu cuenta de rpm para importar a la nube de rpm.",
+    "de": "Melden Sie sich bei Ihrem rpm-Konto an, um in die rpm-Cloud zu importieren.",
+    "zh-Hans": "登录你的 rpm 帐户才能导入到 rpm 云端。",
     "comment": "Import from another app: shown under 'Cloud only' when not signed in."
   },
   "Migration_Start": {
@@ -25422,19 +25422,19 @@
     "comment": "Import from another app: why the import stopped."
   },
   "Migration_StoppedCloudFull": {
-    "en": "Stopped: your cloud storage is full.",
-    "fr": "Arrêté : votre stockage cloud est plein.",
-    "es": "Detenido: tu almacenamiento en la nube está lleno.",
-    "de": "Angehalten: Ihr Cloud-Speicher ist voll.",
-    "zh-Hans": "已停止：你的云存储已满。",
+    "en": "Stopped: your rpm cloud storage is full.",
+    "fr": "Arrêté : votre stockage cloud rpm est plein.",
+    "es": "Detenido: tu almacenamiento en la nube de rpm está lleno.",
+    "de": "Angehalten: Ihr rpm-Cloud-Speicher ist voll.",
+    "zh-Hans": "已停止：你的 rpm 云存储已满。",
     "comment": "Import from another app: why the import stopped."
   },
   "Migration_StoppedCloudOff": {
-    "en": "Stopped: you are signed out, or cloud storage is turned off.",
-    "fr": "Arrêté : vous êtes déconnecté, ou le stockage cloud est désactivé.",
-    "es": "Detenido: has cerrado sesión o el almacenamiento en la nube está desactivado.",
-    "de": "Angehalten: Sie sind abgemeldet, oder der Cloud-Speicher ist ausgeschaltet.",
-    "zh-Hans": "已停止：你已退出登录，或云存储已关闭。",
+    "en": "Stopped: you are signed out, or rpm cloud storage is turned off.",
+    "fr": "Arrêté : vous êtes déconnecté, ou le stockage cloud rpm est désactivé.",
+    "es": "Detenido: has cerrado sesión o el almacenamiento en la nube de rpm está desactivado.",
+    "de": "Angehalten: Sie sind abgemeldet, oder der rpm-Cloud-Speicher ist ausgeschaltet.",
+    "zh-Hans": "已停止：你已退出登录，或 rpm 云存储已关闭。",
     "comment": "Import from another app: why a cloud-only import stopped."
   },
   "Migration_StoppedError": {
