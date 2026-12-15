@@ -11541,6 +11541,22 @@
     "de": "1 Titel, {1} Minuten",
     "zh-Hans": "1 首歌曲，{1} 分钟"
   },
+  "Library_SongsAndMinuteOne": {
+    "en": "{0} songs, 1 minute",
+    "fr": "{0} titres, 1 minute",
+    "es": "{0} canciones, 1 minuto",
+    "de": "{0} Titel, 1 Minute",
+    "zh-Hans": "{0} 首歌曲，1 分钟",
+    "comment": "Album list, under a record's cover: the song count and a running time of one minute."
+  },
+  "Library_SongAndMinuteOne": {
+    "en": "1 song, 1 minute",
+    "fr": "1 titre, 1 minute",
+    "es": "1 canción, 1 minuto",
+    "de": "1 Titel, 1 Minute",
+    "zh-Hans": "1 首歌曲，1 分钟",
+    "comment": "Album list, under a record's cover: one song with a running time of one minute."
+  },
   "Library_Title": {
     "en": "Music collection",
     "fr": "Collection musicale",
@@ -24220,54 +24236,6 @@
     "de": "Weiter",
     "zh-Hans": "继续",
     "comment": "Setup wizard, first launch: the button under the welcome that goes on to step 1."
-  },
-  "Beta_WelcomeTitle": {
-    "en": "Thank you for joining the closed beta!",
-    "fr": "Merci de rejoindre la bêta fermée !",
-    "es": "¡Gracias por unirte a la beta cerrada!",
-    "de": "Danke, dass du bei der geschlossenen Beta dabei bist!",
-    "zh-Hans": "感谢你加入封闭测试！",
-    "comment": "The note shown once to an account marked as a closed beta tester: its heading."
-  },
-  "Beta_WelcomeIntro": {
-    "en": "We're so excited to have you on board! You're one of the very first people to use rpm, and that makes you part of building it.",
-    "fr": "Nous sommes ravis de vous compter parmi nous ! Vous faites partie des toutes premières personnes à utiliser rpm, et donc de celles qui le construisent.",
-    "es": "¡Nos alegra muchísimo tenerte a bordo! Eres de las primeras personas en usar rpm, y eso te hace parte de su creación.",
-    "de": "Wir freuen uns riesig, dass du dabei bist! Du gehörst zu den allerersten, die rpm benutzen, und damit baust du es mit uns.",
-    "zh-Hans": "很高兴你的加入！你是最早使用 rpm 的人之一，也因此成为打造它的一员。",
-    "comment": "The beta welcome: the first paragraph, under the heading."
-  },
-  "Beta_WelcomeWhatHeading": {
-    "en": "What the closed beta is about",
-    "fr": "Ce qu'est la bêta fermée",
-    "es": "De qué trata la beta cerrada",
-    "de": "Worum es in der geschlossenen Beta geht",
-    "zh-Hans": "封闭测试是什么",
-    "comment": "The beta welcome: the small heading over its three points."
-  },
-  "Beta_WelcomeUse": {
-    "en": "Bring your own collection into rpm, and make it your music player. Rip your CDs, record your vinyl or import your files. It's all up to you!",
-    "fr": "Amenez votre propre collection dans rpm, et faites-en votre lecteur de musique. Rippez vos CD, enregistrez vos vinyles ou importez vos fichiers. C'est vous qui choisissez !",
-    "es": "Trae tu propia colección a rpm y conviértelo en tu reproductor de música. Ripea tus CD, graba tus vinilos o importa tus archivos. ¡Tú decides!",
-    "de": "Bring deine eigene Sammlung in rpm und mach es zu deinem Musikplayer. Rippe deine CDs, nimm deine Platten auf oder importiere deine Dateien. Ganz wie du willst!",
-    "zh-Hans": "把你自己的收藏带进 rpm，让它成为你的音乐播放器。翻录 CD、录制黑胶或导入文件，全由你决定！",
-    "comment": "The beta welcome, first point: what testers are asked to do."
-  },
-  "Beta_WelcomeTell": {
-    "en": "Something broken, missing, or working really well? Let us know! You talk directly with the people who build rpm, and your feedback decides what we work on next.",
-    "fr": "Quelque chose ne marche pas, manque, ou marche vraiment bien ? Dites-le-nous ! Vous parlez directement avec l'équipe de rpm, et vos retours décident de nos prochains chantiers.",
-    "es": "¿Algo falla, falta o funciona de maravilla? ¡Cuéntanoslo! Hablas directamente con quienes crean rpm, y tus comentarios deciden en qué trabajamos después.",
-    "de": "Etwas ist kaputt, fehlt oder funktioniert richtig gut? Sag es uns! Du sprichst direkt mit den Leuten, die rpm bauen, und dein Feedback entscheidet, woran wir als Nächstes arbeiten.",
-    "zh-Hans": "有东西坏了、缺了，或者特别好用？告诉我们！你会直接和打造 rpm 的人交流，你的反馈决定我们接下来做什么。",
-    "comment": "The beta welcome, second point: reporting back."
-  },
-  "Beta_WelcomeGet": {
-    "en": "As a thank you, you get rpm for iPhone with 100 GB in rpm cloud, and all the supporter perks. rpm for Android TV is almost ready, and you'll get it first!",
-    "fr": "Pour vous remercier, vous recevez rpm pour iPhone avec 100 Go dans le cloud rpm, et tous les avantages des supporters. rpm pour Android TV est presque prêt, et vous l'aurez en premier !",
-    "es": "Como agradecimiento, recibes rpm para iPhone con 100 GB en la nube de rpm y todas las ventajas de supporter. rpm para Android TV está casi listo, ¡y lo tendrás antes que nadie!",
-    "de": "Als Dankeschön bekommst du rpm für das iPhone mit 100 GB in der rpm-Cloud und alle Supporter-Vorteile. rpm für Android TV ist fast fertig, und du bekommst es zuerst!",
-    "zh-Hans": "作为感谢，你将获得带 100 GB rpm 云空间的 iPhone 版 rpm，以及所有支持者福利。Android TV 版 rpm 即将完成，你会第一个拿到！",
-    "comment": "The beta welcome, third point: what testers get."
   },
   "Coach_ImportSources": {
     "en": "You can select if you want to import from a folder, your CD, a vinyl record or DVD. From there, find the release by searching the Catalog ID, barcode or title and artist. Easy, right? For now, let's close this section.",
