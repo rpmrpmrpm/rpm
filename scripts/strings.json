@@ -25238,6 +25238,14 @@
     "zh-Hans": "从这里无法连接到任何 Plex 服务器。",
     "comment": "Import from another app: error when the Plex account has no server that answers."
   },
+  "Migration_SignInFirst": {
+    "en": "Please sign in to your {0} account below to start the import.",
+    "fr": "Connectez-vous à votre compte {0} ci-dessous pour démarrer l'importation.",
+    "es": "Inicia sesión en tu cuenta de {0} aquí abajo para empezar la importación.",
+    "de": "Melde dich unten bei deinem {0}-Konto an, um den Import zu starten.",
+    "zh-Hans": "请在下方登录你的 {0} 账户以开始导入。",
+    "comment": "Import from another app: text above the sign-in button of Plex and iBroadcast, where the button is the only thing on the page. {0} is the name of the app."
+  },
   "Migration_SignInFailed": {
     "en": "The server did not accept the user name or password.",
     "fr": "Le serveur n'a pas accepté le nom d'utilisateur ou le mot de passe.",
