@@ -4185,6 +4185,94 @@
     "zh-Hans": "删除所选",
     "comment": "Label of the Delete submenu in the library table when more than one row is selected."
   },
+  "Delete_RemoveKept": {
+    "en": "Remove from collection",
+    "fr": "Retirer de la collection",
+    "es": "Quitar de la colección",
+    "de": "Aus der Sammlung entfernen",
+    "zh-Hans": "从收藏中移除",
+    "comment": "Delete submenu entry, dialog title and confirm button, shown only for files kept in their current location (outside the library folder): remove the tracks from the collection and leave the files where they are."
+  },
+  "TrackDelete_RemoveKept": {
+    "en": "Remove \"{0}\" from your collection? The file stays where it is on this computer.",
+    "fr": "Retirer « {0} » de votre collection ? Le fichier reste à son emplacement sur cet ordinateur.",
+    "es": "¿Quitar «{0}» de tu colección? El archivo se queda donde está en este equipo.",
+    "de": "„{0}“ aus deiner Sammlung entfernen? Die Datei bleibt an ihrem Ort auf diesem Computer.",
+    "zh-Hans": "从你的收藏中移除“{0}”？文件会保留在此电脑上的原位置。",
+    "comment": "Confirmation for \"Remove from collection\" on one track kept in its current location, with no copy in rpm cloud. {0} is the track title."
+  },
+  "TrackDelete_RemoveKeptCloud": {
+    "en": "Remove \"{0}\" from your collection? The file stays where it is on this computer, and the copy in rpm cloud is deleted from every device signed in to this account.",
+    "fr": "Retirer « {0} » de votre collection ? Le fichier reste à son emplacement sur cet ordinateur, et la copie dans le cloud rpm est supprimée de tous les appareils connectés à ce compte.",
+    "es": "¿Quitar «{0}» de tu colección? El archivo se queda donde está en este equipo y la copia en la nube de rpm se elimina de todos los dispositivos con esta cuenta.",
+    "de": "„{0}“ aus deiner Sammlung entfernen? Die Datei bleibt an ihrem Ort auf diesem Computer, und die rpm-Cloud-Kopie wird auf allen mit diesem Konto angemeldeten Geräten gelöscht.",
+    "zh-Hans": "从你的收藏中移除“{0}”？文件会保留在此电脑上的原位置，rpm 云端副本会从登录此账户的所有设备中删除。",
+    "comment": "Confirmation for \"Remove from collection\" on one track kept in its current location that is also in rpm cloud. {0} is the track title."
+  },
+  "AlbumDelete_RemoveKept": {
+    "en": "Remove \"{0}\" from your collection? The files stay where they are on this computer.",
+    "fr": "Retirer « {0} » de votre collection ? Les fichiers restent à leur emplacement sur cet ordinateur.",
+    "es": "¿Quitar «{0}» de tu colección? Los archivos se quedan donde están en este equipo.",
+    "de": "„{0}“ aus deiner Sammlung entfernen? Die Dateien bleiben an ihrem Ort auf diesem Computer.",
+    "zh-Hans": "从你的收藏中移除“{0}”？文件会保留在此电脑上的原位置。",
+    "comment": "Confirmation for \"Remove from collection\" on an album whose files are kept in their current location, with no copy in rpm cloud. {0} is the album name."
+  },
+  "AlbumDelete_RemoveKeptCloud": {
+    "en": "Remove \"{0}\" from your collection? The files stay where they are on this computer, and the copy in rpm cloud is deleted from every device signed in to this account.",
+    "fr": "Retirer « {0} » de votre collection ? Les fichiers restent à leur emplacement sur cet ordinateur, et la copie dans le cloud rpm est supprimée de tous les appareils connectés à ce compte.",
+    "es": "¿Quitar «{0}» de tu colección? Los archivos se quedan donde están en este equipo y la copia en la nube de rpm se elimina de todos los dispositivos con esta cuenta.",
+    "de": "„{0}“ aus deiner Sammlung entfernen? Die Dateien bleiben an ihrem Ort auf diesem Computer, und die rpm-Cloud-Kopie wird auf allen mit diesem Konto angemeldeten Geräten gelöscht.",
+    "zh-Hans": "从你的收藏中移除“{0}”？文件会保留在此电脑上的原位置，rpm 云端副本会从登录此账户的所有设备中删除。",
+    "comment": "Confirmation for \"Remove from collection\" on an album whose files are kept in their current location and that is also in rpm cloud. {0} is the album name."
+  },
+  "TrackDelete_ManyRemoveKept": {
+    "en": "Remove {0} tracks from your collection? The files stay where they are on this computer.",
+    "fr": "Retirer {0} morceaux de votre collection ? Les fichiers restent à leur emplacement sur cet ordinateur.",
+    "es": "¿Quitar {0} pistas de tu colección? Los archivos se quedan donde están en este equipo.",
+    "de": "{0} Titel aus deiner Sammlung entfernen? Die Dateien bleiben an ihrem Ort auf diesem Computer.",
+    "zh-Hans": "从你的收藏中移除 {0} 首曲目？文件会保留在此电脑上的原位置。",
+    "comment": "Confirmation for \"Remove from collection\" on several tracks kept in their current location, none of them in rpm cloud. {0} is the number of tracks."
+  },
+  "TrackDelete_ManyRemoveKeptCloud": {
+    "en": "Remove {0} tracks from your collection? The files stay where they are on this computer, and their copies in rpm cloud are deleted from every device signed in to this account.",
+    "fr": "Retirer {0} morceaux de votre collection ? Les fichiers restent à leur emplacement sur cet ordinateur, et leurs copies dans le cloud rpm sont supprimées de tous les appareils connectés à ce compte.",
+    "es": "¿Quitar {0} pistas de tu colección? Los archivos se quedan donde están en este equipo y sus copias en la nube de rpm se eliminan de todos los dispositivos con esta cuenta.",
+    "de": "{0} Titel aus deiner Sammlung entfernen? Die Dateien bleiben an ihrem Ort auf diesem Computer, und ihre rpm-Cloud-Kopien werden auf allen mit diesem Konto angemeldeten Geräten gelöscht.",
+    "zh-Hans": "从你的收藏中移除 {0} 首曲目？文件会保留在此电脑上的原位置，其 rpm 云端副本会从登录此账户的所有设备中删除。",
+    "comment": "Confirmation for \"Remove from collection\" on several tracks kept in their current location, some of them in rpm cloud. {0} is the number of tracks."
+  },
+  "Settings_KeptOffline": {
+    "en": "{0} tracks kept in their current location are not shown, because their drive is not connected. They show again when the drive is connected.",
+    "fr": "{0} morceaux gardés à leur emplacement actuel ne sont pas affichés, car leur disque n’est pas connecté. Ils réapparaissent quand le disque est connecté.",
+    "es": "{0} pistas que se mantienen en su ubicación actual no se muestran porque su unidad no está conectada. Vuelven a mostrarse cuando se conecta la unidad.",
+    "de": "{0} Titel, die an ihrem aktuellen Ort bleiben, werden nicht angezeigt, weil ihr Laufwerk nicht verbunden ist. Sie werden wieder angezeigt, sobald das Laufwerk verbunden ist.",
+    "zh-Hans": "{0} 首保留在当前位置的曲目未显示，因为它们所在的磁盘未连接。磁盘连接后会重新显示。",
+    "comment": "Library settings, import card: shown when some tracks kept in their current location (outside the library folder) are hidden because their drive is not connected. {0} is the number of tracks, 2 or more. A \"Remove from collection\" button follows."
+  },
+  "Settings_KeptOfflineOne": {
+    "en": "1 track kept in its current location is not shown, because its drive is not connected. It shows again when the drive is connected.",
+    "fr": "1 morceau gardé à son emplacement actuel n’est pas affiché, car son disque n’est pas connecté. Il réapparaît quand le disque est connecté.",
+    "es": "1 pista que se mantiene en su ubicación actual no se muestra porque su unidad no está conectada. Vuelve a mostrarse cuando se conecta la unidad.",
+    "de": "1 Titel, der an seinem aktuellen Ort bleibt, wird nicht angezeigt, weil sein Laufwerk nicht verbunden ist. Er wird wieder angezeigt, sobald das Laufwerk verbunden ist.",
+    "zh-Hans": "1 首保留在当前位置的曲目未显示，因为它所在的磁盘未连接。磁盘连接后会重新显示。",
+    "comment": "The same line as Settings_KeptOffline, for exactly one track."
+  },
+  "Settings_KeptOfflineRemove": {
+    "en": "Remove {0} tracks that rpm can’t reach from your collection? The files are not changed.",
+    "fr": "Retirer de votre collection {0} morceaux auxquels rpm ne peut pas accéder ? Les fichiers ne sont pas modifiés.",
+    "es": "¿Quitar de tu colección {0} pistas a las que rpm no puede acceder? Los archivos no se modifican.",
+    "de": "{0} Titel, die rpm nicht erreicht, aus deiner Sammlung entfernen? Die Dateien werden nicht verändert.",
+    "zh-Hans": "要从你的收藏中移除 rpm 无法访问的 {0} 首曲目吗？文件不会被更改。",
+    "comment": "Confirmation after \"Remove from collection\" under Settings_KeptOffline. {0} is the number of tracks, 2 or more."
+  },
+  "Settings_KeptOfflineRemoveOne": {
+    "en": "Remove 1 track that rpm can’t reach from your collection? The file is not changed.",
+    "fr": "Retirer de votre collection 1 morceau auquel rpm ne peut pas accéder ? Le fichier n’est pas modifié.",
+    "es": "¿Quitar de tu colección 1 pista a la que rpm no puede acceder? El archivo no se modifica.",
+    "de": "1 Titel, den rpm nicht erreicht, aus deiner Sammlung entfernen? Die Datei wird nicht verändert.",
+    "zh-Hans": "要从你的收藏中移除 rpm 无法访问的 1 首曲目吗？文件不会被更改。",
+    "comment": "The same confirmation as Settings_KeptOfflineRemove, for exactly one track."
+  },
   "Delete_Local": {
     "en": "Delete local files",
     "fr": "Supprimer les fichiers locaux",
@@ -9921,11 +10009,12 @@
     "zh-Hans": "应用数据"
   },
   "Profile_DataFolderDetail": {
-    "en": "Your settings, the artwork cache and your sign-in live here. Your music doesn’t: that stays in your music folder.",
-    "fr": "Vos réglages, le cache des pochettes et votre connexion se trouvent ici. Pas votre musique : elle reste dans votre dossier de musique.",
-    "es": "Aquí viven tus ajustes, la caché de carátulas y tu inicio de sesión. Tu música no: esa se queda en tu carpeta de música.",
-    "de": "Hier liegen deine Einstellungen, der Artwork-Cache und deine Anmeldung. Deine Musik nicht: Die bleibt in deinem Musikordner.",
-    "zh-Hans": "你的设置、封面缓存和登录信息都在这里。音乐不在这里，它们留在你的音乐文件夹里。"
+    "en": "Your settings, the artwork cache and your sign-in live here. Your music is not stored here.",
+    "fr": "Vos réglages, le cache des pochettes et votre connexion se trouvent ici. Votre musique n'y est pas stockée.",
+    "es": "Aquí viven tus ajustes, la caché de carátulas y tu inicio de sesión. Tu música no se guarda aquí.",
+    "de": "Hier liegen deine Einstellungen, der Artwork-Cache und deine Anmeldung. Deine Musik wird hier nicht gespeichert.",
+    "zh-Hans": "你的设置、封面缓存和登录信息都在这里。你的音乐不存放在这里。",
+    "comment": "Settings > Profile > App data: line under the heading, above the folder path. The music can be in the music folder or kept in its own location, so the line does not say where it is."
   },
   "Profile_ShowFolder": {
     "en": "Show folder",
@@ -12709,6 +12798,14 @@
     "zh-Hans": "正在将所选文件复制到你的收藏",
     "comment": "Import pane: caption under the animation while a copy-import is running."
   },
+  "Queue_ImportingKeep": {
+    "en": "Adding selected files to your collection",
+    "fr": "Ajout des fichiers sélectionnés à votre collection",
+    "es": "Añadiendo los archivos seleccionados a tu colección",
+    "de": "Ausgewählte Dateien werden zu deiner Sammlung hinzugefügt",
+    "zh-Hans": "正在将所选文件添加到你的收藏",
+    "comment": "Import pane: caption under the animation while an import that keeps the files in their current location is running."
+  },
   "Settings_ImportAction": {
     "en": "Importing files",
     "fr": "Import des fichiers",
@@ -12718,19 +12815,19 @@
     "comment": "Settings > Collection: title of the card choosing move vs copy on import."
   },
   "Settings_ImportActionHint": {
-    "en": "What happens to your original files when the import queue is added to your collection.",
-    "fr": "Ce qui arrive à vos fichiers d’origine quand la file d’importation est ajoutée à votre collection.",
-    "es": "Qué pasa con tus archivos originales cuando la cola de importación se añade a tu colección.",
-    "de": "Was mit deinen Originaldateien passiert, wenn die Import-Warteschlange zu deiner Sammlung hinzukommt.",
-    "zh-Hans": "导入队列加入收藏时，你的原始文件会怎样处理。",
+    "en": "What happens to your original files when the import queue is added to your collection. A change applies only to music added after it.",
+    "fr": "Ce qui arrive à vos fichiers d’origine quand la file d’importation est ajoutée à votre collection. Un changement ne s’applique qu’à la musique ajoutée ensuite.",
+    "es": "Qué pasa con tus archivos originales cuando la cola de importación se añade a tu colección. Un cambio solo se aplica a la música que se añada después.",
+    "de": "Was mit deinen Originaldateien passiert, wenn die Import-Warteschlange zu deiner Sammlung hinzukommt. Eine Änderung gilt nur für Musik, die danach hinzukommt.",
+    "zh-Hans": "导入队列加入收藏时，你的原始文件会怎样处理。更改只对之后添加的音乐生效。",
     "comment": "Settings > Collection: hint under the import-action picker."
   },
   "Settings_ImportActionMove": {
-    "en": "Move them into the collection",
-    "fr": "Les déplacer dans la collection",
-    "es": "Moverlos a la colección",
-    "de": "In die Sammlung verschieben",
-    "zh-Hans": "移动到收藏中",
+    "en": "Move them into the collection folder",
+    "fr": "Les déplacer dans le dossier de la collection",
+    "es": "Moverlos a la carpeta de la colección",
+    "de": "In den Ordner der Sammlung verschieben",
+    "zh-Hans": "移动到收藏文件夹中",
     "comment": "Settings > Collection: import-action option, the default."
   },
   "Settings_ImportActionCopy": {
@@ -12740,6 +12837,30 @@
     "de": "Kopieren und die Originale an Ort und Stelle lassen",
     "zh-Hans": "复制一份，原始文件保持不动",
     "comment": "Settings > Collection: import-action option for read-only sources."
+  },
+  "Settings_ImportActionKeep": {
+    "en": "Keep them in their current location",
+    "fr": "Les garder à leur emplacement actuel",
+    "es": "Mantenerlos en su ubicación actual",
+    "de": "An ihrem aktuellen Ort lassen",
+    "zh-Hans": "保留在当前位置",
+    "comment": "Settings > Collection: import-action option. The files are added to the collection where they are and are never moved."
+  },
+  "Settings_ImportActionKeepTags": {
+    "en": "Write tags into these files",
+    "fr": "Écrire les tags dans ces fichiers",
+    "es": "Escribir las etiquetas en estos archivos",
+    "de": "Tags in diese Dateien schreiben",
+    "zh-Hans": "将标签写入这些文件",
+    "comment": "Settings > Collection: checkbox under 'Keep them in their current location'. On by default."
+  },
+  "Settings_ImportActionKeepTagsHint": {
+    "en": "When this is off, rpm writes nothing into these files. Your edits are kept in rpm.",
+    "fr": "Quand cette option est désactivée, rpm n'écrit rien dans ces fichiers. Vos modifications sont gardées dans rpm.",
+    "es": "Si está desactivado, rpm no escribe nada en estos archivos. Tus cambios se guardan en rpm.",
+    "de": "Wenn das aus ist, schreibt rpm nichts in diese Dateien. Deine Änderungen bleiben in rpm gespeichert.",
+    "zh-Hans": "关闭后，rpm 不会向这些文件写入任何内容。你的编辑保存在 rpm 中。",
+    "comment": "Settings > Collection: hint under 'Write tags into these files'."
   },
   "Edit_ApplyToAlbum": {
     "en": "Apply to the whole album",
@@ -20485,19 +20606,19 @@
     "comment": "Setup wizard step 2: leave without importing anything."
   },
   "Wizard_FolderTitle": {
-    "en": "Where should your music live?",
-    "fr": "Où votre musique doit-elle être rangée ?",
-    "es": "¿Dónde debe vivir tu música?",
-    "de": "Wo soll deine Musik liegen?",
-    "zh-Hans": "你的音乐放在哪里？",
+    "en": "Where should your collection live?",
+    "fr": "Où votre collection doit-elle être rangée ?",
+    "es": "¿Dónde debe vivir tu colección?",
+    "de": "Wo soll deine Sammlung liegen?",
+    "zh-Hans": "你的收藏放在哪里？",
     "comment": "Setup wizard step 1 heading."
   },
   "Wizard_FolderBody": {
-    "en": "Pick an empty folder, and rpm takes care of the rest. Everything you import is named and organised in it, so your collection always stays tidy.",
-    "fr": "Choisissez un dossier vide, et rpm s'occupe du reste. Tout ce que vous importez y est nommé et organisé, pour que votre collection reste toujours en ordre.",
-    "es": "Elige una carpeta vacía y rpm se encarga del resto. Todo lo que importes se nombra y se ordena en ella, para que tu colección esté siempre en orden.",
-    "de": "Wähle einen leeren Ordner, und rpm kümmert sich um den Rest. Alles, was du importierst, wird darin benannt und geordnet, damit deine Sammlung immer aufgeräumt bleibt.",
-    "zh-Hans": "选择一个空文件夹，其余的交给 rpm。你导入的所有音乐都会在其中命名整理，让你的收藏始终井井有条。",
+    "en": "Pick an empty folder. This is where rpm keeps your music database and, if you want, where your music files are named and organised.",
+    "fr": "Choisissez un dossier vide. C’est là que rpm garde la base de données de votre musique et, si vous le souhaitez, là où vos fichiers musicaux sont nommés et organisés.",
+    "es": "Elige una carpeta vacía. Aquí rpm guarda la base de datos de tu música y, si quieres, aquí se nombran y se ordenan tus archivos de música.",
+    "de": "Wähle einen leeren Ordner. Hier speichert rpm die Datenbank deiner Musik, und wenn du möchtest, werden hier deine Musikdateien benannt und geordnet.",
+    "zh-Hans": "选择一个空文件夹。rpm 会在这里保存你的音乐数据库；如果你愿意，你的音乐文件也会在这里命名整理。",
     "comment": "Setup wizard step 1, line under the heading."
   },
   "Wizard_NoFolderChosen": {
@@ -20517,11 +20638,11 @@
     "comment": "Setup wizard step 2 heading."
   },
   "Wizard_ImportBody": {
-    "en": "Already have your music somewhere else? No problem! Choose the folder it's in, and rpm reads it, checks it and files it neatly into your collection.",
-    "fr": "Votre musique se trouve déjà ailleurs ? Pas de souci ! Choisissez son dossier, et rpm la lit, la vérifie et la range soigneusement dans votre collection.",
-    "es": "¿Ya tienes tu música en otro sitio? ¡No pasa nada! Elige la carpeta donde está y rpm la lee, la revisa y la archiva ordenadamente en tu colección.",
-    "de": "Deine Musik liegt schon woanders? Kein Problem! Wähle den Ordner, in dem sie liegt, und rpm liest sie, prüft sie und legt sie ordentlich in deiner Sammlung ab.",
-    "zh-Hans": "音乐已经放在别处了？没问题！选择它所在的文件夹，rpm 会读取、检查，并将其整齐地归入你的收藏。",
+    "en": "Already have your music somewhere else? No problem! Choose the folder it's in, and rpm reads it, checks it and adds it to your collection.",
+    "fr": "Votre musique se trouve déjà ailleurs ? Pas de souci ! Choisissez son dossier, et rpm la lit, la vérifie et l'ajoute à votre collection.",
+    "es": "¿Ya tienes tu música en otro sitio? ¡No pasa nada! Elige la carpeta donde está y rpm la lee, la revisa y la añade a tu colección.",
+    "de": "Deine Musik liegt schon woanders? Kein Problem! Wähle den Ordner, in dem sie liegt, und rpm liest sie, prüft sie und fügt sie deiner Sammlung hinzu.",
+    "zh-Hans": "音乐已经放在别处了？没问题！选择它所在的文件夹，rpm 会读取、检查，并将其添加到你的收藏中。",
     "comment": "Setup wizard step 2, line under the heading, before a source is chosen."
   },
   "Wizard_ScanSummary": {
@@ -20557,11 +20678,11 @@
     "comment": "Setup wizard step 2, heading over the move/copy choice."
   },
   "Wizard_OriginalsMove": {
-    "en": "Move them into the collection",
-    "fr": "Les déplacer dans la collection",
-    "es": "Moverlos a la colección",
-    "de": "In die Sammlung verschieben",
-    "zh-Hans": "移动到收藏中",
+    "en": "Move them into the collection folder",
+    "fr": "Les déplacer dans le dossier de la collection",
+    "es": "Moverlos a la carpeta de la colección",
+    "de": "In den Ordner der Sammlung verschieben",
+    "zh-Hans": "移动到收藏文件夹中",
     "comment": "Setup wizard step 2, move option. One copy of every record, in the collection."
   },
   "Wizard_OriginalsCopy": {
@@ -20571,6 +20692,14 @@
     "de": "Kopieren, Originale bleiben liegen",
     "zh-Hans": "复制，原文件保持不动",
     "comment": "Setup wizard step 2, copy option."
+  },
+  "Wizard_OriginalsKeep": {
+    "en": "Keep them in their current location",
+    "fr": "Les garder à leur emplacement actuel",
+    "es": "Mantenerlos en su ubicación actual",
+    "de": "An ihrem aktuellen Ort lassen",
+    "zh-Hans": "保留在当前位置",
+    "comment": "Setup wizard step 2, keep option. The files are added to the collection where they are and are never moved."
   },
   "Wizard_PlanHeading": {
     "en": "Music collection",
@@ -20842,7 +20971,7 @@
     "es": "Carpeta",
     "de": "Ordner",
     "zh-Hans": "文件夹",
-    "comment": "Setup wizard step 2, destination grid: the folder a file lands in, relative to the collection."
+    "comment": "Setup wizard step 2, destination grid: the folder a file lands in, relative to the collection. With the keep option, the folder the file is in now."
   },
   "Wizard_PlanFile": {
     "en": "File",
@@ -20884,6 +21013,22 @@
     "zh-Hans": "将 {0} 个文件复制到收藏（{1} 个归为未知艺人）",
     "comment": "Setup wizard step 2 press button, Copy, when some files are not identified."
   },
+  "Wizard_ImportKeep": {
+    "en": "Add {0} files to collection",
+    "fr": "Ajouter {0} fichiers à la collection",
+    "es": "Añadir {0} archivos a la colección",
+    "de": "{0} Dateien zur Sammlung hinzufügen",
+    "zh-Hans": "将 {0} 个文件添加到收藏",
+    "comment": "Setup wizard step 2 press button when Keep is chosen."
+  },
+  "Wizard_ImportKeepUnknown": {
+    "en": "Add {0} files to collection ({1} as Unknown Artist)",
+    "fr": "Ajouter {0} fichiers à la collection ({1} en Artiste inconnu)",
+    "es": "Añadir {0} archivos a la colección ({1} como Artista desconocido)",
+    "de": "{0} Dateien zur Sammlung hinzufügen ({1} als Unbekannter Interpret)",
+    "zh-Hans": "将 {0} 个文件添加到收藏（{1} 个归为未知艺人）",
+    "comment": "Setup wizard step 2 press button, Keep, when some files are not identified."
+  },
   "Wizard_LayoutHint": {
     "en": "How would you like your collection laid out? Pick the folder structure that suits you best.",
     "fr": "Comment souhaitez-vous organiser votre collection ? Choisissez la structure de dossiers qui vous convient le mieux.",
@@ -20907,6 +21052,14 @@
     "de": "Hier siehst du, wie deine Musiksammlung zu Beginn aussehen wird.",
     "zh-Hans": "这是你的音乐收藏最初的样子预览。",
     "comment": "Setup wizard step 2, under the Music collection heading, above the destination grid."
+  },
+  "Wizard_PlanHintKeep": {
+    "en": "Your files stay where they are. These are the files that will be added to your collection.",
+    "fr": "Vos fichiers restent là où ils sont. Voici les fichiers qui seront ajoutés à votre collection.",
+    "es": "Tus archivos se quedan donde están. Estos son los archivos que se añadirán a tu colección.",
+    "de": "Deine Dateien bleiben, wo sie sind. Diese Dateien werden deiner Sammlung hinzugefügt.",
+    "zh-Hans": "你的文件保留在原处。以下是将添加到你的收藏中的文件。",
+    "comment": "Setup wizard step 2, under the Music collection heading, when Keep them in their current location is chosen. The grid then shows each file where it is now."
   },
   "QueueDup_InCloud": {
     "en": "In your rpm cloud, with no file on this computer. Importing it puts the file here.",
@@ -25261,6 +25414,22 @@
     "zh-Hans": "rpm 会复制音乐，原文件和播放列表文件保留在原处。",
     "comment": "Import from another app: shown on the summary and while importing playlist files."
   },
+  "Migration_KeepsOriginalsInPlace": {
+    "en": "rpm adds your music where it is and writes tags into the files. Nothing is moved or removed.",
+    "fr": "rpm ajoute votre musique là où elle est et écrit les tags dans les fichiers. Rien n'est déplacé ni supprimé.",
+    "es": "rpm añade tu música donde está y escribe las etiquetas en los archivos. No se mueve ni se elimina nada.",
+    "de": "rpm fügt Ihre Musik dort hinzu, wo sie ist, und schreibt Tags in die Dateien. Nichts wird verschoben oder entfernt.",
+    "zh-Hans": "rpm 在原位置添加你的音乐，并将标签写入文件。不会移动或删除任何内容。",
+    "comment": "Import from another app: shown on the summary and while importing, when the files are kept in their current location and tags are written into them."
+  },
+  "Migration_KeepsOriginalsInPlaceUntagged": {
+    "en": "rpm adds your music where it is. Nothing is changed, moved or removed.",
+    "fr": "rpm ajoute votre musique là où elle est. Rien n'est modifié, déplacé ni supprimé.",
+    "es": "rpm añade tu música donde está. No se cambia, mueve ni elimina nada.",
+    "de": "rpm fügt Ihre Musik dort hinzu, wo sie ist. Nichts wird geändert, verschoben oder entfernt.",
+    "zh-Hans": "rpm 在原位置添加你的音乐。不会更改、移动或删除任何内容。",
+    "comment": "Import from another app: shown on the summary and while importing, when the files are kept in their current location and nothing is written into them."
+  },
   "Migration_WhereKicker": {
     "en": "Where to",
     "fr": "Destination",
@@ -25340,6 +25509,54 @@
     "de": "Melden Sie sich bei Ihrem rpm-Konto an, um in die rpm-Cloud zu importieren.",
     "zh-Hans": "登录你的 rpm 帐户才能导入到 rpm 云端。",
     "comment": "Import from another app: shown under 'Cloud only' when not signed in."
+  },
+  "Migration_FilesKicker": {
+    "en": "Files",
+    "fr": "Fichiers",
+    "es": "Archivos",
+    "de": "Dateien",
+    "zh-Hans": "文件",
+    "comment": "Import from another app: heading before the choice to copy the files or keep them in their current location."
+  },
+  "Migration_FilesCopy": {
+    "en": "Copy",
+    "fr": "Copier",
+    "es": "Copiar",
+    "de": "Kopieren",
+    "zh-Hans": "复制",
+    "comment": "Import from another app: files choice. The files are copied into the rpm library folder."
+  },
+  "Migration_FilesKeep": {
+    "en": "Keep in current location",
+    "fr": "Garder à leur emplacement",
+    "es": "Mantener en su ubicación",
+    "de": "Am aktuellen Ort lassen",
+    "zh-Hans": "保留在当前位置",
+    "comment": "Import from another app: files choice. The files are added where they are and are never moved."
+  },
+  "Migration_FilesCopyHint": {
+    "en": "Copies are saved in your rpm library folder",
+    "fr": "Les copies sont enregistrées dans votre dossier rpm",
+    "es": "Las copias se guardan en tu carpeta de rpm",
+    "de": "Kopien werden in Ihrem rpm-Mediathekordner gespeichert",
+    "zh-Hans": "副本保存在你的 rpm 资料库文件夹中",
+    "comment": "Import from another app: line beside the files choice when Copy is chosen."
+  },
+  "Migration_FilesKeepHint": {
+    "en": "Files are added where they are and never moved",
+    "fr": "Les fichiers sont ajoutés là où ils sont et jamais déplacés",
+    "es": "Los archivos se añaden donde están y nunca se mueven",
+    "de": "Dateien werden dort hinzugefügt, wo sie sind, und nie verschoben",
+    "zh-Hans": "文件在原位置添加，从不移动",
+    "comment": "Import from another app: line beside the files choice when 'Keep in current location' is chosen for a library file or playlist files."
+  },
+  "Migration_FilesKeepServerHint": {
+    "en": "Files this computer can open are added where they are. The others are saved in your rpm library folder.",
+    "fr": "Les fichiers que cet ordinateur peut ouvrir sont ajoutés là où ils sont. Les autres sont enregistrés dans votre dossier rpm.",
+    "es": "Los archivos que este ordenador puede abrir se añaden donde están. Los demás se guardan en tu carpeta de rpm.",
+    "de": "Dateien, die dieser Computer öffnen kann, werden dort hinzugefügt, wo sie sind. Die anderen werden in Ihrem rpm-Mediathekordner gespeichert.",
+    "zh-Hans": "这台电脑能打开的文件在原位置添加，其他文件保存在你的 rpm 资料库文件夹中。",
+    "comment": "Import from another app: line beside the files choice when 'Keep in current location' is chosen for a media server. The server's files that are on this computer stay where they are; the others are downloaded."
   },
   "Migration_Start": {
     "en": "Start import",
@@ -26310,11 +26527,11 @@
     "comment": "Existing music dialog: second choice. Also the button in Library settings for a kept library."
   },
   "ExistingMusic_OrganiseBody": {
-    "en": "rpm reads your music, then names and files it in its own folders, like everything you import. Tags you change are written into the files.",
-    "fr": "rpm lit votre musique, puis la nomme et la range dans ses propres dossiers, comme tout ce que vous importez. Les tags que vous modifiez sont écrits dans les fichiers.",
-    "es": "rpm lee tu música y después la nombra y la ordena en sus propias carpetas, como todo lo que importas. Las etiquetas que cambies se escriben en los archivos.",
-    "de": "rpm liest deine Musik und benennt und sortiert sie dann in eigene Ordner, wie alles, was du importierst. Geänderte Tags werden in die Dateien geschrieben.",
-    "zh-Hans": "rpm 读取你的音乐，然后像导入的所有内容一样命名并归入自己的文件夹。你修改的标签会写入文件。",
+    "en": "rpm reads your music, then names and files it in its own folders. Tags you change are written into the files.",
+    "fr": "rpm lit votre musique, puis la nomme et la range dans ses propres dossiers. Les tags que vous modifiez sont écrits dans les fichiers.",
+    "es": "rpm lee tu música y después la nombra y la ordena en sus propias carpetas. Las etiquetas que cambies se escriben en los archivos.",
+    "de": "rpm liest deine Musik und benennt und sortiert sie dann in eigene Ordner. Geänderte Tags werden in die Dateien geschrieben.",
+    "zh-Hans": "rpm 读取你的音乐，然后命名并归入自己的文件夹。你修改的标签会写入文件。",
     "comment": "Existing music dialog: explanation under the second choice."
   },
   "Setup_HasMusicKept": {
@@ -27444,5 +27661,21 @@
     "de": "Diese Datei ist nicht mehr in {0}.",
     "zh-Hans": "此文件已不在 {0} 中。",
     "comment": "Playback message for a linked track: the file was deleted or moved out of the chosen folders. {0} is the provider name."
+  },
+  "Linked_PlayNeedsSigninElsewhere": {
+    "en": "Sign in to {0} again in rpm on a computer or on the web to play this track.",
+    "fr": "Reconnectez-vous à {0} dans rpm sur un ordinateur ou sur le web pour lire ce morceau.",
+    "es": "Vuelve a iniciar sesión en {0} en rpm en un ordenador o en la web para reproducir esta pista.",
+    "de": "Melde dich in rpm auf einem Computer oder im Web erneut bei {0} an, um diesen Titel abzuspielen.",
+    "zh-Hans": "请在电脑上的 rpm 或网页版中重新登录 {0}，以播放此曲目。",
+    "comment": "Playback message on the phone and TV apps for a linked track: the provider refused rpm's sign-in. Linking is not in these apps, so the text points to the desktop app or the web app. {0} is the provider name."
+  },
+  "Linked_PlayNotHere": {
+    "en": "This file format does not play on this device.",
+    "fr": "Ce format de fichier ne peut pas être lu sur cet appareil.",
+    "es": "Este formato de archivo no se puede reproducir en este dispositivo.",
+    "de": "Dieses Dateiformat kann auf diesem Gerät nicht abgespielt werden.",
+    "zh-Hans": "此设备无法播放这种文件格式。",
+    "comment": "Playback message on the phone and TV apps for a linked track whose file format the device does not decode (for example WMA). rpm has no other copy of a linked file to play instead."
   }
 }
