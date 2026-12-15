@@ -27239,19 +27239,19 @@
     "comment": "Cloud settings, Linked storage card: {0} is Linked_TrackCount, while rpm reads the folders."
   },
   "Linked_Held": {
-    "en": "{0} of them are already on this computer, so you'll see them once",
-    "fr": "{0} d'entre eux sont déjà sur cet ordinateur : vous ne les verrez qu'une fois",
-    "es": "{0} ya están en este ordenador, así que los verás una sola vez",
-    "de": "{0} davon sind schon auf diesem Computer, du siehst sie nur einmal",
-    "zh-Hans": "其中 {0} 首已在这台电脑上，只会显示一次",
-    "comment": "Cloud settings, Linked storage card: the line under Linked_TrackCount. {0} is how many of the provider's tracks are copies of files already on this computer. The library shows each of them once, as the local track."
+    "en": "{0} doubles omitted",
+    "fr": "{0} doublons omis",
+    "es": "{0} duplicados omitidos",
+    "de": "{0} Duplikate ausgelassen",
+    "zh-Hans": "已省略 {0} 首重复曲目",
+    "comment": "Cloud settings, Linked storage card: the line under Linked_TrackCount. {0} is how many of the provider's tracks are copies of files already on this computer. The library leaves them out and shows the local track."
   },
   "Linked_HeldOne": {
-    "en": "1 of them is already on this computer, so you'll see it once",
-    "fr": "1 d'entre eux est déjà sur cet ordinateur : vous ne le verrez qu'une fois",
-    "es": "1 ya está en este ordenador, así que lo verás una sola vez",
-    "de": "1 davon ist schon auf diesem Computer, du siehst ihn nur einmal",
-    "zh-Hans": "其中 1 首已在这台电脑上，只会显示一次",
+    "en": "1 double omitted",
+    "fr": "1 doublon omis",
+    "es": "1 duplicado omitido",
+    "de": "1 Duplikat ausgelassen",
+    "zh-Hans": "已省略 1 首重复曲目",
     "comment": "Cloud settings, Linked storage card: Linked_Held for exactly one track."
   },
   "Linked_ComingLater": {
