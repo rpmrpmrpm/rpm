@@ -10176,11 +10176,11 @@
     "comment": "Title of the feedback window opened from the hamburger menu."
   },
   "Feedback_Body": {
-    "en": "Report something that went wrong, or suggest something that could be better.",
-    "fr": "Signalez un problème ou proposez une amélioration.",
-    "es": "Informa de un problema o sugiere una mejora.",
-    "de": "Melden Sie ein Problem oder schlagen Sie eine Verbesserung vor.",
-    "zh-Hans": "报告问题，或提出改进建议。",
+    "en": "Report a problem, suggest an idea, or ask a question.",
+    "fr": "Signalez un problème, proposez une idée ou posez une question.",
+    "es": "Informa de un problema, sugiere una idea o haz una pregunta.",
+    "de": "Melden Sie ein Problem, schlagen Sie eine Idee vor oder stellen Sie eine Frage.",
+    "zh-Hans": "报告问题、提出建议或提出疑问。",
     "comment": "First line in the feedback window, above the kind and area lists and the text box."
   },
   "Feedback_KindLabel": {
@@ -10352,12 +10352,12 @@
     "comment": "Feedback window, under the text box when signed in. {0} is the account's email address, where a reply to the report is sent."
   },
   "Feedback_ReplyEmail": {
-    "en": "Email for replies (optional)",
-    "fr": "E-mail pour les réponses (facultatif)",
-    "es": "Correo para las respuestas (opcional)",
-    "de": "E-Mail für Antworten (optional)",
-    "zh-Hans": "用于回复的电子邮箱（可选）",
-    "comment": "Feedback window, when signed out: placeholder of the box for the address a reply to the report is sent to."
+    "en": "Email for an answer (optional)",
+    "fr": "E-mail pour la réponse (facultatif)",
+    "es": "Correo para la respuesta (opcional)",
+    "de": "E-Mail für die Antwort (optional)",
+    "zh-Hans": "用于接收回复的电子邮箱（可选）",
+    "comment": "Feedback window, when signed out: placeholder of the box for the address the answer to the ticket is sent to."
   },
   "Feedback_AreaDownloads": {
     "en": "Downloads",
@@ -10374,6 +10374,78 @@
     "de": "Lautsprecher und Streaming",
     "zh-Hans": "扬声器与投放",
     "comment": "Feedback window, area list, phone apps only: playing on speakers, Chromecast and AirPlay (Play on)."
+  },
+  "Feedback_KindQuestion": {
+    "en": "A question",
+    "fr": "Une question",
+    "es": "Una pregunta",
+    "de": "Eine Frage",
+    "zh-Hans": "有疑问",
+    "comment": "Feedback window, kind list: a question to rpm. It is the third choice, after Feedback_KindProblem and Feedback_KindIdea."
+  },
+  "Feedback_PlaceholderQuestion": {
+    "en": "What would you like to know?",
+    "fr": "Que voulez-vous savoir ?",
+    "es": "¿Qué quieres saber?",
+    "de": "Was möchten Sie wissen?",
+    "zh-Hans": "您想了解什么？",
+    "comment": "Feedback window: placeholder in the empty text box while the kind is a question."
+  },
+  "Feedback_SentAnswer": {
+    "en": "Thanks. We'll answer by email.",
+    "fr": "Merci. Nous vous répondrons par e-mail.",
+    "es": "Gracias. Te responderemos por correo.",
+    "de": "Danke. Wir antworten Ihnen per E-Mail.",
+    "zh-Hans": "谢谢。我们会通过电子邮件回复您。",
+    "comment": "Shown after the feedback has landed on the server as a ticket, when there is an address to answer to (the account's or the one typed)."
+  },
+  "Feedback_OpenTicket": {
+    "en": "Open ticket",
+    "fr": "Ouvrir le ticket",
+    "es": "Abrir el ticket",
+    "de": "Ticket öffnen",
+    "zh-Hans": "打开工单",
+    "comment": "Feedback window: button that opens the ticket's page on rpmrpmrpm.com in the browser, after sending and on each row of Your tickets. A verb, not a status."
+  },
+  "Feedback_Tickets": {
+    "en": "Your tickets",
+    "fr": "Vos tickets",
+    "es": "Tus tickets",
+    "de": "Ihre Tickets",
+    "zh-Hans": "您的工单",
+    "comment": "Feedback window, when signed in: heading of the list of the account's earlier feedback, questions and ideas."
+  },
+  "Feedback_TicketNew": {
+    "en": "Waiting for an answer",
+    "fr": "En attente de réponse",
+    "es": "Esperando respuesta",
+    "de": "Wartet auf Antwort",
+    "zh-Hans": "等待回复",
+    "comment": "Feedback window, Your tickets: status of a ticket rpm has not answered yet."
+  },
+  "Feedback_TicketAnswered": {
+    "en": "Answered",
+    "fr": "Répondu",
+    "es": "Respondido",
+    "de": "Beantwortet",
+    "zh-Hans": "已回复",
+    "comment": "Feedback window, Your tickets: status of a ticket rpm has answered."
+  },
+  "Feedback_TicketClosed": {
+    "en": "Closed",
+    "fr": "Fermé",
+    "es": "Cerrado",
+    "de": "Geschlossen",
+    "zh-Hans": "已关闭",
+    "comment": "Feedback window, Your tickets: status of a ticket that is closed. A reply opens it again."
+  },
+  "Feedback_TicketsFailed": {
+    "en": "Your tickets could not be loaded.",
+    "fr": "Vos tickets n'ont pas pu être chargés.",
+    "es": "No se han podido cargar tus tickets.",
+    "de": "Ihre Tickets konnten nicht geladen werden.",
+    "zh-Hans": "无法加载您的工单。",
+    "comment": "Feedback window, Your tickets: shown in place of the list when it could not be read (offline, or the server did not answer)."
   },
   "Crash_PromptTitle": {
     "en": "rpm closed unexpectedly",
