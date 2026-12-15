@@ -27438,22 +27438,6 @@
     "zh-Hans": "{0} 中的文件夹",
     "comment": "Folder picker of a linked storage account: title. {0} is the provider name."
   },
-  "Linked_FoldersIntro": {
-    "en": "rpm adds the music in the folders you select, and in every folder inside them.",
-    "fr": "rpm ajoute la musique des dossiers que vous sélectionnez, et de tous les dossiers qu'ils contiennent.",
-    "es": "rpm añade la música de las carpetas que selecciones y de todas las carpetas que contienen.",
-    "de": "rpm fügt die Musik aus den Ordnern hinzu, die du auswählst, und aus allen Ordnern darin.",
-    "zh-Hans": "rpm 会添加你选择的文件夹及其所有子文件夹中的音乐。",
-    "comment": "Folder picker of a linked storage account: text under the title. A selected folder includes every folder inside it."
-  },
-  "Linked_Suggested": {
-    "en": "Folders with music",
-    "fr": "Dossiers avec de la musique",
-    "es": "Carpetas con música",
-    "de": "Ordner mit Musik",
-    "zh-Hans": "包含音乐的文件夹",
-    "comment": "Folder picker of a linked storage account: heading of the folders that hold music."
-  },
   "Linked_AllFolders": {
     "en": "All folders",
     "fr": "Tous les dossiers",
@@ -27492,7 +27476,15 @@
     "es": "rpm no puede dejar fuera solo esta carpeta. Deselecciona {0} y selecciona las carpetas que quieras.",
     "de": "rpm kann nicht nur diesen Ordner auslassen. Hebe die Auswahl von {0} auf und wähle dann die gewünschten Ordner aus.",
     "zh-Hans": "rpm 无法只排除这个文件夹。请取消选择 {0}，再选择你想要的文件夹。",
-    "comment": "Folder picker of a linked storage account: at the bottom when a folder inside a selected folder is deselected and rpm cannot select all the others in its place. {0} is the name of the selected folder around it."
+    "comment": "Folder picker of a linked storage account: at the bottom when a folder inside a selected folder is deselected and the rpm server is too old to leave a folder out. {0} is the name of the selected folder around it."
+  },
+  "Linked_LeaveOutLimit": {
+    "en": "You can leave out up to {0} folders.",
+    "fr": "Vous pouvez exclure jusqu'à {0} dossiers.",
+    "es": "Puedes dejar fuera hasta {0} carpetas.",
+    "de": "Du kannst bis zu {0} Ordner auslassen.",
+    "zh-Hans": "最多可以排除 {0} 个文件夹。",
+    "comment": "Folder picker of a linked storage account: at the bottom when one more folder inside a selected folder is deselected than rpm can leave out. {0} is a number."
   },
   "Linked_Loading": {
     "en": "Loading your linked storage",
@@ -27550,13 +27542,13 @@
     "zh-Hans": "无法统计曲目。",
     "comment": "Folder picker of a linked storage account: the total at the bottom when a ticked folder could not be counted."
   },
-  "Linked_ReadsAll": {
-    "en": "No folder selected. rpm reads all folders.",
-    "fr": "Aucun dossier sélectionné. rpm lit tous les dossiers.",
-    "es": "Ninguna carpeta seleccionada. rpm lee todas las carpetas.",
-    "de": "Kein Ordner ausgewählt. rpm liest alle Ordner.",
-    "zh-Hans": "未选择文件夹。rpm 会读取所有文件夹。",
-    "comment": "Folder picker of a linked storage account: the total at the bottom when no folder is selected."
+  "Linked_ReadsNone": {
+    "en": "No folder selected, so rpm adds no music from here.",
+    "fr": "Aucun dossier sélectionné : rpm n'ajoute pas de musique d'ici.",
+    "es": "No hay ninguna carpeta seleccionada, así que rpm no añade música de aquí.",
+    "de": "Kein Ordner ausgewählt, deshalb fügt rpm von hier keine Musik hinzu.",
+    "zh-Hans": "未选择文件夹，rpm 不会从这里添加音乐。",
+    "comment": "Folder picker of a linked storage account: at the bottom when no folder is selected, in place of the total."
   },
   "Linked_FolderEmpty": {
     "en": "No music in this folder.",
@@ -27573,22 +27565,6 @@
     "de": "Dieser Ordner konnte nicht gelesen werden.",
     "zh-Hans": "无法读取此文件夹。",
     "comment": "Folder picker of a linked storage account: the right pane when the chosen folder could not be read. Shown with Linked_Retry."
-  },
-  "Linked_Looking": {
-    "en": "Looking for folders with music",
-    "fr": "Recherche des dossiers contenant de la musique",
-    "es": "Buscando carpetas con música",
-    "de": "Ordner mit Musik werden gesucht",
-    "zh-Hans": "正在查找包含音乐的文件夹",
-    "comment": "Folder picker of a linked storage account: shown while the suggestions load (up to 10 seconds)."
-  },
-  "Linked_NoSuggestions": {
-    "en": "No folders with music found. Choose them below.",
-    "fr": "Aucun dossier contenant de la musique trouvé. Choisissez-les ci-dessous.",
-    "es": "No se encontraron carpetas con música. Elígelas abajo.",
-    "de": "Keine Ordner mit Musik gefunden. Wähle sie unten aus.",
-    "zh-Hans": "未找到包含音乐的文件夹。请在下方选择。",
-    "comment": "Folder picker of a linked storage account: the suggestions came back empty."
   },
   "Linked_FoldersFailed": {
     "en": "The folders could not be loaded.",
