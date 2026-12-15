@@ -27439,12 +27439,12 @@
     "comment": "Folder picker of a linked storage account: title. {0} is the provider name."
   },
   "Linked_FoldersIntro": {
-    "en": "rpm adds the music in the folders you tick.",
-    "fr": "rpm ajoute la musique des dossiers que vous cochez.",
-    "es": "rpm añade la música de las carpetas que marques.",
-    "de": "rpm fügt die Musik aus den Ordnern hinzu, die du ankreuzt.",
-    "zh-Hans": "rpm 会添加你勾选的文件夹中的音乐。",
-    "comment": "Folder picker of a linked storage account: text under the title."
+    "en": "rpm adds the music in the folders you select, and in every folder inside them.",
+    "fr": "rpm ajoute la musique des dossiers que vous sélectionnez, et de tous les dossiers qu'ils contiennent.",
+    "es": "rpm añade la música de las carpetas que selecciones y de todas las carpetas que contienen.",
+    "de": "rpm fügt die Musik aus den Ordnern hinzu, die du auswählst, und aus allen Ordnern darin.",
+    "zh-Hans": "rpm 会添加你选择的文件夹及其所有子文件夹中的音乐。",
+    "comment": "Folder picker of a linked storage account: text under the title. A selected folder includes every folder inside it."
   },
   "Linked_Suggested": {
     "en": "Folders with music",
@@ -27461,6 +27461,54 @@
     "de": "Alle Ordner",
     "zh-Hans": "所有文件夹",
     "comment": "Folder picker of a linked storage account: heading of the folder tree."
+  },
+  "Linked_Selected": {
+    "en": "Selected folders",
+    "fr": "Dossiers sélectionnés",
+    "es": "Carpetas seleccionadas",
+    "de": "Ausgewählte Ordner",
+    "zh-Hans": "已选文件夹",
+    "comment": "Folder picker of a linked storage account: heading of the list of selected folders, at the bottom of the left pane. Shown in capitals."
+  },
+  "Linked_SelectAbove": {
+    "en": "Select the folders you want to import above.",
+    "fr": "Sélectionnez ci-dessus les dossiers à importer.",
+    "es": "Selecciona arriba las carpetas que quieres importar.",
+    "de": "Wähle oben die Ordner aus, die du importieren möchtest.",
+    "zh-Hans": "请在上方选择要导入的文件夹。",
+    "comment": "Folder picker of a linked storage account: in the list of selected folders when no folder is selected yet. The folders are listed above it."
+  },
+  "Linked_ReadingFolder": {
+    "en": "Reading {0}",
+    "fr": "Lecture de {0}",
+    "es": "Leyendo {0}",
+    "de": "{0} wird gelesen",
+    "zh-Hans": "正在读取 {0}",
+    "comment": "Folder picker of a linked storage account: shown beside a turning record while a folder is read. {0} is the folder's name, or the provider's name (OneDrive) for the whole drive."
+  },
+  "Linked_CannotLeaveOut": {
+    "en": "rpm can't leave out just this folder. Deselect {0}, then select the folders you want.",
+    "fr": "rpm ne peut pas exclure seulement ce dossier. Désélectionnez {0}, puis sélectionnez les dossiers voulus.",
+    "es": "rpm no puede dejar fuera solo esta carpeta. Deselecciona {0} y selecciona las carpetas que quieras.",
+    "de": "rpm kann nicht nur diesen Ordner auslassen. Hebe die Auswahl von {0} auf und wähle dann die gewünschten Ordner aus.",
+    "zh-Hans": "rpm 无法只排除这个文件夹。请取消选择 {0}，再选择你想要的文件夹。",
+    "comment": "Folder picker of a linked storage account: at the bottom when a folder inside a selected folder is deselected and rpm cannot select all the others in its place. {0} is the name of the selected folder around it."
+  },
+  "Linked_Loading": {
+    "en": "Loading your linked storage",
+    "fr": "Chargement de votre stockage lié",
+    "es": "Cargando tu almacenamiento vinculado",
+    "de": "Dein verknüpfter Speicher wird geladen",
+    "zh-Hans": "正在加载你关联的存储",
+    "comment": "Settings, linked storage card: under a turning record while the list of linked accounts is read."
+  },
+  "Linked_Saving": {
+    "en": "Saving your folders",
+    "fr": "Enregistrement de vos dossiers",
+    "es": "Guardando tus carpetas",
+    "de": "Deine Ordner werden gespeichert",
+    "zh-Hans": "正在保存你的文件夹",
+    "comment": "Folder picker of a linked storage account: at the bottom while Save sends the selected folders."
   },
   "Linked_FolderCount": {
     "en": "{0} folders",
@@ -27503,12 +27551,12 @@
     "comment": "Folder picker of a linked storage account: the total at the bottom when a ticked folder could not be counted."
   },
   "Linked_ReadsAll": {
-    "en": "No folder ticked. rpm reads all folders.",
-    "fr": "Aucun dossier coché. rpm lit tous les dossiers.",
-    "es": "Ninguna carpeta marcada. rpm lee todas las carpetas.",
-    "de": "Kein Ordner angekreuzt. rpm liest alle Ordner.",
-    "zh-Hans": "未勾选文件夹。rpm 会读取所有文件夹。",
-    "comment": "Folder picker of a linked storage account: the total at the bottom when no folder is ticked."
+    "en": "No folder selected. rpm reads all folders.",
+    "fr": "Aucun dossier sélectionné. rpm lit tous les dossiers.",
+    "es": "Ninguna carpeta seleccionada. rpm lee todas las carpetas.",
+    "de": "Kein Ordner ausgewählt. rpm liest alle Ordner.",
+    "zh-Hans": "未选择文件夹。rpm 会读取所有文件夹。",
+    "comment": "Folder picker of a linked storage account: the total at the bottom when no folder is selected."
   },
   "Linked_FolderEmpty": {
     "en": "No music in this folder.",
