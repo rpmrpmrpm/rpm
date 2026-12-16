@@ -12916,7 +12916,7 @@
     "es": "Moverlos a la carpeta de la colección",
     "de": "In den Ordner der Sammlung verschieben",
     "zh-Hans": "移动到收藏文件夹中",
-    "comment": "Settings > Collection: import-action option, the default."
+    "comment": "Settings > Collection: import-action option. The files are moved into the collection folder."
   },
   "Settings_ImportActionCopy": {
     "en": "Copy them, leaving the originals where they are",
@@ -12924,7 +12924,7 @@
     "es": "Copiarlos y dejar los originales donde están",
     "de": "Kopieren und die Originale an Ort und Stelle lassen",
     "zh-Hans": "复制一份，原始文件保持不动",
-    "comment": "Settings > Collection: import-action option for read-only sources."
+    "comment": "Settings > Collection: import-action option, the default. Also the right choice for read-only sources."
   },
   "Settings_ImportActionKeep": {
     "en": "Keep them in their current location",
@@ -12940,7 +12940,7 @@
     "es": "Escribir las etiquetas en estos archivos",
     "de": "Tags in diese Dateien schreiben",
     "zh-Hans": "将标签写入这些文件",
-    "comment": "Settings > Collection: checkbox under 'Keep them in their current location'. On by default."
+    "comment": "Settings > Collection: checkbox under 'Keep them in their current location'. Off by default."
   },
   "Settings_ImportActionKeepTagsHint": {
     "en": "When this is off, rpm writes nothing into these files. Your edits are kept in rpm.",
