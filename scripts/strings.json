@@ -25023,12 +25023,28 @@
     "comment": "Web app setup, the phone step: under the Google Play button."
   },
   "Web_SetupPhonesScan": {
-    "en": "Scan a code with your phone's camera to open the store.",
-    "fr": "Scannez un code avec l'appareil photo de votre téléphone pour ouvrir la boutique d'applications.",
-    "es": "Escanea un código con la cámara de tu teléfono para abrir la tienda de aplicaciones.",
-    "de": "Scanne einen Code mit der Kamera deines Handys, um den App-Store zu öffnen.",
+    "en": "Scan the code with your phone's camera to open the store.",
+    "fr": "Scannez le code avec l'appareil photo de votre téléphone pour ouvrir la boutique d'applications.",
+    "es": "Escanea el código con la cámara de tu teléfono para abrir la tienda de aplicaciones.",
+    "de": "Scanne den Code mit der Kamera deines Handys, um den App-Store zu öffnen.",
     "zh-Hans": "用手机相机扫描二维码，即可打开应用商店。",
-    "comment": "Web app setup, the phone step: under the two QR codes. Hidden on a phone screen, where only the store buttons show."
+    "comment": "Web app setup, the phone step: under the QR code of the phone that is picked. Hidden on a phone screen, where only the store buttons show."
+  },
+  "Web_SetupPhonesPickIphone": {
+    "en": "iPhone",
+    "fr": "iPhone",
+    "es": "iPhone",
+    "de": "iPhone",
+    "zh-Hans": "iPhone",
+    "comment": "Web app setup, the phone step on a computer: the switch that shows the App Store code."
+  },
+  "Web_SetupPhonesPickAndroid": {
+    "en": "Android",
+    "fr": "Android",
+    "es": "Android",
+    "de": "Android",
+    "zh-Hans": "安卓",
+    "comment": "Web app setup, the phone step on a computer: the switch that shows the Google Play code."
   },
   "AddMusic_OtherApp": {
     "en": "From another app",
