@@ -24173,6 +24173,30 @@
     "zh-Hans": "所有歌曲以行列呈现，便于排序和编辑。",
     "comment": "Setup wizard step 5, under the Data table picture."
   },
+  "Wizard_CloudTitle": {
+    "en": "Your music in the cloud",
+    "fr": "Votre musique dans le cloud",
+    "es": "Tu música en la nube",
+    "de": "Deine Musik in der Cloud",
+    "zh-Hans": "把音乐放到云端",
+    "comment": "Setup wizard, the cloud step heading. The step after the import, shown only to a signed-in account: the sync mode and linked storage."
+  },
+  "Wizard_CloudBody": {
+    "en": "Upload your music to rpm cloud to play it on your phone, your TV and in your browser. Music you keep in Dropbox or OneDrive can be linked, and rpm plays it from where it is. You can change this any time in Settings.",
+    "fr": "Envoyez votre musique sur le cloud rpm pour l'écouter sur votre téléphone, votre téléviseur et dans votre navigateur. La musique que vous gardez dans Dropbox ou OneDrive peut être liée, et rpm la lit là où elle se trouve. Vous pouvez changer cela à tout moment dans les Réglages.",
+    "es": "Sube tu música a la nube de rpm para escucharla en tu teléfono, tu televisor y tu navegador. La música que guardas en Dropbox o OneDrive se puede vincular, y rpm la reproduce desde donde está. Puedes cambiar esto cuando quieras en Ajustes.",
+    "de": "Lade deine Musik in die rpm-Cloud hoch, um sie auf deinem Handy, deinem Fernseher und im Browser zu hören. Musik, die du in Dropbox oder OneDrive hast, kannst du verknüpfen, und rpm spielt sie dort ab, wo sie liegt. Du kannst das jederzeit in den Einstellungen ändern.",
+    "zh-Hans": "把音乐上传到 rpm 云端，就能在手机、电视和浏览器上播放。存放在 Dropbox 或 OneDrive 中的音乐可以关联，rpm 会直接从原处播放。你可以随时在设置中更改。",
+    "comment": "Setup wizard, the cloud step: the line under the heading, over the rpm cloud card and the Linked storage card."
+  },
+  "Wizard_CloudSyncHint": {
+    "en": "Choose which music rpm uploads from this computer.",
+    "fr": "Choisissez la musique que rpm envoie depuis cet ordinateur.",
+    "es": "Elige qué música sube rpm desde este ordenador.",
+    "de": "Wähle, welche Musik rpm von diesem Computer hochlädt.",
+    "zh-Hans": "选择 rpm 从这台电脑上传哪些音乐。",
+    "comment": "Setup wizard, the cloud step: the line under the rpm cloud storage heading, over the three sync choices (Cloud_ModeNone, Cloud_ModeSelected, Cloud_ModeAll)."
+  },
   "Wizard_RoomOriginalDesc": {
     "en": "Soft lights that drift and pulse with the music.",
     "fr": "Des lumières douces qui dérivent et battent au rythme de la musique.",
@@ -24965,6 +24989,46 @@
     "de": "Das Original ist genau so, wie es hochgeladen wurde. Eine niedrigere Bitrate braucht weniger Daten.",
     "zh-Hans": "原始文件与上传时完全相同。较低的比特率使用更少的数据。",
     "comment": "Web app, Settings, Sound: under Streaming quality, what the choices do."
+  },
+  "Web_SetupPhonesTitle": {
+    "en": "Get rpm on your phone",
+    "fr": "Installez rpm sur votre téléphone",
+    "es": "Instala rpm en tu teléfono",
+    "de": "Hol dir rpm aufs Handy",
+    "zh-Hans": "在手机上安装 rpm",
+    "comment": "Web app setup, the phone step after the import: heading."
+  },
+  "Web_SetupPhonesBody": {
+    "en": "Install the rpm app on your iPhone or Android phone and sign in with this account. The music you upload here plays there too.",
+    "fr": "Installez l'app rpm sur votre iPhone ou votre téléphone Android et connectez-vous avec ce compte. La musique que vous envoyez ici s'écoute aussi là-bas.",
+    "es": "Instala la app de rpm en tu iPhone o tu teléfono Android e inicia sesión con esta cuenta. La música que subes aquí también se escucha allí.",
+    "de": "Installiere die rpm-App auf deinem iPhone oder Android-Handy und melde dich mit diesem Konto an. Die Musik, die du hier hochlädst, kannst du dort auch hören.",
+    "zh-Hans": "在 iPhone 或安卓手机上安装 rpm 应用，并用这个账户登录。你在这里上传的音乐，在手机上也能播放。",
+    "comment": "Web app setup, the phone step: the line under the heading, over the App Store and Google Play codes."
+  },
+  "Web_SetupPhonesIos": {
+    "en": "For iPhone",
+    "fr": "Pour iPhone",
+    "es": "Para iPhone",
+    "de": "Für iPhone",
+    "zh-Hans": "适用于 iPhone",
+    "comment": "Web app setup, the phone step: under the App Store button."
+  },
+  "Web_SetupPhonesAndroid": {
+    "en": "For Android",
+    "fr": "Pour Android",
+    "es": "Para Android",
+    "de": "Für Android",
+    "zh-Hans": "适用于安卓",
+    "comment": "Web app setup, the phone step: under the Google Play button."
+  },
+  "Web_SetupPhonesScan": {
+    "en": "Scan a code with your phone's camera to open the store.",
+    "fr": "Scannez un code avec l'appareil photo de votre téléphone pour ouvrir la boutique d'applications.",
+    "es": "Escanea un código con la cámara de tu teléfono para abrir la tienda de aplicaciones.",
+    "de": "Scanne einen Code mit der Kamera deines Handys, um den App-Store zu öffnen.",
+    "zh-Hans": "用手机相机扫描二维码，即可打开应用商店。",
+    "comment": "Web app setup, the phone step: under the two QR codes. Hidden on a phone screen, where only the store buttons show."
   },
   "AddMusic_OtherApp": {
     "en": "From another app",
