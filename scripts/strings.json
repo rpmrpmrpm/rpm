@@ -25006,22 +25006,6 @@
     "zh-Hans": "在 iPhone 或安卓手机上安装 rpm 应用，并用这个账户登录。你在这里上传的音乐，在手机上也能播放。",
     "comment": "Web app setup, the phone step: the line under the heading, over the App Store and Google Play codes."
   },
-  "Web_SetupPhonesIos": {
-    "en": "For iPhone",
-    "fr": "Pour iPhone",
-    "es": "Para iPhone",
-    "de": "Für iPhone",
-    "zh-Hans": "适用于 iPhone",
-    "comment": "Web app setup, the phone step: under the App Store button."
-  },
-  "Web_SetupPhonesAndroid": {
-    "en": "For Android",
-    "fr": "Pour Android",
-    "es": "Para Android",
-    "de": "Für Android",
-    "zh-Hans": "适用于安卓",
-    "comment": "Web app setup, the phone step: under the Google Play button."
-  },
   "Web_SetupPhonesScan": {
     "en": "Scan the code with your phone's camera to open the store.",
     "fr": "Scannez le code avec l'appareil photo de votre téléphone pour ouvrir la boutique d'applications.",
@@ -25045,6 +25029,22 @@
     "de": "Android",
     "zh-Hans": "安卓",
     "comment": "Web app setup, the phone step on a computer: the switch that shows the Google Play code."
+  },
+  "Web_SetupPhonesOnAppStore": {
+    "en": "Download on the",
+    "fr": "Télécharger dans l'",
+    "es": "Descárgalo en el",
+    "de": "Laden im",
+    "zh-Hans": "下载于",
+    "comment": "Web app setup, the phone step: the small line over \"App Store\" on the store button, as on Apple's own badge."
+  },
+  "Web_SetupPhonesOnGooglePlay": {
+    "en": "Get it on",
+    "fr": "Disponible sur",
+    "es": "Disponible en",
+    "de": "Jetzt bei",
+    "zh-Hans": "下载于",
+    "comment": "Web app setup, the phone step: the small line over \"Google Play\" on the store button, as on Google's own badge."
   },
   "AddMusic_OtherApp": {
     "en": "From another app",
