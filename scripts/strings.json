@@ -21845,6 +21845,46 @@
     "zh-Hans": "未在浏览器中完成登录，请重试。",
     "comment": "Sign-in dialog error: Google or Apple sign-in was opened in the browser and not finished within 3 minutes."
   },
+  "Login_New": {
+    "en": "New to rpm?",
+    "fr": "Nouveau sur rpm ?",
+    "es": "¿Eres nuevo en rpm?",
+    "de": "Neu bei rpm?",
+    "zh-Hans": "第一次使用 rpm？",
+    "comment": "Web sign-in card: the line over the Create account button."
+  },
+  "Login_Show": {
+    "en": "Show",
+    "fr": "Afficher",
+    "es": "Mostrar",
+    "de": "Anzeigen",
+    "zh-Hans": "显示",
+    "comment": "Web sign-in and sign-up cards: the button in the password field that shows the password as text."
+  },
+  "Login_Hide": {
+    "en": "Hide",
+    "fr": "Masquer",
+    "es": "Ocultar",
+    "de": "Ausblenden",
+    "zh-Hans": "隐藏",
+    "comment": "Web sign-in and sign-up cards: the same button while the password is shown; it hides it again."
+  },
+  "Login_ShowPassword": {
+    "en": "Show password",
+    "fr": "Afficher le mot de passe",
+    "es": "Mostrar contraseña",
+    "de": "Passwort anzeigen",
+    "zh-Hans": "显示密码",
+    "comment": "Web sign-in and sign-up cards: what a screen reader says for the Show button in the password field."
+  },
+  "Login_HidePassword": {
+    "en": "Hide password",
+    "fr": "Masquer le mot de passe",
+    "es": "Ocultar contraseña",
+    "de": "Passwort ausblenden",
+    "zh-Hans": "隐藏密码",
+    "comment": "Web sign-in and sign-up cards: what a screen reader says for the Hide button in the password field."
+  },
   "Cloud_SyncStopped": {
     "en": "Sync stopped. {0}",
     "fr": "Synchronisation interrompue. {0}",
@@ -24620,6 +24660,126 @@
     "de": "Das Konto konnte nicht erstellt werden. Bitte versuch es noch mal.",
     "zh-Hans": "无法创建账户，请重试。",
     "comment": "Sign-up window: any other failure."
+  },
+  "SignUp_Intro": {
+    "en": "One account for rpm on your computer, phone, TV and the web.",
+    "fr": "Un seul compte pour rpm sur votre ordinateur, votre téléphone, votre TV et le web.",
+    "es": "Una sola cuenta para rpm en tu ordenador, tu teléfono, tu TV y la web.",
+    "de": "Ein Konto für rpm auf deinem Computer, Telefon, Fernseher und im Web.",
+    "zh-Hans": "一个账户，即可在电脑、手机、电视和网页上使用 rpm。",
+    "comment": "Web sign-up card: the line under the title."
+  },
+  "SignUp_OrEmail": {
+    "en": "or with your email",
+    "fr": "ou avec votre e-mail",
+    "es": "o con tu correo",
+    "de": "oder mit deiner E-Mail",
+    "zh-Hans": "或使用电子邮件",
+    "comment": "Web sign-up card: the divider between the Apple and Google buttons and the email form."
+  },
+  "SignUp_RuleLength": {
+    "en": "8 or more characters",
+    "fr": "8 caractères ou plus",
+    "es": "8 caracteres o más",
+    "de": "Mindestens 8 Zeichen",
+    "zh-Hans": "至少 8 个字符",
+    "comment": "Web sign-up card: one rule of the password checklist under the password field. It is ticked while the password meets it."
+  },
+  "SignUp_RuleUpper": {
+    "en": "An uppercase letter",
+    "fr": "Une majuscule",
+    "es": "Una letra mayúscula",
+    "de": "Ein Großbuchstabe",
+    "zh-Hans": "一个大写字母",
+    "comment": "Web sign-up card: one rule of the password checklist."
+  },
+  "SignUp_RuleLower": {
+    "en": "A lowercase letter",
+    "fr": "Une minuscule",
+    "es": "Una letra minúscula",
+    "de": "Ein Kleinbuchstabe",
+    "zh-Hans": "一个小写字母",
+    "comment": "Web sign-up card: one rule of the password checklist."
+  },
+  "SignUp_RuleNumber": {
+    "en": "A number",
+    "fr": "Un chiffre",
+    "es": "Un número",
+    "de": "Eine Ziffer",
+    "zh-Hans": "一个数字",
+    "comment": "Web sign-up card: one rule of the password checklist."
+  },
+  "SignUp_RuleDone": {
+    "en": "(done)",
+    "fr": "(fait)",
+    "es": "(hecho)",
+    "de": "(erfüllt)",
+    "zh-Hans": "（已满足）",
+    "comment": "Web sign-up card: read by screen readers after a checklist rule the password meets."
+  },
+  "SignUp_RuleNotYet": {
+    "en": "(not yet)",
+    "fr": "(pas encore)",
+    "es": "(todavía no)",
+    "de": "(noch nicht)",
+    "zh-Hans": "（未满足）",
+    "comment": "Web sign-up card: read by screen readers after a checklist rule the password does not meet yet."
+  },
+  "SignUp_Agree": {
+    "en": "By creating an account, you agree to the {0} and the {1}.",
+    "fr": "En créant un compte, vous acceptez les {0} et la {1}.",
+    "es": "Al crear una cuenta, aceptas los {0} y la {1}.",
+    "de": "Mit dem Erstellen eines Kontos stimmst du den {0} und der {1} zu.",
+    "zh-Hans": "创建账户即表示您同意{0}和{1}。",
+    "comment": "Web sign-up card, under the Create account button. {0} is the link Shell_Terms, {1} is the link Shell_Privacy."
+  },
+  "SignUp_HaveAccount": {
+    "en": "Already have an account?",
+    "fr": "Vous avez déjà un compte ?",
+    "es": "¿Ya tienes una cuenta?",
+    "de": "Du hast schon ein Konto?",
+    "zh-Hans": "已有账户？",
+    "comment": "Web sign-up card, at the bottom, before the Sign in link."
+  },
+  "SignUp_CheckEmail": {
+    "en": "Check your email",
+    "fr": "Consultez vos e-mails",
+    "es": "Revisa tu correo",
+    "de": "Schau in dein Postfach",
+    "zh-Hans": "查看您的电子邮件",
+    "comment": "Web sign-up card, the code step: the heading."
+  },
+  "SignUp_CodeSentTo": {
+    "en": "We sent a 6-digit code to {0}.",
+    "fr": "Nous avons envoyé un code à 6 chiffres à {0}.",
+    "es": "Hemos enviado un código de 6 dígitos a {0}.",
+    "de": "Wir haben einen 6-stelligen Code an {0} geschickt.",
+    "zh-Hans": "我们已向 {0} 发送了 6 位验证码。",
+    "comment": "Web sign-up card, the code step, under the heading. {0} is the email address, shown in bold."
+  },
+  "SignUp_WrongAddress": {
+    "en": "Wrong address?",
+    "fr": "Mauvaise adresse ?",
+    "es": "¿Dirección incorrecta?",
+    "de": "Falsche Adresse?",
+    "zh-Hans": "地址有误？",
+    "comment": "Web sign-up card, the code step: the words before the Change email link."
+  },
+  "SignUp_ChangeEmail": {
+    "en": "Change email",
+    "fr": "Modifier l'e-mail",
+    "es": "Cambiar el correo",
+    "de": "E-Mail ändern",
+    "zh-Hans": "更改电子邮件",
+    "comment": "Web sign-up card, the code step: the link back to the form, with what was typed kept, to correct the address."
+  },
+  "SignUp_NoEmail": {
+    "en": "No email? Look in your spam folder.",
+    "fr": "Pas d'e-mail ? Regardez dans vos spams.",
+    "es": "¿No te ha llegado? Mira en la carpeta de spam.",
+    "de": "Keine E-Mail? Schau im Spam-Ordner nach.",
+    "zh-Hans": "没有收到邮件？请查看垃圾邮件文件夹。",
+    "comment": "Web sign-up card, the code step: the line over the Send a new code link."
   },
   "Wizard_AccountSignUp": {
     "en": "Sign up to rpm",
