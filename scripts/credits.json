@@ -901,6 +901,7 @@
           "use": "Credits_Chromaprint_Use",
           "heads": [
             "desktop",
+            "iphone",
             "android"
           ]
         },
@@ -1060,6 +1061,7 @@
           "source": "https://ffmpeg.org/releases/ffmpeg-{version}.tar.xz",
           "use": "Credits_FfmpegUpload_Use",
           "heads": [
+            "iphone",
             "android"
           ]
         },

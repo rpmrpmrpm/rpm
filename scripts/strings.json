@@ -27997,5 +27997,29 @@
     "de": "Dieses Dateiformat kann auf diesem Gerät nicht abgespielt werden.",
     "zh-Hans": "此设备无法播放这种文件格式。",
     "comment": "Playback message on the phone and TV apps for a linked track whose file format the device does not decode (for example WMA). rpm has no other copy of a linked file to play instead."
+  },
+  "Upload_BackgroundTitle": {
+    "en": "Uploading to rpm cloud",
+    "fr": "Envoi vers le cloud rpm",
+    "es": "Subiendo a la nube de rpm",
+    "de": "Wird in die rpm-Cloud hochgeladen",
+    "zh-Hans": "正在上传到 rpm 云端",
+    "comment": "iPhone: title of the system progress notice while rpm uploads music from the phone and the app is not on the screen (iOS 26 and later)."
+  },
+  "Upload_BackgroundCount": {
+    "en": "{0} of {1} tracks",
+    "fr": "{0} titres sur {1}",
+    "es": "{0} de {1} canciones",
+    "de": "{0} von {1} Titeln",
+    "zh-Hans": "{0}/{1} 首曲目",
+    "comment": "iPhone: line under Upload_BackgroundTitle in the system progress notice. {0} tracks done, {1} in total."
+  },
+  "Upload_PlaylistLabel": {
+    "en": "this phone",
+    "fr": "ce téléphone",
+    "es": "este teléfono",
+    "de": "dieses Telefon",
+    "zh-Hans": "此手机",
+    "comment": "Phone apps: added in parentheses after the name of a playlist uploaded from the phone when rpm cloud already has a playlist with that name, for example 'Road trip (this phone)'. Lowercase, because it follows the name."
   }
 }
