@@ -28014,6 +28014,14 @@
     "zh-Hans": "{0}/{1} 首曲目",
     "comment": "iPhone: line under Upload_BackgroundTitle in the system progress notice. {0} tracks done, {1} in total."
   },
+  "Upload_BackgroundLocked": {
+    "en": "Continues when you open rpm",
+    "fr": "Reprend quand vous ouvrez rpm",
+    "es": "Continúa cuando abras rpm",
+    "de": "Geht weiter, wenn du rpm öffnest",
+    "zh-Hans": "打开 rpm 后继续",
+    "comment": "iPhone, the system's background task for the upload: its subtitle when the phone is locked and the task ends. The upload goes on when rpm is opened."
+  },
   "Upload_PlaylistLabel": {
     "en": "this phone",
     "fr": "ce téléphone",
@@ -28421,14 +28429,6 @@
     "de": "Die rpm-Cloud antwortet nicht. Der Upload geht weiter, sobald sie antwortet.",
     "zh-Hans": "rpm 云端没有响应。恢复响应后将继续上传。",
     "comment": "Phone apps, upload strip: rpm cloud failed on every try; the upload asks again by itself."
-  },
-  "Upload_Continuing": {
-    "en": "Continuing where it stopped",
-    "fr": "Reprise là où l'envoi s'était arrêté",
-    "es": "Continuando donde se detuvo",
-    "de": "Wird dort fortgesetzt, wo er aufgehört hat",
-    "zh-Hans": "正在从中断处继续",
-    "comment": "Phone apps, upload strip: the app was opened again and the upload goes on from the track it stopped at."
   },
   "Upload_StorageFullShort": {
     "en": "rpm cloud storage is full",
