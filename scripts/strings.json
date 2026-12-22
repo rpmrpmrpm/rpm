@@ -28534,6 +28534,14 @@
     "zh-Hans": "已完成（{0}）",
     "comment": "Phone apps, upload sheet: heading over the tracks that are in rpm cloud, with their number."
   },
+  "Upload_WaitingHeading": {
+    "en": "Waiting ({0})",
+    "fr": "En attente ({0})",
+    "es": "En espera ({0})",
+    "de": "Ausstehend ({0})",
+    "zh-Hans": "等待中（{0}）",
+    "comment": "Phone apps, upload sheet: heading over the tracks that are still to be uploaded, with their number."
+  },
   "Upload_Uploaded": {
     "en": "Uploaded",
     "fr": "Envoyée",
