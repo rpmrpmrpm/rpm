@@ -15,6 +15,7 @@ FFmpeg or Chromaprint version changes, and then run sync_media.py.
 
 Set RPM_FFMPEG and RPM_FPCALC to use other tools. Running it twice writes the same bytes.
 """
+import base64
 import hashlib
 import json
 import os
@@ -103,6 +104,13 @@ SECONDS = {name: next(float(a.split(":d=")[1].split(":")[0]) for a in make if ":
 # ITU-R BS.1770 such a 1 kHz sine measures dB LUFS.
 LOUDNESS = {"sine-23.flac": -23.0, "sine-33.flac": -33.0}
 
+# A 1x1 lossless WebP, for a cover that is neither JPEG nor PNG.
+WEBP_COVER = base64.b64decode("UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA==")
+# The type of the picture inside each file that has one. cut.mp3 is the start of cbr.mp3, so it keeps its
+# ID3 tag and the picture in it.
+PICTURES = {"cbr.mp3": "image/png", "aac.m4a": "image/png", "art.flac": "image/png", "cut.mp3": "image/png",
+            "webp.mp3": "image/webp"}
+
 
 def sha256(path: str) -> str:
     with open(path, "rb") as f:
@@ -152,6 +160,35 @@ def tags(path: str) -> dict:
             if key.lower() in TAG_KEYS and key.lower() not in read:
                 read[key.lower()] = value
     return read
+
+
+def stream(path: str) -> "dict | None":
+    """The first audio stream as FFmpeg describes it, with the same rules as rm_tags in the media module: the
+    bits are bits_per_raw_sample, else a PCM codec's sample size; the bit rate is the stream's, else the
+    file's."""
+    done = subprocess.run([FFPROBE, "-v", "error", "-select_streams", "a:0", "-show_entries",
+                           "stream=codec_name,codec_long_name,channels,sample_rate,bits_per_raw_sample,bits_per_sample,bit_rate"
+                           ":format=bit_rate", "-of", "json", path], capture_output=True, text=True)
+    if done.returncode != 0:
+        return None
+    found = json.loads(done.stdout)
+    if not found.get("streams"):
+        return None
+    audio = found["streams"][0]
+
+    def number(value) -> int:
+        try:
+            return int(value)
+        except (TypeError, ValueError):
+            return 0
+
+    bits = number(audio.get("bits_per_raw_sample"))
+    if bits <= 0 and audio.get("codec_name", "").startswith("pcm_"):
+        bits = number(audio.get("bits_per_sample"))
+    rate = number(audio.get("bit_rate")) or number(found.get("format", {}).get("bit_rate"))
+    return {"codec": audio.get("codec_long_name") or audio.get("codec_name", ""),
+            "channels": number(audio.get("channels")), "sample_rate": number(audio.get("sample_rate")),
+            "bits_per_sample": max(bits, 0), "bit_rate": rate}
 
 
 def decoded_frames(path: str) -> int:
@@ -217,6 +254,10 @@ def main() -> None:
     for name, make in CASES:
         ffmpeg(*make, *EXACT, os.path.join(OUT, name))
     with_padding(os.path.join(OUT, "vbr.mp3"), os.path.join(OUT, "shortpad.mp3"), 300)
+    with open(os.path.join(OUT, "cover.webp"), "wb") as f:
+        f.write(WEBP_COVER)
+    ffmpeg("-i", os.path.join(OUT, "cbr.mp3"), "-i", os.path.join(OUT, "cover.webp"), "-map", "0:a", "-map", "1:v",
+           "-c", "copy", "-disposition:v", "attached_pic", "-id3v2_version", "3", *EXACT, os.path.join(OUT, "webp.mp3"))
 
     with open(os.path.join(OUT, "cbr.mp3"), "rb") as f:
         whole = f.read()
@@ -237,11 +278,9 @@ def main() -> None:
     work = os.path.join(OUT, ".canonical")
     os.makedirs(work)
     files = {}
-    # cut.mp3 is the start of cbr.mp3, so it keeps its ID3 tag and the picture in it.
-    pictures = {"cbr.mp3", "aac.m4a", "art.flac", "cut.mp3"}
     for name in sorted(os.listdir(OUT)):
         path = os.path.join(OUT, name)
-        if name == "cover.png" or name == "expected.json" or not os.path.isfile(path):
+        if name in ("cover.png", "cover.webp", "expected.json") or not os.path.isfile(path):
             continue
         entry = {}
         if name.endswith(".raw.mp3"):
@@ -251,6 +290,8 @@ def main() -> None:
         made = canonical(path, os.path.join(work, name))
         entry["canonical_sha256"] = sha256(made) if made else None
         entry["canonical_size"] = os.path.getsize(made) if made else None
+        if made:
+            entry["stream"] = stream(path)
         if made and name not in LOUDNESS:
             if name in UNTRIMMED:
                 entry["frames_44100"] = decoded_frames(path)
@@ -258,7 +299,7 @@ def main() -> None:
                 entry["frames_44100"] = round(SECONDS[name] * RATE)
             entry["fingerprint"] = fingerprint(path)
             entry["tags"] = tags(path)
-            entry["picture_mime"] = "image/png" if name in pictures else None
+            entry["picture_mime"] = PICTURES.get(name)
         files[name] = entry
     shutil.rmtree(work)
 
