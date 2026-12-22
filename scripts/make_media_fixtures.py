@@ -237,7 +237,8 @@ def main() -> None:
     work = os.path.join(OUT, ".canonical")
     os.makedirs(work)
     files = {}
-    pictures = {"cbr.mp3", "aac.m4a", "art.flac"}
+    # cut.mp3 is the start of cbr.mp3, so it keeps its ID3 tag and the picture in it.
+    pictures = {"cbr.mp3", "aac.m4a", "art.flac", "cut.mp3"}
     for name in sorted(os.listdir(OUT)):
         path = os.path.join(OUT, name)
         if name == "cover.png" or name == "expected.json" or not os.path.isfile(path):
