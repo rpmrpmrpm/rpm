@@ -28008,8 +28008,8 @@
   },
   "Upload_BackgroundCount": {
     "en": "{0} of {1} tracks",
-    "fr": "{0} titres sur {1}",
-    "es": "{0} de {1} canciones",
+    "fr": "{0} pistes sur {1}",
+    "es": "{0} de {1} pistas",
     "de": "{0} von {1} Titeln",
     "zh-Hans": "{0}/{1} 首曲目",
     "comment": "iPhone: line under Upload_BackgroundTitle in the system progress notice. {0} tracks done, {1} in total."
