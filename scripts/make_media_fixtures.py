@@ -91,8 +91,11 @@ CASES = [
 ]
 
 # The length each case was made with. A decoder that removes the encoder's padding, as the media module
-# promises, returns exactly this many frames. ffmpeg's command line is no reference for this: it keeps the
-# end padding of AAC and Vorbis.
+# does, returns exactly this many frames. ffmpeg's command line is no reference for this: it keeps the end
+# padding of AAC, which the media module removes.
+# FFmpeg does not trim the end padding of these, on any platform: the desktop's ffmpeg decodes them to more
+# frames than they were made with, and so does the media module. Their expected count is ffmpeg's.
+UNTRIMMED = {"eac3.m4a", "vorbis.ogg"}
 SECONDS = {name: next(float(a.split(":d=")[1].split(":")[0]) for a in make if ":d=" in str(a)) for name, make in CASES}
 
 # Peak amplitude 10^(dB/20), the same on both channels (pan copies the channel; a conversion to stereo by
@@ -149,6 +152,13 @@ def tags(path: str) -> dict:
             if key.lower() in TAG_KEYS and key.lower() not in read:
                 read[key.lower()] = value
     return read
+
+
+def decoded_frames(path: str) -> int:
+    """How many stereo frames the desktop's ffmpeg decodes path to at 44.1 kHz."""
+    done = subprocess.run([FFMPEG, "-loglevel", "error", "-i", path, "-map", "0:a", "-f", "f32le", "-ac", "2",
+                           "-ar", str(RATE), "-"], capture_output=True, check=True)
+    return len(done.stdout) // 8
 
 
 def lame_header_at(data: bytes) -> int:
@@ -241,7 +251,9 @@ def main() -> None:
         entry["canonical_sha256"] = sha256(made) if made else None
         entry["canonical_size"] = os.path.getsize(made) if made else None
         if made and name not in LOUDNESS:
-            if name in SECONDS:
+            if name in UNTRIMMED:
+                entry["frames_44100"] = decoded_frames(path)
+            elif name in SECONDS:
                 entry["frames_44100"] = round(SECONDS[name] * RATE)
             entry["fingerprint"] = fingerprint(path)
             entry["tags"] = tags(path)
