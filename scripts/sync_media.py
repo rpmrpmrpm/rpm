@@ -8,11 +8,13 @@ same files natively, from copies in their own repos:
     rpm-web/native/*          ->  rpm-apple/RPM.iOS/Modules/RPMMedia/native/
                                   rpm-android/RPM.Android/media/src/main/cpp/native/
     rpm/media/fixtures/*      ->  rpm-apple/RPM.iOS/Modules/RPMMedia/Tests/RPMMediaTests/Fixtures/
+                                  rpm-apple/RPM.iOS/Modules/RPMUpload/Tests/RPMUploadTests/Fixtures/
                                   rpm-android/RPM.Android/media/src/androidTest/assets/fixtures/
+    rpm/media/tag-fixtures/*  ->  rpm-apple/RPM.iOS/Modules/RPMUpload/Tests/RPMUploadTests/TagFixtures/
 
 Each copied source file gets a first line that says where it comes from. A file that is no longer in the
 source is removed from the copies. Never edit the copies: change the original and run this script.
-The fixtures are written by scripts/make_media_fixtures.py.
+The fixtures are written by scripts/make_media_fixtures.py, the tag fixtures by scripts/make_tag_fixtures.py.
 """
 import os
 import sys
@@ -21,12 +23,15 @@ import workspace
 
 NATIVE = os.path.join(workspace.PARENT, "rpm-web", "native")
 FIXTURES = os.path.join(workspace.ROOT, "media", "fixtures")
+TAG_FIXTURES = os.path.join(workspace.ROOT, "media", "tag-fixtures")
 
 TARGETS = [
     (NATIVE, ["RPM.iOS", "Modules", "RPMMedia", "native"], True),
     (NATIVE, ["RPM.Android", "media", "src", "main", "cpp", "native"], True),
     (FIXTURES, ["RPM.iOS", "Modules", "RPMMedia", "Tests", "RPMMediaTests", "Fixtures"], False),
+    (FIXTURES, ["RPM.iOS", "Modules", "RPMUpload", "Tests", "RPMUploadTests", "Fixtures"], False),
     (FIXTURES, ["RPM.Android", "media", "src", "androidTest", "assets", "fixtures"], False),
+    (TAG_FIXTURES, ["RPM.iOS", "Modules", "RPMUpload", "Tests", "RPMUploadTests", "TagFixtures"], False),
 ]
 
 COMMENT = {".c": "//", ".cpp": "//", ".h": "//", ".txt": "#"}
