@@ -900,7 +900,8 @@
           "source": "https://github.com/acoustid/chromaprint/tree/v{version}",
           "use": "Credits_Chromaprint_Use",
           "heads": [
-            "desktop"
+            "desktop",
+            "android"
           ]
         },
         {
@@ -1042,6 +1043,22 @@
           "url": "https://ffmpeg.org",
           "source": "https://ffmpeg.org/releases/ffmpeg-{version}.tar.xz",
           "use": "Credits_FfmpegAndroid_Use",
+          "heads": [
+            "android"
+          ]
+        },
+        {
+          "id": "FfmpegUpload",
+          "name": "FFmpeg",
+          "version_from": "FFMPEG_VERSION",
+          "detail": "inside rpm's media module",
+          "license": [
+            "LGPL-2.1-or-later"
+          ],
+          "copyright": "Copyright (c) 2000-2026 the FFmpeg developers",
+          "url": "https://ffmpeg.org",
+          "source": "https://ffmpeg.org/releases/ffmpeg-{version}.tar.xz",
+          "use": "Credits_FfmpegUpload_Use",
           "heads": [
             "android"
           ]
