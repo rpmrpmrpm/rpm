@@ -28054,6 +28054,54 @@
     "zh-Hans": "你购买的歌曲和从电脑同步的歌曲",
     "comment": "Phone apps: line under Upload_LibraryTile, saying what the music library holds."
   },
+  "Upload_LibraryUnreadable": {
+    "en": "The music library could not be read.",
+    "fr": "La bibliothèque musicale n'a pas pu être lue.",
+    "es": "No se pudo leer la biblioteca de música.",
+    "de": "Die Musikmediathek konnte nicht gelesen werden.",
+    "zh-Hans": "无法读取音乐资料库。",
+    "comment": "Phone apps: on Upload_LibraryTile and in the upload picker when reading the phone's music library failed. Shown with Rpm_Library_Retry in the picker."
+  },
+  "Upload_LibraryNoSongs": {
+    "en": "The music library on this phone has no songs.",
+    "fr": "La bibliothèque musicale de ce téléphone ne contient aucun titre.",
+    "es": "La biblioteca de música de este teléfono no tiene canciones.",
+    "de": "Die Musikmediathek auf diesem Telefon enthält keine Songs.",
+    "zh-Hans": "这台手机的音乐资料库中没有歌曲。",
+    "comment": "Phone apps, upload picker: the Albums and Songs tabs when the phone's music library has no songs at all."
+  },
+  "Upload_NoPlaylists": {
+    "en": "The music library on this phone has no playlists.",
+    "fr": "La bibliothèque musicale de ce téléphone ne contient aucune playlist.",
+    "es": "La biblioteca de música de este teléfono no tiene listas de reproducción.",
+    "de": "Die Musikmediathek auf diesem Telefon enthält keine Playlists.",
+    "zh-Hans": "这台手机的音乐资料库中没有播放列表。",
+    "comment": "Phone apps, upload picker: the Playlists tab when the music library has no playlists."
+  },
+  "Upload_PlaylistsUnreadable": {
+    "en": "The playlists could not be read.",
+    "fr": "Les playlists n'ont pas pu être lues.",
+    "es": "No se pudieron leer las listas de reproducción.",
+    "de": "Die Playlists konnten nicht gelesen werden.",
+    "zh-Hans": "无法读取播放列表。",
+    "comment": "Phone apps, upload picker: the Playlists tab when reading the music library's playlists failed."
+  },
+  "Upload_FilesUnreadable": {
+    "en": "The picked files could not be opened.",
+    "fr": "Les fichiers choisis n'ont pas pu être ouverts.",
+    "es": "No se pudieron abrir los archivos elegidos.",
+    "de": "Die ausgewählten Dateien konnten nicht geöffnet werden.",
+    "zh-Hans": "无法打开所选文件。",
+    "comment": "Phone apps, Add music sheet: on Upload_FilesTile when the files or folders picked with the system's file picker could not be opened."
+  },
+  "Upload_FilesNone": {
+    "en": "None of the picked files can be uploaded.",
+    "fr": "Aucun des fichiers choisis ne peut être envoyé.",
+    "es": "Ninguno de los archivos elegidos se puede subir.",
+    "de": "Keine der ausgewählten Dateien kann hochgeladen werden.",
+    "zh-Hans": "所选文件都无法上传。",
+    "comment": "Phone apps, Add music sheet: on Upload_FilesTile when the picked files and folders hold no audio that rpm cloud can store."
+  },
   "Upload_LibraryAccess": {
     "en": "rpm needs access to your music library to see what can be uploaded.",
     "fr": "rpm a besoin d'accéder à votre bibliothèque musicale pour voir ce qui peut être envoyé.",
