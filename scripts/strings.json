@@ -28021,5 +28021,621 @@
     "de": "dieses Telefon",
     "zh-Hans": "此手机",
     "comment": "Phone apps: added in parentheses after the name of a playlist uploaded from the phone when rpm cloud already has a playlist with that name, for example 'Road trip (this phone)'. Lowercase, because it follows the name."
+  },
+  "Upload_SetupTitle": {
+    "en": "Add your music",
+    "fr": "Ajoutez votre musique",
+    "es": "Añade tu música",
+    "de": "Füge deine Musik hinzu",
+    "zh-Hans": "添加你的音乐",
+    "comment": "Phone apps, welcome: title of the step that offers to upload the music on the phone to rpm cloud."
+  },
+  "Upload_SetupLine": {
+    "en": "Upload the music on this phone to rpm cloud, and it plays on all your devices.",
+    "fr": "Envoyez la musique de ce téléphone vers le cloud rpm, et elle sera lue sur tous vos appareils.",
+    "es": "Sube la música de este teléfono a la nube de rpm y se reproducirá en todos tus dispositivos.",
+    "de": "Lade die Musik auf diesem Telefon in die rpm-Cloud hoch, dann spielt sie auf all deinen Geräten.",
+    "zh-Hans": "将此手机上的音乐上传到 rpm 云端，即可在你的所有设备上播放。",
+    "comment": "Phone apps, welcome: line under Upload_SetupTitle."
+  },
+  "Upload_LibraryTile": {
+    "en": "Music on this phone",
+    "fr": "Musique sur ce téléphone",
+    "es": "Música en este teléfono",
+    "de": "Musik auf diesem Telefon",
+    "zh-Hans": "此手机上的音乐",
+    "comment": "Phone apps: the phone's music library as a source to upload from. On the welcome step, the Add music sheet and the upload strip. Never name the platform."
+  },
+  "Upload_LibraryTileLine": {
+    "en": "Songs you bought and songs synced from a computer",
+    "fr": "Titres achetés et titres synchronisés depuis un ordinateur",
+    "es": "Canciones que compraste y canciones sincronizadas desde un ordenador",
+    "de": "Gekaufte Songs und Songs, die von einem Computer synchronisiert wurden",
+    "zh-Hans": "你购买的歌曲和从电脑同步的歌曲",
+    "comment": "Phone apps: line under Upload_LibraryTile, saying what the music library holds."
+  },
+  "Upload_LibraryAccess": {
+    "en": "rpm needs access to your music library to see what can be uploaded.",
+    "fr": "rpm a besoin d'accéder à votre bibliothèque musicale pour voir ce qui peut être envoyé.",
+    "es": "rpm necesita acceso a tu biblioteca de música para ver qué se puede subir.",
+    "de": "rpm braucht Zugriff auf deine Musikmediathek, um zu sehen, was hochgeladen werden kann.",
+    "zh-Hans": "rpm 需要访问你的音乐资料库，才能查看可以上传的内容。",
+    "comment": "Phone apps: on Upload_LibraryTile before the person has allowed access to the music library."
+  },
+  "Upload_AllowAccess": {
+    "en": "Allow access",
+    "fr": "Autoriser l'accès",
+    "es": "Permitir acceso",
+    "de": "Zugriff erlauben",
+    "zh-Hans": "允许访问",
+    "comment": "Phone apps: key on Upload_LibraryTile that asks the system for access to the music library, or opens the app's settings when access was refused."
+  },
+  "Upload_TracksSize": {
+    "en": "{0} tracks ({1})",
+    "fr": "{0} pistes ({1})",
+    "es": "{0} pistas ({1})",
+    "de": "{0} Titel ({1})",
+    "zh-Hans": "{0} 首曲目（{1}）",
+    "comment": "Phone apps: tracks that can be uploaded and their size, on the welcome step and in the picker's footer. {0} is the number of tracks, {1} a size such as 6.2 GB."
+  },
+  "Upload_TracksSizeOne": {
+    "en": "1 track ({0})",
+    "fr": "1 piste ({0})",
+    "es": "1 pista ({0})",
+    "de": "1 Titel ({0})",
+    "zh-Hans": "1 首曲目（{0}）",
+    "comment": "Phone apps: Upload_TracksSize for one track. {0} is its size."
+  },
+  "Upload_ProtectedCount": {
+    "en": "{0} tracks are from Apple Music and can't be uploaded.",
+    "fr": "{0} pistes viennent d'Apple Music et ne peuvent pas être envoyées.",
+    "es": "{0} pistas son de Apple Music y no se pueden subir.",
+    "de": "{0} Titel stammen aus Apple Music und können nicht hochgeladen werden.",
+    "zh-Hans": "{0} 首曲目来自 Apple Music，无法上传。",
+    "comment": "iPhone only: on Upload_LibraryTile, the songs of an Apple Music subscription, which no app can read."
+  },
+  "Upload_ProtectedCountOne": {
+    "en": "1 track is from Apple Music and can't be uploaded.",
+    "fr": "1 piste vient d'Apple Music et ne peut pas être envoyée.",
+    "es": "1 pista es de Apple Music y no se puede subir.",
+    "de": "1 Titel stammt aus Apple Music und kann nicht hochgeladen werden.",
+    "zh-Hans": "1 首曲目来自 Apple Music，无法上传。",
+    "comment": "iPhone only: Upload_ProtectedCount for one track."
+  },
+  "Upload_NotDownloadedCount": {
+    "en": "{0} tracks are not downloaded to this phone. Download them in the Music app, and rpm offers to upload them.",
+    "fr": "{0} pistes ne sont pas téléchargées sur ce téléphone. Téléchargez-les dans l'app Musique, et rpm vous proposera de les envoyer.",
+    "es": "{0} pistas no están descargadas en este teléfono. Descárgalas en la app Música y rpm te ofrecerá subirlas.",
+    "de": "{0} Titel sind nicht auf dieses Telefon geladen. Lade sie in der Musik-App, dann bietet rpm an, sie hochzuladen.",
+    "zh-Hans": "{0} 首曲目未下载到此手机。在“音乐”App 中下载后，rpm 会提示你上传。",
+    "comment": "iPhone only: on Upload_LibraryTile, songs of the person's cloud music library that are not on the phone. 'the Music app' is Apple's Music app."
+  },
+  "Upload_NotDownloadedCountOne": {
+    "en": "1 track is not downloaded to this phone. Download it in the Music app, and rpm offers to upload it.",
+    "fr": "1 piste n'est pas téléchargée sur ce téléphone. Téléchargez-la dans l'app Musique, et rpm vous proposera de l'envoyer.",
+    "es": "1 pista no está descargada en este teléfono. Descárgala en la app Música y rpm te ofrecerá subirla.",
+    "de": "1 Titel ist nicht auf dieses Telefon geladen. Lade ihn in der Musik-App, dann bietet rpm an, ihn hochzuladen.",
+    "zh-Hans": "1 首曲目未下载到此手机。在“音乐”App 中下载后，rpm 会提示你上传。",
+    "comment": "iPhone only: Upload_NotDownloadedCount for one track."
+  },
+  "Upload_OpenMusic": {
+    "en": "Open Music",
+    "fr": "Ouvrir Musique",
+    "es": "Abrir Música",
+    "de": "Musik öffnen",
+    "zh-Hans": "打开“音乐”",
+    "comment": "iPhone only: key beside Upload_NotDownloadedCount that opens Apple's Music app."
+  },
+  "Upload_FilesTile": {
+    "en": "Other music on this phone",
+    "fr": "Autre musique sur ce téléphone",
+    "es": "Otra música en este teléfono",
+    "de": "Andere Musik auf diesem Telefon",
+    "zh-Hans": "此手机上的其他音乐",
+    "comment": "Phone apps: audio files the person picks with the system's file picker, as a source to upload from. Never name the platform."
+  },
+  "Upload_FilesTileLine": {
+    "en": "Downloads and other audio files, for example from Bandcamp or a USB drive",
+    "fr": "Téléchargements et autres fichiers audio, par exemple de Bandcamp ou d'une clé USB",
+    "es": "Descargas y otros archivos de audio, por ejemplo de Bandcamp o de una memoria USB",
+    "de": "Downloads und andere Audiodateien, zum Beispiel von Bandcamp oder einem USB-Stick",
+    "zh-Hans": "下载的文件和其他音频文件，例如来自 Bandcamp 或 U 盘",
+    "comment": "Phone apps: line under Upload_FilesTile."
+  },
+  "Upload_UsedAfter": {
+    "en": "{0} of {1} used after this upload",
+    "fr": "{0} sur {1} utilisés après cet envoi",
+    "es": "{0} de {1} usados después de esta subida",
+    "de": "{0} von {1} belegt nach diesem Upload",
+    "zh-Hans": "本次上传后已使用 {0} / {1}",
+    "comment": "Phone apps, welcome: rpm cloud storage after the picked music is uploaded. {0} and {1} are sizes such as 6.2 GB and 25 GB."
+  },
+  "Upload_ContinuesLine": {
+    "en": "The upload continues while you finish setting up, and when you leave the app.",
+    "fr": "L'envoi continue pendant que vous terminez la configuration, et quand vous quittez l'app.",
+    "es": "La subida continúa mientras terminas la configuración y cuando sales de la app.",
+    "de": "Der Upload läuft weiter, während du die Einrichtung abschließt und wenn du die App verlässt.",
+    "zh-Hans": "完成设置时以及离开 App 后，上传会继续进行。",
+    "comment": "Phone apps, welcome: line above the upload key."
+  },
+  "Upload_UploadCount": {
+    "en": "Upload {0} tracks",
+    "fr": "Envoyer {0} pistes",
+    "es": "Subir {0} pistas",
+    "de": "{0} Titel hochladen",
+    "zh-Hans": "上传 {0} 首曲目",
+    "comment": "Phone apps, welcome: the primary key that starts the upload."
+  },
+  "Upload_UploadCountOne": {
+    "en": "Upload 1 track",
+    "fr": "Envoyer 1 piste",
+    "es": "Subir 1 pista",
+    "de": "1 Titel hochladen",
+    "zh-Hans": "上传 1 首曲目",
+    "comment": "Phone apps, welcome: Upload_UploadCount for one track."
+  },
+  "Upload_Upload": {
+    "en": "Upload",
+    "fr": "Envoyer",
+    "es": "Subir",
+    "de": "Hochladen",
+    "zh-Hans": "上传",
+    "comment": "Phone apps: key that starts an upload to rpm cloud, in the picker and on the new-music card."
+  },
+  "Upload_PickAll": {
+    "en": "All",
+    "fr": "Tout",
+    "es": "Todo",
+    "de": "Alle",
+    "zh-Hans": "全选",
+    "comment": "Phone apps, upload picker: key that ticks everything in the list shown. A press, not a sentence."
+  },
+  "Upload_SpinWaitingLine": {
+    "en": "Your first song is on its way to rpm cloud. When it is in, press play, and we'll show you around the player while it plays.",
+    "fr": "Votre premier titre est en route vers le cloud rpm. Quand il y est, appuyez sur lecture, et nous vous ferons visiter le lecteur pendant qu'il joue.",
+    "es": "Tu primera canción va camino de la nube de rpm. Cuando llegue, pulsa reproducir y te mostraremos el reproductor mientras suena.",
+    "de": "Dein erster Song ist auf dem Weg in die rpm-Cloud. Wenn er da ist, tippe auf Wiedergabe, und wir zeigen dir den Player, während er läuft.",
+    "zh-Hans": "你的第一首歌正在上传到 rpm 云端。上传完成后点按播放，我们会在播放时带你了解播放器。",
+    "comment": "Phone apps, welcome, last step: line under the title while the person's first song is still being uploaded."
+  },
+  "Upload_SpinWaitingCover": {
+    "en": "Your first song is almost ready",
+    "fr": "Votre premier titre est presque prêt",
+    "es": "Tu primera canción está casi lista",
+    "de": "Dein erster Song ist fast bereit",
+    "zh-Hans": "你的第一首歌即将就绪",
+    "comment": "Phone apps, welcome, last step: under the progress ring where the cover shows once the song is in."
+  },
+  "Upload_AddMusic": {
+    "en": "Add music",
+    "fr": "Ajouter de la musique",
+    "es": "Añadir música",
+    "de": "Musik hinzufügen",
+    "zh-Hans": "添加音乐",
+    "comment": "Phone apps: title of the Add music sheet, the collection's + key, and the key on the empty collection."
+  },
+  "Upload_CanBeUploaded": {
+    "en": "{0} tracks can be uploaded",
+    "fr": "{0} pistes peuvent être envoyées",
+    "es": "Se pueden subir {0} pistas",
+    "de": "{0} Titel können hochgeladen werden",
+    "zh-Hans": "可以上传 {0} 首曲目",
+    "comment": "Phone apps, Add music sheet: line under Upload_LibraryTile."
+  },
+  "Upload_CanBeUploadedOne": {
+    "en": "1 track can be uploaded",
+    "fr": "1 piste peut être envoyée",
+    "es": "Se puede subir 1 pista",
+    "de": "1 Titel kann hochgeladen werden",
+    "zh-Hans": "可以上传 1 首曲目",
+    "comment": "Phone apps, Add music sheet: Upload_CanBeUploaded for one track."
+  },
+  "Upload_ComputerLine": {
+    "en": "To upload a whole library from a computer, install rpm there and sign in with this account.",
+    "fr": "Pour envoyer toute une bibliothèque depuis un ordinateur, installez rpm dessus et connectez-vous avec ce compte.",
+    "es": "Para subir una biblioteca entera desde un ordenador, instala rpm allí e inicia sesión con esta cuenta.",
+    "de": "Um eine ganze Mediathek von einem Computer hochzuladen, installiere dort rpm und melde dich mit diesem Konto an.",
+    "zh-Hans": "要从电脑上传整个音乐库，请在电脑上安装 rpm 并用此账户登录。",
+    "comment": "Phone apps, Add music sheet: line pointing to rpm on a computer."
+  },
+  "Upload_GetForComputer": {
+    "en": "Get rpm for your computer",
+    "fr": "Obtenir rpm pour votre ordinateur",
+    "es": "Consigue rpm para tu ordenador",
+    "de": "rpm für deinen Computer holen",
+    "zh-Hans": "获取电脑版 rpm",
+    "comment": "Phone apps, Add music sheet: key that opens the rpm website's download page."
+  },
+  "Upload_TabAlbums": {
+    "en": "Albums",
+    "fr": "Albums",
+    "es": "Álbumes",
+    "de": "Alben",
+    "zh-Hans": "专辑",
+    "comment": "Phone apps, upload picker: tab of the library's albums."
+  },
+  "Upload_TabPlaylists": {
+    "en": "Playlists",
+    "fr": "Listes de lecture",
+    "es": "Listas de reproducción",
+    "de": "Wiedergabelisten",
+    "zh-Hans": "播放列表",
+    "comment": "Phone apps, upload picker: tab of the library's playlists."
+  },
+  "Upload_TabSongs": {
+    "en": "Songs",
+    "fr": "Morceaux",
+    "es": "Canciones",
+    "de": "Songs",
+    "zh-Hans": "歌曲",
+    "comment": "Phone apps, upload picker: tab of every song."
+  },
+  "Upload_NameCount": {
+    "en": "{0}, {1} tracks",
+    "fr": "{0}, {1} pistes",
+    "es": "{0}, {1} pistas",
+    "de": "{0}, {1} Titel",
+    "zh-Hans": "{0}，{1} 首曲目",
+    "comment": "Phone apps: a name and a number of tracks. In the upload picker {0} is an album's artist; on the upload strip it is the source, such as Upload_LibraryTile."
+  },
+  "Upload_NameCountOne": {
+    "en": "{0}, 1 track",
+    "fr": "{0}, 1 piste",
+    "es": "{0}, 1 pista",
+    "de": "{0}, 1 Titel",
+    "zh-Hans": "{0}，1 首曲目",
+    "comment": "Phone apps: Upload_NameCount for one track."
+  },
+  "Upload_CannotCount": {
+    "en": "{0} tracks can't be uploaded: {1} are from Apple Music, {2} are not downloaded to this phone.",
+    "fr": "{0} pistes ne peuvent pas être envoyées : {1} viennent d'Apple Music, {2} ne sont pas téléchargées sur ce téléphone.",
+    "es": "No se pueden subir {0} pistas: {1} son de Apple Music y {2} no están descargadas en este teléfono.",
+    "de": "{0} Titel können nicht hochgeladen werden: {1} stammen aus Apple Music, {2} sind nicht auf dieses Telefon geladen.",
+    "zh-Hans": "{0} 首曲目无法上传：{1} 首来自 Apple Music，{2} 首未下载到此手机。",
+    "comment": "iPhone only, upload picker: row that explains the songs that are left out. Shown when both kinds are there; otherwise Upload_ProtectedCount or Upload_NotDownloadedCount."
+  },
+  "Upload_AlbumsPicked": {
+    "en": "{0} albums picked",
+    "fr": "{0} albums choisis",
+    "es": "{0} álbumes elegidos",
+    "de": "{0} Alben ausgewählt",
+    "zh-Hans": "已选 {0} 张专辑",
+    "comment": "Phone apps, upload picker footer: albums with every track ticked."
+  },
+  "Upload_AlbumsPickedOne": {
+    "en": "1 album picked",
+    "fr": "1 album choisi",
+    "es": "1 álbum elegido",
+    "de": "1 Album ausgewählt",
+    "zh-Hans": "已选 1 张专辑",
+    "comment": "Phone apps, upload picker footer: Upload_AlbumsPicked for one album."
+  },
+  "Upload_Arriving": {
+    "en": "Your music is being uploaded. Albums appear here as their tracks finish.",
+    "fr": "Votre musique est en cours d'envoi. Les albums apparaissent ici à mesure que leurs pistes sont envoyées.",
+    "es": "Tu música se está subiendo. Los álbumes aparecen aquí a medida que terminan sus pistas.",
+    "de": "Deine Musik wird hochgeladen. Alben erscheinen hier, sobald ihre Titel fertig sind.",
+    "zh-Hans": "正在上传你的音乐。专辑的曲目上传完成后会显示在这里。",
+    "comment": "Phone apps: the empty collection while an upload from the phone runs and no track is in yet."
+  },
+  "Upload_EmptyPhone": {
+    "en": "Nothing here yet. Add music from this phone, or upload your library from rpm on your computer.",
+    "fr": "Rien ici pour l'instant. Ajoutez de la musique depuis ce téléphone, ou envoyez votre bibliothèque depuis rpm sur votre ordinateur.",
+    "es": "Aquí no hay nada todavía. Añade música desde este teléfono o sube tu biblioteca desde rpm en tu ordenador.",
+    "de": "Hier ist noch nichts. Füge Musik von diesem Telefon hinzu oder lade deine Mediathek aus rpm auf deinem Computer hoch.",
+    "zh-Hans": "这里还没有内容。从此手机添加音乐，或在电脑上用 rpm 上传你的音乐库。",
+    "comment": "Phone apps: the album wall when the person's own collection has no music, above an Add music key. The TV apps keep Rpm_Library_Empty."
+  },
+  "Upload_AlbumProgress": {
+    "en": "{0} of {1} tracks",
+    "fr": "{0} pistes sur {1}",
+    "es": "{0} de {1} pistas",
+    "de": "{0} von {1} Titeln",
+    "zh-Hans": "{0}/{1} 首曲目",
+    "comment": "Phone apps, album wall: second line of an album whose tracks are still being uploaded. {0} uploaded, {1} picked."
+  },
+  "Upload_AlbumProgressOne": {
+    "en": "{0} of 1 track",
+    "fr": "{0} piste sur 1",
+    "es": "{0} de 1 pista",
+    "de": "{0} von 1 Titel",
+    "zh-Hans": "{0}/1 首曲目",
+    "comment": "Phone apps, album wall: Upload_AlbumProgress when one track of the album was picked."
+  },
+  "Upload_TapToContinue": {
+    "en": "Tap play to continue",
+    "fr": "Appuyez sur lecture pour continuer",
+    "es": "Pulsa reproducir para continuar",
+    "de": "Tippe auf Wiedergabe, um fortzufahren",
+    "zh-Hans": "点按播放以继续",
+    "comment": "Phone apps, upload strip: second line while the person has paused the upload."
+  },
+  "Upload_WaitingWifi": {
+    "en": "Waiting for Wi-Fi",
+    "fr": "En attente du Wi-Fi",
+    "es": "Esperando una red Wi-Fi",
+    "de": "Warten auf WLAN",
+    "zh-Hans": "正在等待 Wi-Fi",
+    "comment": "Phone apps, upload strip: the phone is on mobile data and uploads over mobile data are off."
+  },
+  "Upload_WaitingNetwork": {
+    "en": "Waiting for a connection",
+    "fr": "En attente d'une connexion",
+    "es": "Esperando conexión",
+    "de": "Warten auf eine Verbindung",
+    "zh-Hans": "正在等待网络连接",
+    "comment": "Phone apps, upload strip: the phone is offline."
+  },
+  "Upload_WaitingService": {
+    "en": "rpm cloud is not answering. The upload continues when it does.",
+    "fr": "Le cloud rpm ne répond pas. L'envoi reprendra dès qu'il répondra.",
+    "es": "La nube de rpm no responde. La subida continuará cuando responda.",
+    "de": "Die rpm-Cloud antwortet nicht. Der Upload geht weiter, sobald sie antwortet.",
+    "zh-Hans": "rpm 云端没有响应。恢复响应后将继续上传。",
+    "comment": "Phone apps, upload strip: rpm cloud failed on every try; the upload asks again by itself."
+  },
+  "Upload_Continuing": {
+    "en": "Continuing where it stopped",
+    "fr": "Reprise là où l'envoi s'était arrêté",
+    "es": "Continuando donde se detuvo",
+    "de": "Wird dort fortgesetzt, wo er aufgehört hat",
+    "zh-Hans": "正在从中断处继续",
+    "comment": "Phone apps, upload strip: the app was opened again and the upload goes on from the track it stopped at."
+  },
+  "Upload_StorageFullShort": {
+    "en": "rpm cloud storage is full",
+    "fr": "Le stockage cloud rpm est plein",
+    "es": "El almacenamiento en la nube de rpm está lleno",
+    "de": "Der rpm-Cloud-Speicher ist voll",
+    "zh-Hans": "rpm 云存储空间已满",
+    "comment": "Phone apps, upload strip: first line when the next track does not fit in rpm cloud."
+  },
+  "Upload_FailedTap": {
+    "en": "{0} could not be uploaded. Tap to see why.",
+    "fr": "{0} pistes n'ont pas pu être envoyées. Appuyez pour voir pourquoi.",
+    "es": "No se pudieron subir {0} pistas. Toca para ver por qué.",
+    "de": "{0} Titel konnten nicht hochgeladen werden. Tippe, um den Grund zu sehen.",
+    "zh-Hans": "{0} 首曲目无法上传。点按查看原因。",
+    "comment": "Phone apps, upload strip: second line when the upload finished and some tracks failed. {0} is the number of tracks."
+  },
+  "Upload_FailedTapOne": {
+    "en": "1 could not be uploaded. Tap to see why.",
+    "fr": "1 piste n'a pas pu être envoyée. Appuyez pour voir pourquoi.",
+    "es": "No se pudo subir 1 pista. Toca para ver por qué.",
+    "de": "1 Titel konnte nicht hochgeladen werden. Tippe, um den Grund zu sehen.",
+    "zh-Hans": "1 首曲目无法上传。点按查看原因。",
+    "comment": "Phone apps, upload strip: Upload_FailedTap for one track."
+  },
+  "Upload_SizeLeft": {
+    "en": "{0} of {1}, about {2} left",
+    "fr": "{0} sur {1}, il reste environ {2}",
+    "es": "{0} de {1}, quedan aproximadamente {2}",
+    "de": "{0} von {1}, noch etwa {2}",
+    "zh-Hans": "{0} / {1}，还剩约 {2}",
+    "comment": "Phone apps, upload sheet: sizes sent and to send, and the time left. {0} and {1} are sizes such as 2.1 GB, {2} a time such as 35 minutes."
+  },
+  "Upload_SizeOf": {
+    "en": "{0} of {1}",
+    "fr": "{0} sur {1}",
+    "es": "{0} de {1}",
+    "de": "{0} von {1}",
+    "zh-Hans": "{0} / {1}",
+    "comment": "Phone apps, upload sheet: Upload_SizeLeft before the time left is known. {0} and {1} are sizes."
+  },
+  "Upload_Stop": {
+    "en": "Stop upload",
+    "fr": "Arrêter l'envoi",
+    "es": "Detener subida",
+    "de": "Upload beenden",
+    "zh-Hans": "停止上传",
+    "comment": "Phone apps, upload sheet: key that stops the upload, and the key that confirms it."
+  },
+  "Upload_StopAsk": {
+    "en": "Stop the upload?",
+    "fr": "Arrêter l'envoi ?",
+    "es": "¿Detener la subida?",
+    "de": "Upload beenden?",
+    "zh-Hans": "要停止上传吗？",
+    "comment": "Phone apps, upload sheet: title of the question after Upload_Stop."
+  },
+  "Upload_StopAskLine": {
+    "en": "Tracks that are in rpm cloud stay there. The others are not uploaded.",
+    "fr": "Les pistes déjà dans le cloud rpm y restent. Les autres ne sont pas envoyées.",
+    "es": "Las pistas que ya están en la nube de rpm se quedan allí. Las demás no se suben.",
+    "de": "Titel, die schon in der rpm-Cloud sind, bleiben dort. Die anderen werden nicht hochgeladen.",
+    "zh-Hans": "已在 rpm 云端的曲目会保留。其余曲目不会上传。",
+    "comment": "Phone apps, upload sheet: line under Upload_StopAsk."
+  },
+  "Upload_MobileData": {
+    "en": "Upload on mobile data",
+    "fr": "Envoyer avec les données mobiles",
+    "es": "Subir con datos móviles",
+    "de": "Über mobile Daten hochladen",
+    "zh-Hans": "使用蜂窝数据上传",
+    "comment": "Phone apps: switch in the upload sheet and in Settings under rpm cloud. Off by default."
+  },
+  "Upload_MobileDataOff": {
+    "en": "Off: the upload waits for Wi-Fi.",
+    "fr": "Désactivé : l'envoi attend le Wi-Fi.",
+    "es": "Desactivado: la subida espera a una red Wi-Fi.",
+    "de": "Aus: Der Upload wartet auf WLAN.",
+    "zh-Hans": "关闭：上传会等待 Wi-Fi。",
+    "comment": "Phone apps: line under Upload_MobileData while it is off."
+  },
+  "Upload_Now": {
+    "en": "Now",
+    "fr": "En cours",
+    "es": "Ahora",
+    "de": "Jetzt",
+    "zh-Hans": "当前",
+    "comment": "Phone apps, upload sheet: heading over the track being uploaded."
+  },
+  "Upload_CouldNot": {
+    "en": "Could not be uploaded ({0})",
+    "fr": "Envoi impossible ({0})",
+    "es": "No se pudieron subir ({0})",
+    "de": "Konnten nicht hochgeladen werden ({0})",
+    "zh-Hans": "无法上传（{0}）",
+    "comment": "Phone apps, upload sheet: heading over the tracks that failed, with their number."
+  },
+  "Upload_DoneCount": {
+    "en": "Done ({0})",
+    "fr": "Terminé ({0})",
+    "es": "Listo ({0})",
+    "de": "Fertig ({0})",
+    "zh-Hans": "已完成（{0}）",
+    "comment": "Phone apps, upload sheet: heading over the tracks that are in rpm cloud, with their number."
+  },
+  "Upload_Uploaded": {
+    "en": "Uploaded",
+    "fr": "Envoyée",
+    "es": "Subida",
+    "de": "Hochgeladen",
+    "zh-Hans": "已上传",
+    "comment": "Phone apps, upload sheet: state of a track that was uploaded. The other state is Web_ImportAlreadyThere."
+  },
+  "Upload_KnownCount": {
+    "en": "{0} were already in your collection.",
+    "fr": "{0} étaient déjà dans votre collection.",
+    "es": "{0} ya estaban en tu colección.",
+    "de": "{0} waren schon in deiner Sammlung.",
+    "zh-Hans": "{0} 首已在你的收藏中。",
+    "comment": "Phone apps, upload sheet when the upload finished: tracks that were not uploaded because rpm cloud held them."
+  },
+  "Upload_KnownCountOne": {
+    "en": "1 was already in your collection.",
+    "fr": "1 était déjà dans votre collection.",
+    "es": "1 ya estaba en tu colección.",
+    "de": "1 war schon in deiner Sammlung.",
+    "zh-Hans": "1 首已在你的收藏中。",
+    "comment": "Phone apps, upload sheet: Upload_KnownCount for one track."
+  },
+  "Upload_ReasonCount": {
+    "en": "{0} ({1})",
+    "fr": "{0} ({1})",
+    "es": "{0} ({1})",
+    "de": "{0} ({1})",
+    "zh-Hans": "{0}（{1}）",
+    "comment": "Phone apps, upload sheet: a reason for failing and the number of tracks, for example 'Audio could not be read (7)'."
+  },
+  "Upload_AndMore": {
+    "en": "and {0} more",
+    "fr": "et {0} de plus",
+    "es": "y {0} más",
+    "de": "und {0} weitere",
+    "zh-Hans": "以及另外 {0} 首",
+    "comment": "Phone apps, upload sheet: after the first titles of a group of failed tracks."
+  },
+  "Upload_ChannelsLine": {
+    "en": "rpm can't convert the channel layout of these files.",
+    "fr": "rpm ne peut pas convertir la disposition des canaux de ces fichiers.",
+    "es": "rpm no puede convertir la disposición de canales de estos archivos.",
+    "de": "rpm kann die Kanalanordnung dieser Dateien nicht umwandeln.",
+    "zh-Hans": "rpm 无法转换这些文件的声道布局。",
+    "comment": "Phone apps, upload sheet: line under the Cloud_FailChannels group."
+  },
+  "Upload_TryAgainLine": {
+    "en": "These can be tried again.",
+    "fr": "Vous pouvez réessayer pour celles-ci.",
+    "es": "Puedes volver a intentarlo con estas.",
+    "de": "Diese können erneut versucht werden.",
+    "zh-Hans": "可以重试这些曲目。",
+    "comment": "Phone apps, upload sheet: line under a group of failed tracks that can be tried again, above Rpm_Library_Retry."
+  },
+  "Upload_ShowInCollection": {
+    "en": "Show in collection",
+    "fr": "Afficher dans la collection",
+    "es": "Mostrar en la colección",
+    "de": "In der Sammlung zeigen",
+    "zh-Hans": "在收藏中显示",
+    "comment": "Phone apps, upload sheet when the upload finished: key that closes the sheet and opens the collection."
+  },
+  "Upload_WaitingCount": {
+    "en": "{0} tracks are waiting.",
+    "fr": "{0} pistes sont en attente.",
+    "es": "{0} pistas están en espera.",
+    "de": "{0} Titel warten.",
+    "zh-Hans": "{0} 首曲目正在等待。",
+    "comment": "Phone apps, upload sheet when rpm cloud storage is full: tracks not uploaded yet."
+  },
+  "Upload_WaitingCountOne": {
+    "en": "1 track is waiting.",
+    "fr": "1 piste est en attente.",
+    "es": "1 pista está en espera.",
+    "de": "1 Titel wartet.",
+    "zh-Hans": "1 首曲目正在等待。",
+    "comment": "Phone apps, upload sheet: Upload_WaitingCount for one track."
+  },
+  "Upload_SupporterStorage": {
+    "en": "Supporters choose their storage, from 100 GB for €5 / $5 a month. The upload continues as soon as there is room.",
+    "fr": "Les soutiens choisissent leur stockage, à partir de 100 Go pour 5 € / 5 $ par mois. L'envoi reprend dès qu'il y a de la place.",
+    "es": "Los colaboradores eligen su almacenamiento, desde 100 GB por 5 € / 5 $ al mes. La subida continúa en cuanto haya espacio.",
+    "de": "Unterstützer wählen ihren Speicher, ab 100 GB für 5 € / 5 $ pro Monat. Der Upload geht weiter, sobald Platz ist.",
+    "zh-Hans": "支持者可以选择存储空间，每月 €5 / $5 起享 100 GB。有空间后上传会立即继续。",
+    "comment": "Phone apps, upload sheet when rpm cloud storage is full: line on the supporter card under Supporter_PerkStorageRange. Prices include VAT, as Supporter_PriceFrom."
+  },
+  "Upload_GetMoreStorage": {
+    "en": "Get more storage",
+    "fr": "Obtenir plus de stockage",
+    "es": "Conseguir más almacenamiento",
+    "de": "Mehr Speicher holen",
+    "zh-Hans": "获取更多存储空间",
+    "comment": "Phone apps, upload sheet when rpm cloud storage is full: key that opens the supporter sheet."
+  },
+  "Upload_ChooseWhat": {
+    "en": "Choose what to upload",
+    "fr": "Choisir ce qu'il faut envoyer",
+    "es": "Elegir qué subir",
+    "de": "Auswählen, was hochgeladen wird",
+    "zh-Hans": "选择要上传的内容",
+    "comment": "Phone apps, upload sheet when rpm cloud storage is full: key that opens the picker with the waiting tracks ticked."
+  },
+  "Upload_NewTracks": {
+    "en": "{0} new tracks on this phone",
+    "fr": "{0} nouvelles pistes sur ce téléphone",
+    "es": "{0} pistas nuevas en este teléfono",
+    "de": "{0} neue Titel auf diesem Telefon",
+    "zh-Hans": "此手机上有 {0} 首新曲目",
+    "comment": "Phone apps, new-music card: title. New tracks are songs on the phone that are not in rpm cloud and that rpm has not asked about."
+  },
+  "Upload_NewTracksOne": {
+    "en": "1 new track on this phone",
+    "fr": "1 nouvelle piste sur ce téléphone",
+    "es": "1 pista nueva en este teléfono",
+    "de": "1 neuer Titel auf diesem Telefon",
+    "zh-Hans": "此手机上有 1 首新曲目",
+    "comment": "Phone apps, new-music card: Upload_NewTracks for one track."
+  },
+  "Upload_NewOneAlbum": {
+    "en": "{0}, {1} ({2})",
+    "fr": "{0}, {1} ({2})",
+    "es": "{0}, {1} ({2})",
+    "de": "{0}, {1} ({2})",
+    "zh-Hans": "{0}，{1}（{2}）",
+    "comment": "Phone apps, new-music card: line under the title when the new tracks are from one album. {0} album, {1} artist, {2} size."
+  },
+  "Upload_NewMoreAlbums": {
+    "en": "{0}, {1}, and {2} more albums ({3})",
+    "fr": "{0}, {1} et {2} autres albums ({3})",
+    "es": "{0}, {1} y {2} álbumes más ({3})",
+    "de": "{0}, {1} und {2} weitere Alben ({3})",
+    "zh-Hans": "{0}，{1} 以及另外 {2} 张专辑（{3}）",
+    "comment": "Phone apps, new-music card: line under the title. {0} first album, {1} its artist, {2} other albums, {3} size."
+  },
+  "Upload_NewMoreAlbumsOne": {
+    "en": "{0}, {1}, and 1 more album ({2})",
+    "fr": "{0}, {1} et 1 autre album ({2})",
+    "es": "{0}, {1} y 1 álbum más ({2})",
+    "de": "{0}, {1} und 1 weiteres Album ({2})",
+    "zh-Hans": "{0}，{1} 以及另外 1 张专辑（{2}）",
+    "comment": "Phone apps, new-music card: Upload_NewMoreAlbums with one other album. {0} first album, {1} its artist, {2} size."
+  },
+  "Upload_NewWithoutAsking": {
+    "en": "Upload new music without asking",
+    "fr": "Envoyer la nouvelle musique sans demander",
+    "es": "Subir música nueva sin preguntar",
+    "de": "Neue Musik ohne Nachfrage hochladen",
+    "zh-Hans": "无需询问即上传新音乐",
+    "comment": "Phone apps: switch on the new-music card and in Settings under rpm cloud. Off by default."
   }
 }
