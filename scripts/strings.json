@@ -6746,6 +6746,14 @@
     "de": "Wiedergabe fehlgeschlagen.",
     "zh-Hans": "播放失败。"
   },
+  "Rpm_Playback_TryLater": {
+    "en": "Playback failed. Please try again later.",
+    "fr": "Échec de la lecture. Veuillez réessayer plus tard.",
+    "es": "Error de reproducción. Inténtalo de nuevo más tarde.",
+    "de": "Wiedergabe fehlgeschlagen. Bitte versuche es später erneut.",
+    "zh-Hans": "播放失败。请稍后再试。",
+    "comment": "Now playing status on the phone: the player tried the track for a while (rpm or the network kept failing) and stopped trying. Play tries again."
+  },
   "Rpm_Playback_Unreachable": {
     "en": "Track unavailable, retrying.",
     "fr": "Titre indisponible, nouvelle tentative.",
