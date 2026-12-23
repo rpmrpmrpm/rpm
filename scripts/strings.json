@@ -8444,6 +8444,70 @@
     "zh-Hans": "你解锁了徽章「{0}」",
     "comment": "Phone notifications page: a badge was unlocked. {0} is the badge's name."
   },
+  "Rpm_Notify_BadgeNew": {
+    "en": "You unlocked a new badge",
+    "fr": "Vous avez débloqué un nouveau badge",
+    "es": "Has desbloqueado una insignia nueva",
+    "de": "Du hast ein neues Abzeichen freigeschaltet",
+    "zh-Hans": "你解锁了一个新徽章",
+    "comment": "Push notification: the reader unlocked a badge. The push cannot name the badge, so this line is generic."
+  },
+  "Rpm_Push_Card": {
+    "en": "Notifications",
+    "fr": "Notifications",
+    "es": "Notificaciones",
+    "de": "Mitteilungen",
+    "zh-Hans": "通知",
+    "comment": "Phone Settings, General: title of the card that turns push notifications on."
+  },
+  "Rpm_Push_Switch": {
+    "en": "Feed notifications",
+    "fr": "Notifications du Fil",
+    "es": "Notificaciones de Novedades",
+    "de": "Feed-Mitteilungen",
+    "zh-Hans": "动态通知",
+    "comment": "Phone Settings, Notifications card: the switch that turns push notifications for the Feed on or off."
+  },
+  "Rpm_Push_Detail": {
+    "en": "Replies, mentions, friend requests, your friends' reviews and new badges.",
+    "fr": "Réponses, mentions, demandes d’ami, avis de vos amis et nouveaux badges.",
+    "es": "Respuestas, menciones, solicitudes de amistad, reseñas de tus amigos e insignias nuevas.",
+    "de": "Antworten, Erwähnungen, Freundschaftsanfragen, Rezensionen deiner Freunde und neue Abzeichen.",
+    "zh-Hans": "回复、提及、好友请求、好友的评论和新徽章。",
+    "comment": "Phone Settings, Notifications card: the line under the switch that lists what is sent."
+  },
+  "Rpm_Push_Denied_iOS": {
+    "en": "Notifications for rpm are off in iOS Settings.",
+    "fr": "Les notifications de rpm sont désactivées dans les Réglages d’iOS.",
+    "es": "Las notificaciones de rpm están desactivadas en los Ajustes de iOS.",
+    "de": "Mitteilungen für rpm sind in den iOS-Einstellungen deaktiviert.",
+    "zh-Hans": "rpm 的通知已在 iOS 设置中关闭。",
+    "comment": "iPhone Settings, Notifications card: shown when the system does not allow rpm to send notifications."
+  },
+  "Rpm_Push_Denied_Android": {
+    "en": "Notifications for rpm are off in Android settings.",
+    "fr": "Les notifications de rpm sont désactivées dans les paramètres d’Android.",
+    "es": "Las notificaciones de rpm están desactivadas en los ajustes de Android.",
+    "de": "Benachrichtigungen für rpm sind in den Android-Einstellungen deaktiviert.",
+    "zh-Hans": "rpm 的通知已在 Android 设置中关闭。",
+    "comment": "Android Settings, Notifications card: shown when the system does not allow rpm to send notifications."
+  },
+  "Rpm_Push_OpenSettings": {
+    "en": "Open Settings",
+    "fr": "Ouvrir les Réglages",
+    "es": "Abrir Ajustes",
+    "de": "Einstellungen öffnen",
+    "zh-Hans": "打开设置",
+    "comment": "Phone Settings, Notifications card: button that opens the system's notification settings for rpm."
+  },
+  "Rpm_Push_Channel": {
+    "en": "Feed",
+    "fr": "Fil",
+    "es": "Novedades",
+    "de": "Feed",
+    "zh-Hans": "动态",
+    "comment": "Android: the name of the notification channel for Feed notifications, shown in Android settings."
+  },
   "BadgeUnlocked_Title": {
     "en": "New badge unlocked!",
     "fr": "Nouveau badge débloqué !",

@@ -10,6 +10,8 @@ Emits, from the one table:
   * one Localizable.strings per locale under
     RPM.iOS/Modules/RPMKit/Sources/RPMKit/Strings/<locale>.lproj/ --- read by the
     Swift phone app through RPMKit's `Loc`;
+  * the push keys (PUSH_KEYS) again under RPM.iOS/rpm/<locale>.lproj/ --- the app's
+    main bundle, where iOS looks up the line of a push notification;
   * one strings.xml per locale under RPM.Android/core/src/main/res/values*/ ---
     read by the Android TV app and the Android phone app through `:core`'s `R.string`;
   * one JSON file per locale under rpm-web/src/strings/ --- read by the web app. It holds only
@@ -84,6 +86,50 @@ def write_swift(strings: dict) -> None:
         with open(os.path.join(out_dir, "Localizable.strings"), "w", encoding="utf-8") as fh:
             fh.write(SWIFT_HEADER)
             fh.writelines(rows)
+
+# The lines a push notification shows. The server sends a key and its arguments (`loc-key`), and iOS looks
+# the key up in the app's MAIN bundle only, not in RPMKit's bundle. So these keys are also written to the
+# app target's own table. The server's list is `PushKeys` in rpm-server; change both together.
+PUSH_KEYS = [
+    "Rpm_Notify_Reply",
+    "Rpm_Notify_Mention",
+    "Rpm_Notify_FriendRequest",
+    "Rpm_Notify_FriendAccepted",
+    "Rpm_Notify_FriendReview",
+    "Rpm_Notify_BadgeNew",
+]
+
+
+SWIFT_APP_DIR = workspace.path("RPM.iOS", "rpm")
+
+
+def write_swift_push(strings: dict) -> None:
+    """The push keys only, in the app target's own Localizable.strings, where iOS looks up a push's `loc-key`."""
+    for loc in LOCALES:
+        out_dir = os.path.join(SWIFT_APP_DIR, f"{loc}.lproj")
+        os.makedirs(out_dir, exist_ok=True)
+
+        rows = []
+        for key in PUSH_KEYS:
+            vals = strings[key]
+            comment = vals.get("comment")
+            if comment:
+                rows.append(f"\n/* {comment} */\n")
+            rows.append(f'"{as_strings_literal(key)}" = '
+                        f'"{as_strings_literal(as_swift_format(vals[loc]))}";\n')
+
+        with open(os.path.join(out_dir, "Localizable.strings"), "w", encoding="utf-8") as fh:
+            fh.write(SWIFT_HEADER)
+            fh.writelines(rows)
+
+
+def check_push_keys(strings: dict) -> int:
+    """How many push keys are missing from strings.json, each one named."""
+    missing = [key for key in PUSH_KEYS if key not in strings]
+    for key in missing:
+        print(f"  push key '{key}' is not in strings.json", file=sys.stderr)
+    return len(missing)
+
 
 ANDROID_RES = workspace.path("RPM.Android", "core", "src", "main", "res")
 
@@ -377,7 +423,12 @@ def main() -> None:
             fh.write("</root>\n")
         print(f"  {loc}: {len(rows)} keys")
 
+    missing = check_push_keys(strings)
+    if missing:
+        raise SystemExit(f"{missing} push key(s) are not in strings.json")
+
     write_swift(strings)
+    write_swift_push(strings)
     write_android(strings)
     web_missing = write_web(strings)
     print(f"Wrote {len(LOCALES)} locales from {len(strings)} keys, for every head.")
