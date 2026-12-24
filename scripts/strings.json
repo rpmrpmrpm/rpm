@@ -27718,6 +27718,14 @@
     "zh-Hans": "无法读取所选的一个文件夹。没有移除任何内容。",
     "comment": "Cloud settings, Linked storage card: the last scan found a chosen folder gone or empty and stopped."
   },
+  "Linked_NoFolders": {
+    "en": "No folders selected, so rpm adds no music from {0}.",
+    "fr": "Aucun dossier sélectionné : rpm n'ajoute pas de musique depuis {0}.",
+    "es": "No hay ninguna carpeta seleccionada, así que rpm no añade música de {0}.",
+    "de": "Kein Ordner ausgewählt, deshalb fügt rpm keine Musik aus {0} hinzu.",
+    "zh-Hans": "未选择文件夹，rpm 不会从 {0} 添加音乐。",
+    "comment": "Cloud settings, Linked storage card: a linked account with no folders selected, so nothing is read from it. {0} is the provider (Dropbox, OneDrive). The Folders button beside it opens the folder picker."
+  },
   "Linked_LoadFailed": {
     "en": "Linked storage could not be loaded.",
     "fr": "Le stockage lié n'a pas pu être chargé.",
